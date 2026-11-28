@@ -58,6 +58,7 @@ details p { margin:4px 0; }
 .ratings { display:grid; grid-template-columns:repeat(8,1fr); gap:6px; }
 .rt { border:1px solid var(--border); border-radius:6px; padding:6px; text-align:center; min-width:0; }
 .rt.bu { border-top:3px solid var(--blue); } .rt.td { border-top:3px solid var(--purple); }
+.rt.ms { border-top:3px solid #1f2328; } .ratings.ms12 .rt.ms { grid-column:span 2; }   /* 28-Nov-26: the four Master Ratings results */
 .rt-g { font-size:18px; font-weight:700; border-radius:4px; padding:2px 0; color:#1f2328; }
 .rt-n { font-size:10.5px; margin-top:4px; min-height:28px; line-height:1.2; }
 .rt-d { font-size:9.5px; color:var(--fg3); }

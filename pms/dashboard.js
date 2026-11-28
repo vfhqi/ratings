@@ -2008,6 +2008,16 @@
 
   /* ------------------------------------------------------------------ ratings, context, judgement, placeholders, Experiment */
   function renderRatings(el_, m) {
+    /* 28-Nov-26 (SA - Eight Master Ratings, D-EMR-120): per_stock_context.py now gives the Master Ratings set, keyed res:lo, res:hi,
+       res:bu, res:td and cf .. pm, each grade "C, 55/100, 68th percentile", exactly as the Master Dashboard shows them. */
+    var R0 = m.H.ratings || {};
+    if (R0['res:lo'] || R0['cf'] || R0['res:td']) {
+      var ord2 = ['res:lo', 'res:hi', 'res:bu', 'res:td', 'cf', 'up', 'rk', 'fit', 'tsr', 'tm', 'ss', 'pm'], h2 = '<div class="ratings ms12">';
+      ord2.forEach(function (k, i) { var r = R0[k]; if (!r) return; var g = String(r.grade || ''), L = /^[A-F]\b/.test(g) ? g.charAt(0) : '', rest = L ? g.replace(/^[A-F],?\s*/, '') : g;
+        h2 += '<div class="rt ' + (i < 4 ? 'ms' : (i < 9 ? 'bu' : 'td')) + '" title="' + esc(r.name + ': ' + g + (r.history ? '. ' + r.history : '')) + '"><div class="rt-g" style="background:' + ratingColor(L) + '">' + esc(L || '\u2013') + '</div><div class="rt-n">' + esc(r.name) + '</div><div class="rt-d">' + esc(rest) + '</div></div>'; });
+      el_.innerHTML = h2 + '</div><div class="mut" style="margin-top:4px">The Master Ratings, exactly as the Master Dashboard shows them: the Lower-Quartile Master Rating, the Upper-Quartile Master Rating (information only), the Bottom-up/Stock-driven Rating and the Top Down/Exogenously-driven Rating, then the eight ratings they rest on (five Bottom-up/Stock-driven from the Rater\'s scores of the memo; three Top Down/Exogenously-driven, set by script every night). Each shows its letter, its rating out of 100 and its percentile. Hover a rating for more.</div>';
+      return;
+    }
     var order = ['thesis_change_forces', 'foundations_robustness', 'setups_fit', 'case_riskiness', 'sellside_momentum', 'thematic_fit_momentum', 'technical_momentum', 'tsr_valuation'];
     var R = m.H.ratings || {}, h = '<div class="ratings">';
     order.forEach(function (k, i) { var r = R[k]; if (!r) return; h += '<div class="rt ' + (i < 4 ? 'bu' : 'td') + '" title="' + esc((r.owner || '') + (r.history ? '. ' + r.history : '')) + '"><div class="rt-g" style="background:' + ratingColor(r.grade) + '">' + esc(r.grade || '–') + '</div><div class="rt-n">' + esc(r.name) + '</div><div class="rt-d">' + (r.as_at ? 'as at ' + fmtDY(r.as_at) : '') + '</div></div>'; });
