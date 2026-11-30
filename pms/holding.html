@@ -30,6 +30,7 @@ body.os-on .toc, html.os-on .toc { display:none; }
 .slbar .slw.on { background:#1d2433; color:#fff; border-color:#1d2433; }
 #s8 .ladkey2 { grid-template-columns:repeat(4,minmax(0,1fr)); gap:4px 16px; font-size:11px; line-height:1.35; margin-top:6px; }
 @media (max-width:1250px) { #s8 .ladkey2 { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+select.listpick{max-width:210px;padding:5px 6px;border:1px solid #d0d7de;border-radius:6px;font:inherit;font-size:13px;background:#fff;color:#24292f}#os .hdr select.listpick{max-width:180px;padding:2px 6px;font-size:12.5px}#os .hdr #os-picker{max-width:190px}#os .hdr #os-find{min-width:200px;flex:0 0 auto}   /* LIST-FILTER-2026-11-30: the list, the picker and the find box each keep room */
 </style>
 <style id="pmsd-2026-11-18">
 /* PMSD-2026-11-18 (the PMS Per-stock Dashboard build window): the key under chart 1, the links up from sections 10 and 11, the amber line when the
@@ -262,7 +263,7 @@ a.uplink { color:#0969da; font-size:11.5px; font-weight:600; text-decoration:und
        Dashboard reads, so both dashboards show the same stocks; the index's own field (above) is the fallback */
     if (IDX) fetch(MASTER + 'multichart/populations.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (P) {
       if (!P) return; var L = {}; (P.dropdowns || []).forEach(function (g) { (g.options || []).forEach(function (o) { L[o.id] = o.tickers || []; }); });
-      if (!L.p_h && !L.p_m && !L.p_l) return;
+      if (!L.p_h && !L.p_m && !L.p_l) { listFilter(P); return; }   /* LIST-FILTER-2026-11-30 */
       var byT = {}; IDX.stocks.forEach(function (s) { byT[s.t] = s; });
       var html = [['High', L.p_h], ['Medium', L.p_m], ['Low', L.p_l]].filter(function (x) { return x[1] && x[1].length; }).map(function (x) {
         var ss = x[1].map(function (t) { return byT[t] || { t: t, n: t, h: 0 }; }).sort(function (a, b) { return a.n.localeCompare(b.n); });
@@ -271,6 +272,7 @@ a.uplink { color:#0969da; font-size:11.5px; font-weight:600; text-decoration:und
       ['picker', 'os-picker'].forEach(function (id) { var el = document.getElementById(id); if (!el) return; var v = el.value;
         [].slice.call(el.querySelectorAll('optgroup')).forEach(function (g) { if (g.label.indexOf('Capital Deployment Priority') === 0) g.parentNode.removeChild(g); });
         el.insertAdjacentHTML('beforeend', html); el.value = v; });
+      listFilter(P);   /* LIST-FILTER-2026-11-30: after the priority lists, so "Holdings" restores the picker with them */
     }).catch(function () {});
     findBox();
     if (!T) { fail('No holdings in the data file.'); return; }
@@ -278,6 +280,44 @@ a.uplink { color:#0969da; font-size:11.5px; font-weight:600; text-decoration:und
     if (!ux) { fail('No Per-stock Dashboard data for ' + T + ': it is not in the Master Dashboard universe' + (IDX ? '' : ', or the files for stocks we do not hold have not been published yet') + '.'); return; }
     return getJSON(UDATA + ux.f).then(function (Hd) { start(Hd); });
   }).catch(function (e) { fail('The data for this page could not be loaded (' + e.message + ').'); });
+
+  /* LIST-FILTER-2026-11-30 (Richard, 30-Nov-2026: "Make sure that all pages in the MD ... can "filter" by Groups/Lists ... Please also do this
+     for the "per stock dashboard""): a "Stocks from" drop-down beside the stock picker, with every list of the Master Dashboard's lists file
+     (the lists the IG pages' "Lists the stock is on" offers, under the same headings). Choosing a list fills the picker with that list's stocks,
+     so you can step through them; "Holdings" puts the picker back as it was. The choice is kept in this browser for the next stock opened. */
+  function listFilter(P) {
+    var KEY = 'pmsStocksFrom', byT = {}, held = {}, lists = {}, html0 = {};
+    (IDX ? IDX.stocks : []).forEach(function (s) { byT[s.t] = s; if (s.h) held[s.t] = 1; });
+    var opts = '<option value="">Holdings</option>';
+    (P.dropdowns || []).forEach(function (g) {
+      var os = (g.options || []).filter(function (o) { return (o.tickers || []).some(function (t) { return byT[t]; }); });
+      if (!os.length) return;
+      opts += '<optgroup label="' + esc(g.label) + '">' + os.map(function (o) {
+        var ts = (o.tickers || []).filter(function (t) { return byT[t]; }); lists[o.id] = { label: o.label, group: g.label, t: ts };
+        return '<option value="' + esc(o.id) + '">' + esc(o.label) + ' (' + ts.length + ')</option>'; }).join('') + '</optgroup>';
+    });
+    ['picker', 'os-picker'].forEach(function (id) {
+      var el = document.getElementById(id); if (!el) return; html0[id] = el.innerHTML;
+      var sel = document.createElement('select'); sel.className = 'listpick'; sel.id = id + '-from'; sel.setAttribute('aria-label', 'Stocks from');
+      sel.title = 'Stocks from: fill the stock picker with the stocks of one list (the Master Dashboard\'s lists). Holdings puts it back.';
+      sel.innerHTML = opts; el.parentNode.insertBefore(sel, el);
+      sel.onchange = function () { apply(sel.value); try { localStorage.setItem(KEY, sel.value); } catch (e) {} };
+    });
+    function apply(v) {
+      var L = lists[v];
+      ['picker', 'os-picker'].forEach(function (id) {
+        var el = document.getElementById(id), fr = document.getElementById(id + '-from'); if (!el) return; if (fr) fr.value = L ? v : '';
+        if (!L) { el.innerHTML = html0[id]; el.value = T; return; }
+        var ss = L.t.map(function (t) { return byT[t]; }).sort(function (a, b) { return a.n.localeCompare(b.n); });
+        var here = L.t.indexOf(T) >= 0, cur = byT[T];
+        el.innerHTML = (here ? '' : '<option value="' + esc(T) + '">' + esc(cur ? cur.n : T) + ' (not on this list)</option>')
+          + '<optgroup label="' + esc(L.label) + ' (' + ss.length + ')">' + ss.map(function (s) { return '<option value="' + esc(s.t) + '">' + esc(s.n) + (held[s.t] ? ' (held)' : '') + '</option>'; }).join('') + '</optgroup>';
+        el.value = T;
+      });
+    }
+    var v0 = ''; try { v0 = localStorage.getItem(KEY) || ''; } catch (e) {}
+    if (v0 && lists[v0]) apply(v0);
+  }
 
   /* any stock in the universe: type a name or ticker, pick it, and the page opens on it */
   function findBox() {
