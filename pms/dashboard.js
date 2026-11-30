@@ -1303,11 +1303,19 @@
   /* PMS-PANEL2-2026-11-27: the volatility plot, shared by both views. Daily lines solid, weekly dotted; the y-axis fits the lines shown. Shaded between the
      shortest and the longest daily line shown (the weekly lines when fewer than two daily lines are shown): red where the shorter is above, volatility
      rising (worsening); green where it is below, volatility falling (Richard, 27-Nov-2026: "signal worsening/improving red/green"). */
+  /* VOL-AXIS-2026-11-30 (Richard, 30-Nov-2026: "adjust it so the space between 2% and 0% is not wasted. Have the chart fill the full y-axis"): the
+     volatility y-axis runs from a round step under the lowest value shown to a round step over the highest, not from 0. */
+  function volAxis(vv, n) {
+    vv = vv.filter(function (v) { return v > 0 && isFinite(v); });   /* a reading of 0 is a gap in the data, not a level */
+    var mn = vv.length ? Math.min.apply(null, vv) : 0, mx = vv.length ? Math.max.apply(null, vv) : 0.5; if (!(mx > mn)) { mn = Math.max(0, mn - 0.25); mx = mx + 0.25; }
+    var pad = (mx - mn) * 0.05, lo = Math.max(0, mn - pad), hi = mx + pad;   /* the lines fill the height; the round-number grid lines fall inside it */
+    return { lo: lo, hi: hi, NT: niceTicks(lo, hi, n) };
+  }
   function volPlot(svg, F, K, top, h, cp) {
     var x0 = F.pad.l, x1 = F.W - F.pad.r, L = [['a5', K.A5], ['a1m', K.A1], ['a3m', K.A3], ['w4', K.W4], ['w13', K.W13], ['w26', K.W26]].filter(function (a) { return VOLVIS[a[0]]; }), vv = [];
     L.forEach(function (a) { vv = vv.concat(a[1].filter(function (v) { return v != null; })); }); if (K.ua != null) vv.push(K.ua);
-    var hi = Math.max.apply(null, vv.concat([0.5])) * 1.08, NT = niceTicks(0, hi, cp ? 2 : 4); if (NT[NT.length - 1] > hi) hi = NT[NT.length - 1];
-    var y = function (v) { return top + h - v / hi * h; };
+    var AX = volAxis(vv, cp ? 3 : 5), lo = AX.lo, hi = AX.hi, NT = AX.NT;
+    var y = function (v) { return top + h - (v - lo) / (hi - lo) * h; };
     tdGrid(svg, F, top, h);
     NT.forEach(function (v) { if (v > hi + 1e-9) return; el('line', { x1: x0, x2: x1, y1: y(v), y2: y(v), stroke: C.grid }, svg); txt(svg, x0 - (cp ? 4 : 6), y(v) + (cp ? 3 : 4), v ? (v % 1 ? v.toFixed(1) : String(v)) + '%' : '0', { 'text-anchor': 'end', 'font-size': cp ? 9 : 10.5, fill: C.ink2 }); });
     var dl = L.filter(function (a) { return a[0].charAt(0) === 'a'; }), wl = L.filter(function (a) { return a[0].charAt(0) === 'w'; }), pr = dl.length >= 2 ? dl : wl.length >= 2 ? wl : null;
@@ -1402,8 +1410,8 @@
       if (mode !== 'tiny') {
         var shown2 = [['a5', K.A5], ['a1m', K.A1], ['a3m', K.A3]].filter(function (a) { return VOLVIS[a[0]]; }), vv2 = [];
         shown2.forEach(function (a) { vv2 = vv2.concat(a[1].filter(function (v) { return v != null; })); }); if (K.ua != null) vv2.push(K.ua);
-        var hi2 = Math.max.apply(null, vv2.concat([0.5])) * 1.08, NT2 = niceTicks(0, hi2, 2); if (NT2[NT2.length - 1] > hi2) hi2 = NT2[NT2.length - 1];
-        var yV = function (v) { return pTopV + pV - v / hi2 * pV; };
+        var AX2 = volAxis(vv2, 3), lo2 = AX2.lo, hi2 = AX2.hi, NT2 = AX2.NT;
+        var yV = function (v) { return pTopV + pV - (v - lo2) / (hi2 - lo2) * pV; };
         tdGrid(svg, F, pTopV, pV);
         NT2.forEach(function (v) { if (v > hi2 + 1e-9) return; el('line', { x1: x0, x2: x1, y1: yV(v), y2: yV(v), stroke: C.grid }, svg); txt(svg, x0 - 4, yV(v) + 3, v ? (v % 1 ? v.toFixed(1) : String(v)) + '%' : '0', { 'text-anchor': 'end', 'font-size': 9, fill: C.ink2 }); });
         if (K.ua != null) el('line', { x1: x0, x2: x1, y1: yV(K.ua), y2: yV(K.ua), stroke: C.ink3, 'stroke-width': 1.2, 'stroke-dasharray': '2 3' }, svg);
