@@ -1,7 +1,7 @@
 {
  "source": "rs-dashboard.html",
- "current_week": "2026-11-27",
- "prior_week": "2026-09-25",
+ "current_week": "2026-11-30",
+ "prior_week": "2026-10-02",
  "industry": {
   "A. Consumer staples": {
    "current": "B",
@@ -9,7 +9,7 @@
   },
   "B. Healthcare": {
    "current": "A",
-   "prior": "C"
+   "prior": "D"
   },
   "C. Telecoms": {
    "current": "F",
@@ -21,7 +21,7 @@
   },
   "E. Utilities": {
    "current": "D",
-   "prior": "D"
+   "prior": "C"
   },
   "F. Defence": {
    "current": "F",
@@ -29,10 +29,10 @@
   },
   "G. Financials": {
    "current": "C",
-   "prior": "B"
+   "prior": "C"
   },
   "H. Consumer discretionary": {
-   "current": "C",
+   "current": "D",
    "prior": "F"
   },
   "I. Transportation": {
@@ -40,7 +40,7 @@
    "prior": "A"
   },
   "J. Technology": {
-   "current": "D",
+   "current": "C",
    "prior": "B"
   },
   "K. Professional, business and consumer services": {
@@ -61,7 +61,7 @@
   },
   "O. Industrials and capital goods": {
    "current": "D",
-   "prior": "C"
+   "prior": "B"
   },
   "P. Energy, commodities and metals mining": {
    "current": "C",
@@ -70,11 +70,11 @@
  },
  "sector": {
   "A.1. Beverages": {
-   "current": "A",
-   "prior": "D"
+   "current": "B",
+   "prior": "C"
   },
   "A.2. Tobacco": {
-   "current": "C",
+   "current": "B",
    "prior": "D"
   },
   "A.4. Household products": {
@@ -103,22 +103,22 @@
   },
   "B.4. Pharma manufacturing services and supplies": {
    "current": "C",
-   "prior": "F"
+   "prior": "C"
   },
   "B.5. Medtech - consumables": {
    "current": "A",
-   "prior": "D"
+   "prior": "F"
   },
   "B.6. Medtech - capital goods": {
    "current": "A",
-   "prior": "B"
+   "prior": "A"
   },
   "B.7. Pharma/biotech": {
    "current": "B",
    "prior": "D"
   },
   "B.8. Healthcare distribution and retail": {
-   "current": "C",
+   "current": "D",
    "prior": "D"
   },
   "C.1. Telecoms - MNOs": {
@@ -127,7 +127,7 @@
   },
   "D.1. Infrastructure - transport and storage concessions": {
    "current": "C",
-   "prior": "C"
+   "prior": "D"
   },
   "D.3. Infrastructure - telecom towers": {
    "current": "D",
@@ -147,11 +147,11 @@
   },
   "F.1. Defence - Primes": {
    "current": "D",
-   "prior": "D"
+   "prior": "F"
   },
   "F.2. Defence - Non-primes": {
    "current": "F",
-   "prior": "D"
+   "prior": "F"
   },
   "G.1. Insurance": {
    "current": "B",
@@ -159,15 +159,15 @@
   },
   "G.10. Asset and wealth managers": {
    "current": "D",
-   "prior": "B"
+   "prior": "C"
   },
   "G.13. Banks": {
    "current": "C",
-   "prior": "A"
+   "prior": "B"
   },
   "G.2. Exchanges and brokers": {
-   "current": "C",
-   "prior": "B"
+   "current": "B",
+   "prior": "C"
   },
   "G.3. Specialist/Alternative Finance": {
    "current": "D",
@@ -182,7 +182,7 @@
    "prior": "C"
   },
   "H.1. Luxury goods": {
-   "current": "D",
+   "current": "F",
    "prior": "F"
   },
   "H.11. Airlines and travel": {
@@ -190,7 +190,7 @@
    "prior": "F"
   },
   "H.12. Online classifieds/platforms": {
-   "current": "C",
+   "current": "D",
    "prior": "F"
   },
   "H.14. Automotive - retail, aftermarket, leasing and rental": {
@@ -202,16 +202,16 @@
    "prior": "F"
   },
   "H.16. Homebuilders": {
-   "current": "D",
-   "prior": "F"
+   "current": "F",
+   "prior": "D"
   },
   "H.17. Consumer products": {
    "current": "D",
-   "prior": "F"
+   "prior": "D"
   },
   "H.2. Retail - apparel": {
    "current": "B",
-   "prior": "D"
+   "prior": "F"
   },
   "H.3. Retail - general/physical": {
    "current": "B",
@@ -230,7 +230,7 @@
    "prior": "D"
   },
   "I.1. Logistics": {
-   "current": "B",
+   "current": "A",
    "prior": "A"
   },
   "J.1. IT services - consulting": {
@@ -250,8 +250,8 @@
    "prior": "C"
   },
   "J.5. Software - VMS": {
-   "current": "B",
-   "prior": "F"
+   "current": "C",
+   "prior": "D"
   },
   "J.7. Software - Computer games": {
    "current": "C",
@@ -270,12 +270,12 @@
    "prior": "D"
   },
   "K.11. Information services": {
-   "current": "B",
-   "prior": "D"
+   "current": "C",
+   "prior": "F"
   },
   "K.3. Testing and inspection services": {
    "current": "A",
-   "prior": "B"
+   "prior": "C"
   },
   "K.5. Advertising and consulting services": {
    "current": "C",
@@ -295,27 +295,27 @@
   },
   "M.10. Building materials - cement and aggregates": {
    "current": "D",
-   "prior": "F"
+   "prior": "D"
   },
   "M.3. Chemicals - Specialty and industrial gases": {
    "current": "B",
-   "prior": "C"
+   "prior": "B"
   },
   "M.4. Chemicals - Base": {
    "current": "F",
-   "prior": "D"
+   "prior": "C"
   },
   "M.6. Construction and infrastructure contractors": {
    "current": "D",
-   "prior": "C"
+   "prior": "D"
   },
   "M.7. Forestry, paper and packaging": {
    "current": "F",
-   "prior": "C"
+   "prior": "D"
   },
   "M.9. Steel and metals": {
    "current": "F",
-   "prior": "A"
+   "prior": "B"
   },
   "N.1. Real estate - residential landlords": {
    "current": "F",
@@ -334,7 +334,7 @@
    "prior": "F"
   },
   "N.5. Real estate - healthcare, student, storage, hotels and other specialist": {
-   "current": "F",
+   "current": "D",
    "prior": "F"
   },
   "N.6. Real estate - developers and services": {
@@ -347,7 +347,7 @@
   },
   "O.13. Renewable energy equipment and installation": {
    "current": "F",
-   "prior": "B"
+   "prior": "A"
   },
   "O.15. Industrial and chemical distributors and technical trading": {
    "current": "B",
@@ -359,18 +359,18 @@
   },
   "O.17. Engineered components, polymers and electronics manufacturing": {
    "current": "C",
-   "prior": "C"
+   "prior": "B"
   },
   "O.18. Test, measurement, sensing and safety technology": {
-   "current": "F",
-   "prior": "C"
+   "current": "D",
+   "prior": "B"
   },
   "O.19. Diversified industrial groups": {
    "current": "B",
    "prior": "B"
   },
   "O.2. Building technology and products": {
-   "current": "D",
+   "current": "C",
    "prior": "C"
   },
   "O.4. Electrical equipment, grid and automation": {
@@ -394,7 +394,7 @@
    "prior": "A"
   },
   "P.3. Energy - services and engineering contractors": {
-   "current": "D",
+   "current": "C",
    "prior": "B"
   },
   "P.4. Agriculture": {
