@@ -1,6 +1,6 @@
 {
  "source": "rs-dashboard.html",
- "current_week": "2026-12-01",
+ "current_week": "2026-12-02",
  "prior_week": "2026-10-02",
  "industry": {
   "A. Consumer staples": {
@@ -24,7 +24,7 @@
    "prior": "C"
   },
   "F. Defence": {
-   "current": "F",
+   "current": "C",
    "prior": "F"
   },
   "G. Financials": {
@@ -40,7 +40,7 @@
    "prior": "A"
   },
   "J. Technology": {
-   "current": "C",
+   "current": "D",
    "prior": "B"
   },
   "K. Professional, business and consumer services": {
@@ -60,7 +60,7 @@
    "prior": "F"
   },
   "O. Industrials and capital goods": {
-   "current": "D",
+   "current": "F",
    "prior": "B"
   },
   "P. Energy, commodities and metals mining": {
@@ -98,7 +98,7 @@
    "prior": "F"
   },
   "B.3. Hospitals, clinics and care homes": {
-   "current": "C",
+   "current": "D",
    "prior": "F"
   },
   "B.4. Pharma manufacturing services and supplies": {
@@ -146,11 +146,11 @@
    "prior": "F"
   },
   "F.1. Defence - Primes": {
-   "current": "D",
+   "current": "C",
    "prior": "F"
   },
   "F.2. Defence - Non-primes": {
-   "current": "F",
+   "current": "C",
    "prior": "F"
   },
   "G.1. Insurance": {
@@ -246,7 +246,7 @@
    "prior": "F"
   },
   "J.4. Software - B2B Enterprise": {
-   "current": "C",
+   "current": "B",
    "prior": "C"
   },
   "J.5. Software - VMS": {
@@ -274,7 +274,7 @@
    "prior": "D"
   },
   "K.3. Testing and inspection services": {
-   "current": "A",
+   "current": "B",
    "prior": "C"
   },
   "K.5. Advertising and consulting services": {
@@ -334,7 +334,7 @@
    "prior": "F"
   },
   "N.5. Real estate - healthcare, student, storage, hotels and other specialist": {
-   "current": "D",
+   "current": "F",
    "prior": "F"
   },
   "N.6. Real estate - developers and services": {
@@ -346,7 +346,7 @@
    "prior": "D"
   },
   "O.13. Renewable energy equipment and installation": {
-   "current": "F",
+   "current": "D",
    "prior": "A"
   },
   "O.15. Industrial and chemical distributors and technical trading": {
@@ -358,15 +358,15 @@
    "prior": "C"
   },
   "O.17. Engineered components, polymers and electronics manufacturing": {
-   "current": "C",
-   "prior": "B"
-  },
-  "O.18. Test, measurement, sensing and safety technology": {
    "current": "D",
    "prior": "B"
   },
+  "O.18. Test, measurement, sensing and safety technology": {
+   "current": "F",
+   "prior": "B"
+  },
   "O.19. Diversified industrial groups": {
-   "current": "B",
+   "current": "C",
    "prior": "B"
   },
   "O.2. Building technology and products": {
@@ -390,7 +390,7 @@
    "prior": "A"
   },
   "P.2. Energy - upstream E&P": {
-   "current": "B",
+   "current": "A",
    "prior": "A"
   },
   "P.3. Energy - services and engineering contractors": {
