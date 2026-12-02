@@ -1,6 +1,6 @@
 {
  "source": "rs-dashboard.html",
- "current_week": "2026-11-30",
+ "current_week": "2026-12-01",
  "prior_week": "2026-10-02",
  "industry": {
   "A. Consumer staples": {
@@ -82,7 +82,7 @@
    "prior": "F"
   },
   "A.5. Food retail": {
-   "current": "B",
+   "current": "C",
    "prior": "C"
   },
   "A.6. Food production": {
@@ -99,7 +99,7 @@
   },
   "B.3. Hospitals, clinics and care homes": {
    "current": "C",
-   "prior": "D"
+   "prior": "F"
   },
   "B.4. Pharma manufacturing services and supplies": {
    "current": "C",
@@ -118,7 +118,7 @@
    "prior": "D"
   },
   "B.8. Healthcare distribution and retail": {
-   "current": "D",
+   "current": "C",
    "prior": "D"
   },
   "C.1. Telecoms - MNOs": {
@@ -182,7 +182,7 @@
    "prior": "C"
   },
   "H.1. Luxury goods": {
-   "current": "F",
+   "current": "D",
    "prior": "F"
   },
   "H.11. Airlines and travel": {
@@ -238,7 +238,7 @@
    "prior": "B"
   },
   "J.2. IT services - reselling": {
-   "current": "D",
+   "current": "F",
    "prior": "C"
   },
   "J.3. Fintech/payment processing": {
@@ -266,12 +266,12 @@
    "prior": "A"
   },
   "K.1. Outsourced business services: facilities, security, catering, waste and support": {
-   "current": "C",
+   "current": "B",
    "prior": "D"
   },
   "K.11. Information services": {
    "current": "C",
-   "prior": "F"
+   "prior": "D"
   },
   "K.3. Testing and inspection services": {
    "current": "A",
@@ -370,7 +370,7 @@
    "prior": "B"
   },
   "O.2. Building technology and products": {
-   "current": "C",
+   "current": "D",
    "prior": "C"
   },
   "O.4. Electrical equipment, grid and automation": {
