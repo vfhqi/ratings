@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03",
- "count": 369,
+ "count": 368,
  "stocks": {
   "1SXP-DE": {
    "stage": "Early-Stage Assessment",
@@ -42829,409 +42829,6 @@
      "as_at": null,
      "pinned": null,
      "provenance": "weekly"
-    }
-   ]
-  },
-  "BC-IT": {
-   "stage": "Triaging",
-   "date": "2026-08-12",
-   "source_memo": "memo.md",
-   "master": [
-    {
-     "code": "MR1",
-     "label": "Technical momentum",
-     "grade": "C",
-     "anchor": "mr1-technical-momentum-c"
-    },
-    {
-     "code": "MR2",
-     "label": "Sell-side earnings momentum",
-     "grade": "C",
-     "anchor": "mr2-sell-side-earnings-momentum-d"
-    },
-    {
-     "code": "MR3",
-     "label": "Thematic fit",
-     "grade": "C",
-     "anchor": "mr3-thematic-fit-c"
-    },
-    {
-     "code": "MR4",
-     "label": "Case change elements",
-     "grade": "B",
-     "anchor": "mr4-pillar-i-case-change-elements-b"
-    },
-    {
-     "code": "MR5",
-     "label": "Case building blocks",
-     "grade": "C",
-     "anchor": "mr5-pillar-ii-case-building-blocks-c"
-    },
-    {
-     "code": "MR6",
-     "label": "Investment case components",
-     "grade": null,
-     "anchor": "mr6-pillar-iii-investment-case-components-nr"
-    }
-   ],
-   "pillars": [
-    {
-     "roman": "I",
-     "label": "Case change elements",
-     "grade": "B",
-     "elements": [
-      {
-       "code": "E1",
-       "label": "Required input change forces",
-       "grade": "B",
-       "ras": [
-        {
-         "code": "RA1",
-         "label": "Change forces present",
-         "grade": "B",
-         "cqs": [],
-         "anchor": "e1-ra1-change-forces-present-b"
-        },
-        {
-         "code": "RA2",
-         "label": "Robust base",
-         "grade": "C",
-         "cqs": [],
-         "anchor": "e1-ra2-robust-base-c"
-        }
-       ],
-       "anchor": "element-e1-required-input-change-forces-b"
-      }
-     ],
-     "groups": [],
-     "anchor": "c-1-pillar-i-case-change-elements-b"
-    },
-    {
-     "roman": "II",
-     "label": "Case building blocks",
-     "grade": "C",
-     "elements": [],
-     "groups": [
-      {
-       "code": "GROUP 1",
-       "label": "Case momentum",
-       "grade": "D",
-       "elements": [
-        {
-         "code": "E4",
-         "label": "Technical momentum",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e4-technical-momentum-nr"
-        },
-        {
-         "code": "E5",
-         "label": "Thematic fit",
-         "grade": "D",
-         "ras": [
-          {
-           "code": "RA1",
-           "label": "Suitability for bear market or economic downturn",
-           "grade": "D",
-           "cqs": [],
-           "anchor": "e5-ra1-suitability-for-bear-market-or-economic-downturn-d"
-          },
-          {
-           "code": "RA2",
-           "label": "Suitability for AI disruption",
-           "grade": "C",
-           "cqs": [],
-           "anchor": "e5-ra2-suitability-for-ai-disruption-c"
-          },
-          {
-           "code": "RA3",
-           "label": "Suitability for oil-price induced input cost inflation or demand deterioration",
-           "grade": "C",
-           "cqs": [],
-           "anchor": "e5-ra3-suitability-for-oil-price-induced-input-cost-inflatio"
-          },
-          {
-           "code": "RA4",
-           "label": "Paradigm fit from a business perspective",
-           "grade": "C",
-           "cqs": [],
-           "anchor": "e5-ra4-paradigm-fit-from-a-business-perspective-c"
-          }
-         ],
-         "anchor": "element-e5-thematic-fit-d"
-        },
-        {
-         "code": "E6",
-         "label": "Sell-side earnings momentum",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e6-sell-side-earnings-momentum-nr"
-        }
-       ],
-       "anchor": "group-1-case-momentum-d"
-      },
-      {
-       "code": "GROUP 2",
-       "label": "Case simplicity",
-       "grade": "B",
-       "elements": [
-        {
-         "code": "E7",
-         "label": "Required case simplicity guardrails",
-         "grade": "B",
-         "ras": [
-          {
-           "code": "RA1",
-           "label": "Focused bet",
-           "grade": "B",
-           "cqs": [],
-           "anchor": "e7-ra1-focused-bet-b"
-          },
-          {
-           "code": "RA2",
-           "label": "Narrow perimeter",
-           "grade": "A",
-           "cqs": [],
-           "anchor": "e7-ra2-narrow-perimeter-a"
-          },
-          {
-           "code": "RA3",
-           "label": "Zero headwinds",
-           "grade": "D",
-           "cqs": [],
-           "anchor": "e7-ra3-zero-headwinds-d"
-          },
-          {
-           "code": "RA4",
-           "label": "Handful of change-from-current items",
-           "grade": "B",
-           "cqs": [],
-           "anchor": "e7-ra4-handful-of-change-from-current-items-b"
-          },
-          {
-           "code": "RA5",
-           "label": "Conservative investor relations",
-           "grade": "A",
-           "cqs": [],
-           "anchor": "e7-ra5-conservative-investor-relations-a"
-          }
-         ],
-         "anchor": "element-e7-required-case-simplicity-guardrails-b"
-        },
-        {
-         "code": "E8",
-         "label": "Fit with acceptable case setups",
-         "grade": "C",
-         "ras": [
-          {
-           "code": "RA1",
-           "label": "Mis-modelled, high-quality earnings upgrader",
-           "grade": "C",
-           "cqs": [],
-           "anchor": "e8-ra1-mis-modelled-high-quality-earnings-upgrader-c"
-          },
-          {
-           "code": "RA2",
-           "label": "Big demand change-driven upgrade",
-           "grade": "D",
-           "cqs": [],
-           "anchor": "e8-ra2-big-demand-change-driven-upgrade-d"
-          },
-          {
-           "code": "RA3",
-           "label": "Strong corporate change driven upgrade",
-           "grade": "C",
-           "cqs": [],
-           "anchor": "e8-ra3-strong-corporate-change-driven-upgrade-c"
-          },
-          {
-           "code": "RA4",
-           "label": "Change-from-current clearing in a high-quality compounder",
-           "grade": "B",
-           "cqs": [],
-           "anchor": "e8-ra4-change-from-current-clearing-in-a-high-quality-compou"
-          },
-          {
-           "code": "RA5",
-           "label": "Huge change-from-current clearing event in solid quality",
-           "grade": "D",
-           "cqs": [],
-           "anchor": "e8-ra5-huge-change-from-current-clearing-event-in-solid-qual"
-          },
-          {
-           "code": "RA6",
-           "label": "Trough-on-trough turn in solid quality cyclical",
-           "grade": "F",
-           "cqs": [],
-           "anchor": "e8-ra6-trough-on-trough-turn-in-solid-quality-cyclical-f"
-          },
-          {
-           "code": "RA7",
-           "label": "Fit with unacceptable case setups",
-           "grade": "B",
-           "cqs": [],
-           "anchor": "e8-ra7-fit-with-unacceptable-case-setups-b"
-          },
-          {
-           "code": "RA8",
-           "label": "Fit with false-friend case setups",
-           "grade": "C",
-           "cqs": [],
-           "anchor": "e8-ra8-fit-with-false-friend-case-setups-c"
-          }
-         ],
-         "anchor": "element-e8-fit-with-acceptable-case-setups-c"
-        }
-       ],
-       "anchor": "group-2-case-simplicity-b"
-      },
-      {
-       "code": "GROUP 3",
-       "label": "Core philosophy",
-       "grade": "B",
-       "elements": [
-        {
-         "code": "E9",
-         "label": "Great operator",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e9-great-operator-nr"
-        },
-        {
-         "code": "E10",
-         "label": "Advantaged business and widening competitive advantage",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e10-advantaged-business-and-widening-competitive-adv"
-        },
-        {
-         "code": "E11",
-         "label": "Value-chain dynamics",
-         "grade": "B",
-         "ras": [
-          {
-           "code": "RA1",
-           "label": "Demand side strong or fragile",
-           "grade": "B",
-           "cqs": [],
-           "anchor": "e11-ra1-demand-side-strong-or-fragile-b"
-          },
-          {
-           "code": "RA2",
-           "label": "Competitive supportiveness or aggression",
-           "grade": "C",
-           "cqs": [],
-           "anchor": "e11-ra2-competitive-supportiveness-or-aggression-c"
-          },
-          {
-           "code": "RA3",
-           "label": "Disruption forces",
-           "grade": "C",
-           "cqs": [],
-           "anchor": "e11-ra3-disruption-forces-c"
-          },
-          {
-           "code": "RA4",
-           "label": "Political and regulatory",
-           "grade": "B",
-           "cqs": [],
-           "anchor": "e11-ra4-political-and-regulatory-b"
-          },
-          {
-           "code": "RA5",
-           "label": "Supportive supplier side",
-           "grade": "B",
-           "cqs": [],
-           "anchor": "e11-ra5-supportive-supplier-side-b"
-          }
-         ],
-         "anchor": "element-e11-value-chain-dynamics-b"
-        },
-        {
-         "code": "E12",
-         "label": "Supportive industry structure",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e12-supportive-industry-structure-nr"
-        },
-        {
-         "code": "E13",
-         "label": "High secular growth potential",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e13-high-secular-growth-potential-nr"
-        }
-       ],
-       "anchor": "group-3-core-philosophy-b"
-      },
-      {
-       "code": "GROUP 4",
-       "label": "Case riskiness",
-       "grade": "C",
-       "elements": [
-        {
-         "code": "E15",
-         "label": "Invalidating attributes",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e15-invalidating-attributes-nr"
-        },
-        {
-         "code": "E16",
-         "label": "Strenuously seek-to-avoid attributes",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e16-strenuously-seek-to-avoid-attributes-nr"
-        },
-        {
-         "code": "E17",
-         "label": "Capital-constraining attributes",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e17-capital-constraining-attributes-nr"
-        },
-        {
-         "code": "E18",
-         "label": "Clear transmission mechanism, inputs to earnings per share",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e18-clear-transmission-mechanism-inputs-to-earnings-"
-        },
-        {
-         "code": "E19",
-         "label": "Monitorable transmission mechanism, leading tracking indicators to earnings per share",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e19-monitorable-transmission-mechanism-leading-track"
-        }
-       ],
-       "anchor": "group-4-case-riskiness-c"
-      },
-      {
-       "code": "GROUP 5",
-       "label": "Case optionality",
-       "grade": null,
-       "elements": [
-        {
-         "code": "E20",
-         "label": "Nice-to-have attributes",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e20-nice-to-have-attributes-nr"
-        }
-       ],
-       "anchor": "group-5-case-optionality-nr"
-      }
-     ],
-     "anchor": "c-2-pillar-ii-case-building-blocks-c"
-    },
-    {
-     "roman": "III",
-     "label": "Investment case components",
-     "grade": null,
-     "elements": [],
-     "groups": [],
-     "anchor": "section-d-pillar-iii-investment-case-components"
     }
    ]
   },
@@ -212548,239 +212145,1105 @@
    ]
   },
   "NIBE.B-SE": {
-   "stage": "Triaging",
-   "date": "2026-07-20",
+   "stage": "Early-Stage Assessment",
+   "date": "2026-12-03",
    "source_memo": "memo.md",
    "master": [
     {
-     "code": "MR1",
-     "label": "Technical momentum",
-     "grade": "C",
-     "anchor": "mr1-technical-momentum-a"
+     "code": "Master Rating 1",
+     "label": "Thesis's Change Forces' Strength",
+     "grade": "F",
+     "anchor": ""
     },
     {
-     "code": "MR2",
-     "label": "Sell-side earnings momentum",
-     "grade": "A",
-     "anchor": "mr2-sell-side-earnings-momentum-d"
-    },
-    {
-     "code": "MR3",
-     "label": "Thematic fit",
+     "code": "Master Rating 2",
+     "label": "Foundations' Robustness",
      "grade": "D",
-     "anchor": "mr3-thematic-fit-d"
+     "anchor": ""
     },
     {
-     "code": "MR4",
-     "label": "Case change elements",
+     "code": "Master Rating 3",
+     "label": "Setups' Fit/Crispness",
      "grade": "D",
-     "anchor": "mr4-pillar-i-case-change-elements-d"
+     "anchor": ""
     },
     {
-     "code": "MR5",
-     "label": "Case building blocks",
+     "code": "Master Rating 4",
+     "label": "Case Riskiness",
      "grade": "D",
-     "anchor": "mr5-pillar-ii-case-building-blocks-d"
+     "anchor": ""
     },
     {
-     "code": "MR6",
-     "label": "Investment case components",
+     "code": "Master Rating 5",
+     "label": "Sell-side Momentum",
      "grade": "NR",
-     "anchor": "mr6-pillar-iii-investment-case-components-nr"
+     "anchor": ""
+    },
+    {
+     "code": "Master Rating 6",
+     "label": "Thematic Fit/Momentum",
+     "grade": "NR",
+     "anchor": ""
+    },
+    {
+     "code": "Master Rating 7",
+     "label": "Technical Momentum",
+     "grade": "NR",
+     "anchor": ""
+    },
+    {
+     "code": "Master Rating 8",
+     "label": "TSR/Valuation",
+     "grade": "NR",
+     "anchor": ""
     }
    ],
-   "pillars": [
+   "pillars": [],
+   "memo_schema": "v2-conveyor",
+   "headline": {},
+   "building_blocks": {},
+   "bbs": [
     {
-     "roman": "I",
-     "label": "Case change elements",
-     "grade": "D",
+     "code": "BB1",
+     "label": "The memo's twelve topics (judged scores, re-cut grades)",
+     "question": "",
+     "grade": "NR",
      "elements": [
       {
-       "code": "E1",
-       "label": "Required input change forces",
+       "code": "T1",
+       "label": "Tailwinds in the operating environment | 45 | F | 112th of 151",
+       "question": "Tailwinds in the operating environment",
+       "grade": "F",
+       "ras": []
+      },
+      {
+       "code": "T2",
+       "label": "Internal change forces | 59 | D | 97th of 151",
+       "question": "Internal change forces",
        "grade": "D",
-       "ras": [],
-       "anchor": "element-e1-required-input-change-forces-d"
+       "ras": []
       },
       {
-       "code": "E2",
-       "label": "Required case outputs",
-       "grade": null,
-       "ras": [],
-       "anchor": "element-e2-required-case-outputs-nr"
+       "code": "T3",
+       "label": "Value chain, structure, model, financials, management | 50 | D | 109th of 151",
+       "question": "Value chain, structure, model, financials, management",
+       "grade": "D",
+       "ras": []
       },
       {
-       "code": "E3",
-       "label": "Sufficient TSR / valuation upside",
-       "grade": null,
-       "ras": [],
-       "anchor": "element-e3-sufficient-tsr-valuation-upside-nr"
+       "code": "T4",
+       "label": "Conservatism of guidance and record of delivery | 41 | D | 112th of 151",
+       "question": "Conservatism of guidance and record of delivery",
+       "grade": "D",
+       "ras": []
+      },
+      {
+       "code": "T5",
+       "label": "Pricing power, leverage, cost control, feedback loops | 50 | D | 94th of 151",
+       "question": "Pricing power, leverage, cost control, feedback loops",
+       "grade": "D",
+       "ras": []
+      },
+      {
+       "code": "T6",
+       "label": "Forecast financials | 76 | B | 63rd of 151",
+       "question": "Forecast financials",
+       "grade": "B",
+       "ras": []
+      },
+      {
+       "code": "T7",
+       "label": "Scope for upgrades over 6 to 12 months | 24 | F | 132nd of 151",
+       "question": "Scope for upgrades over 6 to 12 months",
+       "grade": "F",
+       "ras": []
+      },
+      {
+       "code": "T8",
+       "label": "Current momentum | 90 | A | 7th of 151",
+       "question": "Current momentum",
+       "grade": "A",
+       "ras": []
+      },
+      {
+       "code": "T9",
+       "label": "Riskiness and simplicity of forecasts | 37 | D | 102nd of 151",
+       "question": "Riskiness and simplicity of forecasts",
+       "grade": "D",
+       "ras": []
+      },
+      {
+       "code": "T10",
+       "label": "Position in the lifecycle | 46 | D | 111th of 151",
+       "question": "Position in the lifecycle",
+       "grade": "D",
+       "ras": []
+      },
+      {
+       "code": "T11",
+       "label": "The fair multiple | 75 | B | 57th of 151",
+       "question": "The fair multiple",
+       "grade": "B",
+       "ras": []
+      },
+      {
+       "code": "T12",
+       "label": "Total shareholder return | 57 | C | 93rd of 151",
+       "question": "Total shareholder return",
+       "grade": "C",
+       "ras": []
       }
-     ],
-     "groups": [],
-     "anchor": "c-1-pillar-i-case-change-elements-d"
+     ]
     },
     {
-     "roman": "II",
-     "label": "Case building blocks",
+     "code": "BB2",
+     "label": "First layer: the foundational components",
+     "question": "",
+     "grade": "NR",
+     "elements": [
+      {
+       "code": "G1",
+       "label": "External change forces (group judgement) | 42 | D | 76th of 103",
+       "question": "External change forces",
+       "grade": "D",
+       "ras": [
+        {
+         "code": "C-01",
+         "label": "To what extent is end-market demand changing, structurally or cyclica… | 55 | D | 64th of 103",
+         "question": "To what extent is end-market demand changing, structurally or cyclically, and with how much visibility? (A cyclical swing counts when it has two-plus years of visibility.)",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "C-02",
+         "label": "To what extent, and in which direction, is competitive intensity chan… | 22 | F | 96th of 103",
+         "question": "To what extent, and in which direction, is competitive intensity changing?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-03",
+         "label": "To what extent is a disruption force strengthening or being disproved… | 33 | F | 97th of 103",
+         "question": "To what extent is a disruption force strengthening or being disproved, and in which direction does it act on the company?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-04",
+         "label": "To what extent is political or regulatory change under way, and how d… | 45 | D | 63rd of 103",
+         "question": "To what extent is political or regulatory change under way, and how does it bear on the company?",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "C-05",
+         "label": "How are input costs, input availability and supplier concentration ch… | 46 | C | 36th of 103",
+         "question": "How are input costs, input availability and supplier concentration changing, and is the net effect a headwind or a tailwind?",
+         "grade": "C",
+         "cqs": []
+        },
+        {
+         "code": "C-06",
+         "label": "Where is the company's own revenue and demand cycle, and to what exte… | 64 | C+ | 28th of 103",
+         "question": "Where is the company's own revenue and demand cycle, and to what extent is it turning?",
+         "grade": "C",
+         "cqs": []
+        },
+        {
+         "code": "C-07",
+         "label": "To what extent is a macro force acting on the company, on its sector… | 42 | C- | 40th of 103",
+         "question": "To what extent is a macro force acting on the company, on its sector and on its industry, and at which level does it bite hardest?",
+         "grade": "C",
+         "cqs": []
+        },
+        {
+         "code": "C-08",
+         "label": "To what extent is a key driver at the industry or sector level accele… | 62 | D | 54th of 103",
+         "question": "To what extent is a key driver at the industry or sector level accelerating the company's demand?",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "C-09",
+         "label": "What other material external dynamic, positive or negative, is at wor… | 43 | no grade",
+         "question": "What other material external dynamic, positive or negative, is at work?",
+         "grade": "NR",
+         "cqs": []
+        },
+        {
+         "code": "C-10",
+         "label": "Taking each sector and industry thematic driver in turn, and then all… | 42 | F | 76th of 103",
+         "question": "Taking each sector and industry thematic driver in turn, and then all of the above together: how strong are the external headwinds and how strong are the tailwinds at value-chain, industry and sector level, and what is the overall external change picture?",
+         "grade": "F",
+         "cqs": []
+        }
+       ]
+      },
+      {
+       "code": "G2",
+       "label": "Internal change forces (group judgement) | 58 | D | 60th of 103",
+       "question": "Internal change forces",
+       "grade": "D",
+       "ras": [
+        {
+         "code": "C-11",
+         "label": "To what extent have the chief executive, or other key leaders (e.g. f… | 56 | C | 39th of 103",
+         "question": "To what extent have the chief executive, or other key leaders (e.g. finance director, operations director, board, division heads, etc.) or other key actors (e.g. activists, major shareholders) changed, and what does the change signal?",
+         "grade": "C",
+         "cqs": []
+        },
+        {
+         "code": "C-12",
+         "label": "To what extent have the strategy or the strategic priorities changed,… | 55 | F | 75th of 103",
+         "question": "To what extent have the strategy or the strategic priorities changed, and how well is the change articulated and resourced? (choices)",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-13",
+         "label": "To what extent has financial guidance been raised, or have mid-term t… | 46 | D | 63rd of 103",
+         "question": "To what extent has financial guidance been raised, or have mid-term targets or capital-markets-day ambitions been set or raised? (choices)",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "C-14",
+         "label": "To what extent are standards improving in execution, operational meas… | 66 | B+ | 15th of 103",
+         "question": "To what extent are standards improving in execution, operational measures, governance or cost discipline? (choices and actions)",
+         "grade": "B",
+         "cqs": []
+        },
+        {
+         "code": "C-15",
+         "label": "To what extent is the company reducing its perimeter or composition,… | 48 | D | 71st of 103",
+         "question": "To what extent is the company reducing its perimeter or composition, through divestments, simplification or exits from low-return units? (actions)",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "C-16",
+         "label": "To what extent is the company entering new geographic or product mark… | 50 | F | 87th of 103",
+         "question": "To what extent is the company entering new geographic or product markets, and how sensibly? (actions)",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-17",
+         "label": "To what extent is the company raising prices in real terms (above cos… | 30 | F | 94th of 103",
+         "question": "To what extent is the company raising prices in real terms (above cost inflation), and are the rises real, merely nominal, or so far only latent or plausible and increasingly noted by management? (actions)",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-18",
+         "label": "To what extent is the company stepping up mergers and acquisitions, a… | 56 | C+ | 29th of 103",
+         "question": "To what extent is the company stepping up mergers and acquisitions, and how strategically sensible, disciplined and well integrated are they? (actions)",
+         "grade": "C",
+         "cqs": []
+        },
+        {
+         "code": "C-19",
+         "label": "To what extent is the company making more use of its balance sheet (f… | 47 | D | 65th of 103",
+         "question": "To what extent is the company making more use of its balance sheet (for investment, acquisitions or returns), or stepping up shareholder returns (a buyback starting or increasing, a special or progressive dividend), or is management increasingly mooting either? (actions)",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "C-20",
+         "label": "What other material positive corporate change forces are present/plau… | 62 | no grade",
+         "question": "What other material positive corporate change forces are present/plausible?",
+         "grade": "NR",
+         "cqs": []
+        },
+        {
+         "code": "C-21",
+         "label": "Taken together, how strong, broad and well-resourced are the positive… | 60 | D | 60th of 103",
+         "question": "Taken together, how strong, broad and well-resourced are the positive corporate changes under way?",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "C-86",
+         "label": "What negative corporate change developments are present/plausible? | 42 | C+ | 27th of 103",
+         "question": "What negative corporate change developments are present/plausible?",
+         "grade": "C",
+         "cqs": []
+        },
+        {
+         "code": "C-87",
+         "label": "To what extent have key controlling actors (e.g. activists, major sha… | 50 | D | 34th of 103",
+         "question": "To what extent have key controlling actors (e.g. activists, major shareholders) indicated scope for change in strategy/approach?",
+         "grade": "D",
+         "cqs": []
+        }
+       ]
+      },
+      {
+       "code": "G3",
+       "label": "Stock market narrative (group judgement) | 38 | F | 82nd of 103",
+       "question": "Stock market narrative",
+       "grade": "F",
+       "ras": [
+        {
+         "code": "C-22",
+         "label": "What staircase of novel positive developments lies ahead: which new,… | 38 | F | 83rd of 103",
+         "question": "What staircase of novel positive developments lies ahead: which new, dated things can the market look forward to within the next 6 months, in months 6 to 18, and in months 18 to 36; how novel is each; and how well-founded?",
+         "grade": "F",
+         "cqs": []
+        }
+       ]
+      },
+      {
+       "code": "G4",
+       "label": "Industry and Value Chain (group judgement) | 37 | F | 97th of 103",
+       "question": "Industry and Value Chain",
+       "grade": "F",
+       "ras": [
+        {
+         "code": "C-24",
+         "label": "Where does the company rank by market share or size for its activity… | 62 | D | 56th of 103",
+         "question": "Where does the company rank by market share or size for its activity or product, and how far is it from the number one or two position?",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "C-25",
+         "label": "How concentrated is the market: do the top five hold more than 30 per… | 46 | D | 77th of 103",
+         "question": "How concentrated is the market: do the top five hold more than 30 percent, and how steep is the share distribution (for example, do the top five hold five times the share of numbers six to ten)?",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "C-26",
+         "label": "How stable are market shares over time, and what share have new entra… | 40 | F | 82nd of 103",
+         "question": "How stable are market shares over time, and what share have new entrants taken over the last three to five years?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-27",
+         "label": "To what extent does market share consolidate over time towards the la… | 40 | F | 84th of 103",
+         "question": "To what extent does market share consolidate over time towards the largest competitors, and towards the most advantaged ones (not necessarily the largest or most established), and is this company among them?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-28",
+         "label": "What is competitors' attitude to competition: do they put margin and… | 20 | F | 101st of 103",
+         "question": "What is competitors' attitude to competition: do they put margin and return on capital first, or volume first; are they benign and cooperative, or willing to suffer losses; and do industry prices fall when volume falls?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-29",
+         "label": "How stable is that attitude, and how has it changed over the last eig… | 25 | F | 97th of 103",
+         "question": "How stable is that attitude, and how has it changed over the last eighteen months to three years: do competitors show 'Michael O'Leary' instability (hard to predict, situation-dependent, reactive), and would they launch a 'shark attack' on industry pricing if they sensed weakness?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-31",
+         "label": "Taken together, how supportive is the industry structure, and how fra… | 36 | F | 96th of 103",
+         "question": "Taken together, how supportive is the industry structure, and how fragile is that support?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-32",
+         "label": "How is customer demand behaving: to what extent does it support the t… | 45 | F | 82nd of 103",
+         "question": "How is customer demand behaving: to what extent does it support the thesis, and how fragile is that support?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-33",
+         "label": "To what extent are the route to market and the intermediaries helping… | 42 | F | 84th of 103",
+         "question": "To what extent are the route to market and the intermediaries helping or hindering the company, and how fragile is that?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-34",
+         "label": "How are existing competitors behaving, does that help or hurt the com… | 38 | F | 84th of 103",
+         "question": "How are existing competitors behaving, does that help or hurt the company, and how fragile is the company's position against them?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-35",
+         "label": "To what extent are new entrants (from adjacent markets; standard entr… | 30 | F | 96th of 103",
+         "question": "To what extent are new entrants (from adjacent markets; standard entrants; orthogonal or innovative entrants) entering or threatening this market, and how much of a threat is each type?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-36",
+         "label": "To what extent are substitutes or alternatives (other ways for custom… | 48 | D | 59th of 103",
+         "question": "To what extent are substitutes or alternatives (other ways for customers to solve the problems the company's products solve) a threat, and how is that changing?",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "C-37",
+         "label": "What are regulators and political actors doing, does it help or hurt… | 44 | D | 71st of 103",
+         "question": "What are regulators and political actors doing, does it help or hurt the company, and how fragile is that position?",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "C-38",
+         "label": "On whom in the value chain are disruption forces acting (demand, comp… | 28 | F | 97th of 103",
+         "question": "On whom in the value chain are disruption forces acting (demand, competition, regulators and political actors, suppliers, any other actor), how is each acting, and how fragile do they leave the company's position?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-39",
+         "label": "Where relevant or material, how are suppliers behaving: a support to… | 52 | C- | 46th of 103",
+         "question": "Where relevant or material, how are suppliers behaving: a support to the company, or a source of risk?",
+         "grade": "C",
+         "cqs": []
+        },
+        {
+         "code": "C-84",
+         "label": "What do historical precedents, rules of thumb and the empirical evide… | 36 | F | 83rd of 103",
+         "question": "What do historical precedents, rules of thumb and the empirical evidence show about how companies in this sector and industry have typically generated share price, financial and operational outperformance, and underperformance, and to what extent does this company fit those patterns?",
+         "grade": "F",
+         "cqs": []
+        }
+       ]
+      },
+      {
+       "code": "G5",
+       "label": "Company - Competitive advantage (group judgement) | 45 | F | 79th of 103",
+       "question": "Company - Competitive advantage",
+       "grade": "F",
+       "ras": [
+        {
+         "code": "C-41",
+         "label": "Which sustainable relative competitive advantages or moats does the c… | 52 | D | 72nd of 103",
+         "question": "Which sustainable relative competitive advantages or moats does the company hold (customer-related; production-related; scale-based; regulatory or political; culture or knowledge), how strong is each, and are they widening or narrowing?",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "C-42",
+         "label": "How large is the company's scale relative to competitors and other ac… | 48 | D | 67th of 103",
+         "question": "How large is the company's scale relative to competitors and other actors (revenue, headcount and so on), and what does that scale confer?",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "C-43",
+         "label": "How large is the realistic total addressable market relative to the c… | 52 | D | 72nd of 103",
+         "question": "How large is the realistic total addressable market relative to the company, and what rate of growth does it allow for over the mid term?",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "C-44",
+         "label": "How high is the company's surplus customer utility against competing… | 48 | F | 90th of 103",
+         "question": "How high is the company's surplus customer utility against competing or alternative offerings, and is it leading, or at least demonstrably not inferior? (Hard to prove, easier to disprove; the aim is to disprove inferiority at Early-Stage and Deep Dive, for example Sophos, Bytes.)",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-45",
+         "label": "To what extent does the company have, and use, demonstrable pricing p… | 37 | D | 59th of 103",
+         "question": "To what extent does the company have, and use, demonstrable pricing power with minimal erosion of its relative surplus customer utility, shown by evidence of application rather than conjecture?",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "C-46",
+         "label": "To what extent does the company share its scale economies with custom… | 28 | F | 83rd of 103",
+         "question": "To what extent does the company share its scale economies with customers, stated or de facto, in its messaging, strategy, culture or values?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-47",
+         "label": "To what extent do gravitational or mechanical forces, rather than her… | 42 | F | 79th of 103",
+         "question": "To what extent do gravitational or mechanical forces, rather than heroic company dynamism, improve the company's competitive advantage and its financial outputs against peers with each period that passes?",
+         "grade": "F",
+         "cqs": []
+        }
+       ]
+      },
+      {
+       "code": "G6",
+       "label": "Company - Economic strength (group judgement) | 46 | D | 61st of 103",
+       "question": "Company - Economic strength",
+       "grade": "D",
+       "ras": [
+        {
+         "code": "C-49",
+         "label": "What earnings-per-share growth is the company generating, with what r… | 52 | C | 36th of 103",
+         "question": "What earnings-per-share growth is the company generating, with what revenue growth, and how durable is it?",
+         "grade": "C",
+         "cqs": []
+        },
+        {
+         "code": "C-50",
+         "label": "How much immediate scope is there to deploy capital or operating spen… | 55 | C- | 42nd of 103",
+         "question": "How much immediate scope is there to deploy capital or operating spend at a high return on new invested capital for three to five years, and what does that mean for mid- and long-term potential and the fair multiple?",
+         "grade": "C",
+         "cqs": []
+        },
+        {
+         "code": "C-51",
+         "label": "How high are the returns on capital: post-tax return on new invested… | 40 | F | 77th of 103",
+         "question": "How high are the returns on capital: post-tax return on new invested capital, on capital employed and on tangible capital?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-52",
+         "label": "How high is the conversion of net income into free cash flow, and how… | 50 | C- | 48th of 103",
+         "question": "How high is the conversion of net income into free cash flow, and how do net working capital and similar items behave?",
+         "grade": "C",
+         "cqs": []
+        },
+        {
+         "code": "C-53",
+         "label": "How high are gross and operating profit margins, and how are they tre… | 56 | C- | 44th of 103",
+         "question": "How high are gross and operating profit margins, and how are they trending?",
+         "grade": "C",
+         "cqs": []
+        },
+        {
+         "code": "C-54",
+         "label": "How clean is the earnings base: how large is the gap between adjusted… | 50 | C | 35th of 103",
+         "question": "How clean is the earnings base: how large is the gap between adjusted and reported earnings; do one-offs, capitalised costs or other items flatter it; and does the tax rate or any other non-obvious leakage erode earnings per share?",
+         "grade": "C",
+         "cqs": []
+        },
+        {
+         "code": "C-75",
+         "label": "How material is the fixed-cost operating leverage: how much does a gi… | 56 | C+ | 29th of 103",
+         "question": "How material is the fixed-cost operating leverage: how much does a given change in revenue move operating profit, and how wide a range of outcomes does that create?",
+         "grade": "C",
+         "cqs": []
+        },
+        {
+         "code": "C-76",
+         "label": "How material is the financial leverage or gearing: how much does it a… | 55 | D | 61st of 103",
+         "question": "How material is the financial leverage or gearing: how much does it amplify earnings per share and risk, and how comfortable is it?",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "C-77",
+         "label": "How much of each major part of the cost base is cuttable or reducible? | 55 | C | 36th of 103",
+         "question": "How much of each major part of the cost base is cuttable or reducible?",
+         "grade": "C",
+         "cqs": []
+        },
+        {
+         "code": "C-78",
+         "label": "Beyond cutting costs, how much plausible scope is there to improve th… | 60 | D | 55th of 103",
+         "question": "Beyond cutting costs, how much plausible scope is there to improve the financial outputs over the mid term; do peer precedents show it is achievable; would it come from a few big areas or many small ones; and is it congruent with the stated strategy?",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "C-79",
+         "label": "How narrow is the business perimeter (number of countries and busines… | 35 | D | 73rd of 103",
+         "question": "How narrow is the business perimeter (number of countries and business lines), how is it changing, and what does that mean for predictability?",
+         "grade": "D",
+         "cqs": []
+        }
+       ]
+      },
+      {
+       "code": "G7",
+       "label": "Company - Management (group judgement) | 58 | C | 41st of 103",
+       "question": "Company - Management",
+       "grade": "C",
+       "ras": [
+        {
+         "code": "C-55",
+         "label": "How big is the company's ambition or vision (a force: growth as a pri… | 80 | B+ | 11th of 103",
+         "question": "How big is the company's ambition or vision (a force: growth as a priority, outcompeting, innovating, adapting, pushing), particularly in relation to peers?",
+         "grade": "B",
+         "cqs": []
+        },
+        {
+         "code": "C-56",
+         "label": "How great and smart is the strategy, with right and bold strategic pr… | 48 | F | 88th of 103",
+         "question": "How great and smart is the strategy, with right and bold strategic priorities (an enabler): widening the moat over the mid term, growth as a priority, and a dynamic strategy that can capitalise on a plausible range of environments?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-57",
+         "label": "How great is the chief executive, judged by actions rather than conje… | 62 | C | 39th of 103",
+         "question": "How great is the chief executive, judged by actions rather than conjecture (an enabler, not an ossifier)?",
+         "grade": "C",
+         "cqs": []
+        },
+        {
+         "code": "C-57b",
+         "label": "How high a priority is hiring well for the chief executive, and how g… | 48 | D | 59th of 103",
+         "question": "How high a priority is hiring well for the chief executive, and how great is the leadership team the chief executive has built (an enabler)?",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "C-58",
+         "label": "How well resourced and invested is the whole business (a buffer; an a… | 55 | D | 59th of 103",
+         "question": "How well resourced and invested is the whole business (a buffer; an ant colony: built yesterday for resilience)?",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "C-59",
+         "label": "How holistic and congruent is the culture, with alignment across the… | 66 | B | 19th of 103",
+         "question": "How holistic and congruent is the culture, with alignment across the total system (as at Lifco, Avanza or Ryanair)? Such that the goals, strategy, culture, execution, decisions are congruent, holistic and symbiotic?",
+         "grade": "B",
+         "cqs": []
+        },
+        {
+         "code": "C-60",
+         "label": "How clear, straightforward and helpful is the company's communication… | 40 | F | 95th of 103",
+         "question": "How clear, straightforward and helpful is the company's communication, including on the strategy and the driver transmission mechanism?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-61",
+         "label": "How strong is the company's record of acting, not just talking: a rec… | 72 | B | 22nd of 103",
+         "question": "How strong is the company's record of acting, not just talking: a recent record of huge delivery and action, and a mid-term track record of delivery, not misses or justifications, whatever the environment (outperforming in tougher ones is even better), beyond its records against guidance and estimates?",
+         "grade": "B",
+         "cqs": []
+        },
+        {
+         "code": "C-62",
+         "label": "To what extent does the company hold outlier standards, driving highe… | 57 | C- | 46th of 103",
+         "question": "To what extent does the company hold outlier standards, driving higher, faster and better, with a record of out-executing competitors?",
+         "grade": "C",
+         "cqs": []
+        },
+        {
+         "code": "C-63",
+         "label": "Explain, with the evidence, the extent to which the company puts shar… | 52 | C | 36th of 103",
+         "question": "Explain, with the evidence, the extent to which the company puts shareholders first, ahead of management, and how prudent its governance is (scaffolding put in place even where it was not needed): what does the evidence show, and why?",
+         "grade": "C",
+         "cqs": []
+        },
+        {
+         "code": "C-64",
+         "label": "To what extent is the company an enlightened capital allocator and a… | 32 | F | 80th of 103",
+         "question": "To what extent is the company an enlightened capital allocator and a dynamic repurchaser of its shares, not just an operator or generator, with a record of allocating capital at a high return on new invested capital?",
+         "grade": "F",
+         "cqs": []
+        }
+       ]
+      },
+      {
+       "code": "G8",
+       "label": "Sell-side estimates (group judgement) | 42 | D | 64th of 103",
+       "question": "Sell-side estimates",
+       "grade": "D",
+       "ras": [
+        {
+         "code": "C-67",
+         "label": "How do the sell-side's forecasts for the next one to three years comp… | 38 | F | 82nd of 103",
+         "question": "How do the sell-side's forecasts for the next one to three years compare with the last one to five years, for the main financial statement line items in particular and the granular working up to them, and how credible is the gap given the change forces and foundations found above?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-69",
+         "label": "What is the company's record of missing, meeting or beating guidance… | 45 | D | 55th of 103",
+         "question": "What is the company's record of missing, meeting or beating guidance and sell-side estimates over the last one, three and five years, including in comparable environmental conditions?",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "C-74",
+         "label": "To what extent have sell-side estimates been cut deeply and fully acr… | 52 | C | 35th of 103",
+         "question": "To what extent have sell-side estimates been cut deeply and fully across all analysts, and has company guidance recently been rebased lower, or more aggressively kitchen-sinked or sandbagged?",
+         "grade": "C",
+         "cqs": []
+        }
+       ]
+      },
+      {
+       "code": "G9",
+       "label": "Guidance (group judgement) | 40 | F | 77th of 103",
+       "question": "Guidance",
+       "grade": "F",
+       "ras": [
+        {
+         "code": "C-68",
+         "label": "To what extent is company guidance above or below sell-side consensus… | 42 | F | 84th of 103",
+         "question": "To what extent is company guidance above or below sell-side consensus for this financial year and next financial year, and why?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-70",
+         "label": "Beyond meeting or beating, what is the record, nature and behaviour o… | 42 | D | 59th of 103",
+         "question": "Beyond meeting or beating, what is the record, nature and behaviour of the company and its chief executive in upgrading guidance?",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "C-71",
+         "label": "How conservative is current guidance for the next one to three years… | 42 | F | 80th of 103",
+         "question": "How conservative is current guidance for the next one to three years against the last one to five years, adjusted for the difference in input change forces versus the past?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-72",
+         "label": "How specific is the guidance: built from stated building blocks, or v… | 30 | F | 91st of 103",
+         "question": "How specific is the guidance: built from stated building blocks, or vague about how results come about?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-73",
+         "label": "What else is material or uncommon about the company's guidance or inv… | 35 | F | 80th of 103",
+         "question": "What else is material or uncommon about the company's guidance or investor relations?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "C-85",
+         "label": "To what extent is informal/qualitative company commentary above or be… | 45 | F | 77th of 103",
+         "question": "To what extent is informal/qualitative company commentary above or below formal guidance and sell-side consensus for this financial year and next financial year, and why?",
+         "grade": "F",
+         "cqs": []
+        }
+       ]
+      },
+      {
+       "code": "G10",
+       "label": "Risks (group judgement) | 44 | C- | 44th of 103",
+       "question": "Risks",
+       "grade": "C",
+       "ras": [
+        {
+         "code": "C-80",
+         "label": "To what extent has the core growth engine decelerated over the last t… | 76 | B+ | 15th of 103",
+         "question": "To what extent has the core growth engine decelerated over the last twelve months: is the revenue growth rate running below the company's own normal rate, and is the input change force itself slowing?",
+         "grade": "B",
+         "cqs": []
+        },
+        {
+         "code": "C-81",
+         "label": "What fundamental risks are there that are sudden, high-magnitude and… | 45 | C- | 48th of 103",
+         "question": "What fundamental risks are there that are sudden, high-magnitude and low-probability, and how plausible and how large is each?",
+         "grade": "C",
+         "cqs": []
+        },
+        {
+         "code": "C-82",
+         "label": "What perception- or sentiment-driven risks are there that are sudden… | 35 | C+ | 21st of 103",
+         "question": "What perception- or sentiment-driven risks are there that are sudden and high-magnitude, including events elsewhere in the sector, theme or market that could hit the share price whatever the company's own fundamentals?",
+         "grade": "C",
+         "cqs": []
+        },
+        {
+         "code": "C-83",
+         "label": "How far could the shares fall to a fair trough multiple? | 45 | D | 61st of 103",
+         "question": "How far could the shares fall to a fair trough multiple?",
+         "grade": "D",
+         "cqs": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "code": "BB3",
+     "label": "Second layer: the operating and financial model",
+     "question": "",
+     "grade": "NR",
+     "elements": [
+      {
+       "code": "G1",
+       "label": "Financial forecasts (group judgement) | 43 | D | 66th of 103",
+       "question": "Financial forecasts",
+       "grade": "D",
+       "ras": [
+        {
+         "code": "P-01",
+         "label": "After assessing the fixed-cost operating leverage in greater detail,… | 52 | D | 48th of 103",
+         "question": "After assessing the fixed-cost operating leverage in greater detail, how is it likely to shape the main financial line items over the next 18 months to four years, against the last four to six years?",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "P-02",
+         "label": "After assessing the financial leverage in greater detail, how is it l… | 48 | D | 65th of 103",
+         "question": "After assessing the financial leverage in greater detail, how is it likely to shape earnings per share and the balance sheet over the next 18 months to four years?",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "P-03",
+         "label": "After assessing the scope for cost elimination and efficiency in grea… | 42 | D | 69th of 103",
+         "question": "After assessing the scope for cost elimination and efficiency in greater detail, how much is likely to reach the main financial line items over the next 18 months to four years, and when?",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "P-04",
+         "label": "After assessing the pricing power in greater detail, how is price lik… | 25 | F | 91st of 103",
+         "question": "After assessing the pricing power in greater detail, how is price likely to contribute to revenue and margin over the next 18 months to four years?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "P-05",
+         "label": "After assessing in greater detail whether reinforcing or balancing fe… | 35 | F | 86th of 103",
+         "question": "After assessing in greater detail whether reinforcing or balancing feedback loops are at work in the business model, such that dynamics at play today create additional scope for further positive/negative dynamics in the near/mid-term (reinforcing feedback loops), or the opposite (balancing loops), how are they likely to shape the main financial line items over the next 18 months to four years?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "P-06",
+         "label": "After assessing the track record of delivery in greater detail, how m… | 42 | F | 74th of 103",
+         "question": "After assessing the track record of delivery in greater detail, how much weight should the forecasts for the next 18 months to four years carry, and in which direction should they be leaned?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "P-08",
+         "label": "After assessing below-operating-profit cost items (e.g. tax, interest… | 57 | C | 36th of 103",
+         "question": "After assessing below-operating-profit cost items (e.g. tax, interest, one-offs, minority investments, etc.) and share buybacks or issuance in greater detail, how is it likely to shape earnings per share, net income and free cash flow over the next 18 months to four years, versus the last four to six years?",
+         "grade": "C",
+         "cqs": []
+        },
+        {
+         "code": "P-09",
+         "label": "After assessing the other questions/items in the set in greater detai… | 44 | D | 61st of 103",
+         "question": "After assessing the other questions/items in the set in greater detail, what is the net likely impact to the main financial line items over the next 18 months to four years, versus the last four to six years?",
+         "grade": "D",
+         "cqs": []
+        },
+        {
+         "code": "P-10",
+         "label": "Pulling together all the above answers, in all sets so far, what is y… | 42 | D | 65th of 103",
+         "question": "Pulling together all the above answers, in all sets so far, what is your carefully considered base case for the key operational drivers and the key financial line items over the next 18 months to four years?",
+         "grade": "D",
+         "cqs": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "code": "BB4",
+     "label": "Third and fourth layers: predictability, and what is in guidance, estimates and narrative",
+     "question": "",
+     "grade": "NR",
+     "elements": [
+      {
+       "code": "G1",
+       "label": "Risks (group judgement) | 37 | F | 91st of 103",
+       "question": "Risks",
+       "grade": "F",
+       "ras": [
+        {
+         "code": "D-01",
+         "label": "How congruent are the answers to all the questions in the earlier set… | 68 | no grade",
+         "question": "How congruent are the answers to all the questions in the earlier sets: to what extent do they support and align with each other, rather than contradict or jar?",
+         "grade": "NR",
+         "cqs": []
+        },
+        {
+         "code": "D-02",
+         "label": "To what extent does past and present fundamental delivery make the ex… | 74 | C | 38th of 103",
+         "question": "To what extent does past and present fundamental delivery make the expected change plausible, and to what extent does the thesis rely only on strengths the business demonstrably has, rather than on strengths it would need to acquire?",
+         "grade": "C",
+         "cqs": []
+        },
+        {
+         "code": "D-03",
+         "label": "In relation to the differences between the forecasts over the next 18… | 28 | F | 91st of 103",
+         "question": "In relation to the differences between the forecasts over the next 18 months to four years, vs. the last four to six years' financials, how diffuse or concentrated are the key drivers that generate the differences?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "D-04",
+         "label": "How wide is the cone of plausible outcomes over the next 18 months, h… | 35 | F | 78th of 103",
+         "question": "How wide is the cone of plausible outcomes over the next 18 months, how skewed is it, and so how predictable is the case?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "D-05",
+         "label": "How helpful is the company's disclosure on operating momentum and key… | 35 | F | 95th of 103",
+         "question": "How helpful is the company's disclosure on operating momentum and key drivers of the thesis to monitor the case over about the next six months?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "D-06",
+         "label": "How clearly does what the company says it will achieve trace into spe… | 38 | F | 98th of 103",
+         "question": "How clearly does what the company says it will achieve trace into specific operational drivers, onto identifiable revenue, cost and margin lines (the key fundamental milestones and measures), and through to earnings per share; and how clear is the external transmission from value-chain dynamics to earnings per share?",
+         "grade": "F",
+         "cqs": []
+        },
+        {
+         "code": "D-07",
+         "label": "To what extent do the share price and the multiple move with sector a… | 55 | C | 31st of 103",
+         "question": "To what extent do the share price and the multiple move with sector and industry peers rather than idiosyncratically (on a rolling six-month basis), and so how far is the multiple company-driven rather than industry-driven?",
+         "grade": "C",
+         "cqs": []
+        }
+       ]
+      },
+      {
+       "code": "G2",
+       "label": "Guidance",
+       "question": "Guidance",
+       "grade": "NR",
+       "ras": [
+        {
+         "code": "I-01",
+         "label": "How likely is company guidance to be raised, met or reduced at the ne… | 48 | C- | 50th of 103",
+         "question": "How likely is company guidance to be raised, met or reduced at the next few earnings events (all such events over the next 18 months), and what would drive each outcome? Secondarily, how likely is any guidance, mid-term target or ambition for 18 months to three years out to be raised, met or reduced?",
+         "grade": "C",
+         "cqs": []
+        }
+       ]
+      },
+      {
+       "code": "G3",
+       "label": "Sell-side estimates",
+       "question": "Sell-side estimates",
+       "grade": "NR",
+       "ras": [
+        {
+         "code": "I-02",
+         "label": "How likely are sell-side consensus forecasts, and the net breadth of… | 28 | F | 80th of 103",
+         "question": "How likely are sell-side consensus forecasts, and the net breadth of revisions, to move higher or lower over the next few earnings events (over the next 18 months): to be upgraded, cut or held, and why? Secondarily, how likely are the consensus forecasts for 18 months to three years out to be upgraded, cut or held?",
+         "grade": "F",
+         "cqs": []
+        }
+       ]
+      },
+      {
+       "code": "G4",
+       "label": "Stock market narrative",
+       "question": "Stock market narrative",
+       "grade": "NR",
+       "ras": [
+        {
+         "code": "I-03",
+         "label": "How comprehensively are these dynamics articulated in the current nar… | 38 | D | 73rd of 103",
+         "question": "How comprehensively are these dynamics articulated in the current narrative of (i) sell-side commentary and (ii) investor commentary (for example on Twitter): how well known is each of them to investors who own or cover the company or its sector, primarily for the next 18 months and secondarily for 18 months to three years out?",
+         "grade": "D",
+         "cqs": []
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "master_ratings_schema": "v3-eight-master-ratings",
+   "master_ratings": [
+    {
+     "n": 1,
+     "code": "Master Rating 1",
+     "key": "thesis_change_forces",
+     "name": "Thesis's Change Forces' Strength",
+     "family": "Bottom-up/Stock-driven",
+     "grade": "F",
+     "owner": "the Rater",
+     "as_at": "2026-12-03",
+     "pinned": null,
+     "provenance": "rater"
+    },
+    {
+     "n": 2,
+     "code": "Master Rating 2",
+     "key": "foundations_robustness",
+     "name": "Foundations' Robustness",
+     "family": "Bottom-up/Stock-driven",
      "grade": "D",
-     "elements": [],
-     "groups": [
-      {
-       "code": "GROUP 1",
-       "label": "Case momentum",
-       "grade": "D",
-       "elements": [
-        {
-         "code": "E4",
-         "label": "Technical momentum",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e4-technical-momentum-nr"
-        },
-        {
-         "code": "E5",
-         "label": "Thematic fit",
-         "grade": "D",
-         "ras": [],
-         "anchor": "element-e5-thematic-fit-d"
-        }
-       ],
-       "anchor": "group-1-case-momentum-d"
-      },
-      {
-       "code": "GROUP 2",
-       "label": "Case simplicity",
-       "grade": "D",
-       "elements": [
-        {
-         "code": "E7",
-         "label": "Required case simplicity guardrails",
-         "grade": "D",
-         "ras": [],
-         "anchor": "element-e7-required-case-simplicity-guardrails-d"
-        },
-        {
-         "code": "E8",
-         "label": "Fit with acceptable case setups",
-         "grade": "D",
-         "ras": [],
-         "anchor": "element-e8-fit-with-acceptable-case-setups-d"
-        }
-       ],
-       "anchor": "group-2-case-simplicity-d"
-      },
-      {
-       "code": "GROUP 3",
-       "label": "Core philosophy",
-       "grade": "D",
-       "elements": [
-        {
-         "code": "E9",
-         "label": "Great operator",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e9-great-operator-nr"
-        },
-        {
-         "code": "E10",
-         "label": "Advantaged business and widening competitive advantage",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e10-advantaged-business-and-widening-competitive-adv"
-        },
-        {
-         "code": "E11",
-         "label": "Value-chain dynamics",
-         "grade": "D",
-         "ras": [],
-         "anchor": "element-e11-value-chain-dynamics-d"
-        },
-        {
-         "code": "E12",
-         "label": "Supportive industry structure",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e12-supportive-industry-structure-nr"
-        },
-        {
-         "code": "E13",
-         "label": "High secular growth potential",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e13-high-secular-growth-potential-nr"
-        }
-       ],
-       "anchor": "group-3-core-philosophy-d"
-      },
-      {
-       "code": "GROUP 4",
-       "label": "Case riskiness",
-       "grade": "D",
-       "elements": [
-        {
-         "code": "E15",
-         "label": "Invalidating attributes",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e15-invalidating-attributes-nr"
-        },
-        {
-         "code": "E16",
-         "label": "Strenuously seek-to-avoid attributes",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e16-strenuously-seek-to-avoid-attributes-nr"
-        },
-        {
-         "code": "E17",
-         "label": "Capital-constraining attributes",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e17-capital-constraining-attributes-nr"
-        },
-        {
-         "code": "E18",
-         "label": "Clear transmission mechanism, inputs to earnings per share",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e18-clear-transmission-mechanism-inputs-to-earnings-"
-        },
-        {
-         "code": "E19",
-         "label": "Monitorable transmission mechanism, leading tracking indicators to earnings per share",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e19-monitorable-transmission-mechanism-leading-track"
-        }
-       ],
-       "anchor": "group-4-case-riskiness-d"
-      },
-      {
-       "code": "GROUP 5",
-       "label": "Case optionality",
-       "grade": null,
-       "elements": [
-        {
-         "code": "E20",
-         "label": "Nice-to-have attributes",
-         "grade": null,
-         "ras": [],
-         "anchor": "element-e20-nice-to-have-attributes-nr"
-        }
-       ],
-       "anchor": "group-5-case-optionality-nr"
-      }
-     ],
-     "anchor": "c-2-pillar-ii-case-building-blocks-d"
+     "owner": "the Rater",
+     "as_at": "2026-12-03",
+     "pinned": null,
+     "provenance": "rater"
     },
     {
-     "roman": "III",
-     "label": "Investment case components",
-     "grade": null,
-     "elements": [],
-     "groups": [],
-     "anchor": "section-d-pillar-iii-investment-case-components"
+     "n": 3,
+     "code": "Master Rating 3",
+     "key": "setups_fit",
+     "name": "Setups' Fit/Crispness",
+     "family": "Bottom-up/Stock-driven",
+     "grade": "D",
+     "owner": "the Rater",
+     "as_at": "2026-12-03",
+     "pinned": null,
+     "provenance": "rater"
+    },
+    {
+     "n": 4,
+     "code": "Master Rating 4",
+     "key": "case_riskiness",
+     "name": "Case Riskiness",
+     "family": "Bottom-up/Stock-driven",
+     "grade": "D",
+     "owner": "the Rater",
+     "as_at": "2026-12-03",
+     "pinned": null,
+     "provenance": "rater"
+    },
+    {
+     "n": 5,
+     "code": "Master Rating 5",
+     "key": "sellside_momentum",
+     "name": "Sell-side Momentum",
+     "family": "Top Down/Exogenously-driven",
+     "grade": "NR",
+     "owner": "script",
+     "as_at": null,
+     "pinned": null,
+     "provenance": "weekly"
+    },
+    {
+     "n": 6,
+     "code": "Master Rating 6",
+     "key": "thematic_fit_momentum",
+     "name": "Thematic Fit/Momentum",
+     "family": "Top Down/Exogenously-driven",
+     "grade": "NR",
+     "owner": "script",
+     "as_at": null,
+     "pinned": null,
+     "provenance": "weekly"
+    },
+    {
+     "n": 7,
+     "code": "Master Rating 7",
+     "key": "technical_momentum",
+     "name": "Technical Momentum",
+     "family": "Top Down/Exogenously-driven",
+     "grade": "NR",
+     "owner": "script",
+     "as_at": null,
+     "pinned": null,
+     "provenance": "weekly"
+    },
+    {
+     "n": 8,
+     "code": "Master Rating 8",
+     "key": "tsr_valuation",
+     "name": "TSR/Valuation",
+     "family": "Top Down/Exogenously-driven",
+     "grade": "NR",
+     "owner": "script",
+     "as_at": null,
+     "pinned": null,
+     "provenance": "weekly"
     }
    ]
   },
