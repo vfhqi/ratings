@@ -1199,7 +1199,12 @@
      a short line in each series' colour and style, then its words, wrapping onto another line when the chart is narrow. keyRows measures without
      drawing, so two charts side by side can start their plots at the same height. */
   var KEYLH = 14;
-  function keyItemW(it, cp) { var fs = cp ? 9 : 10.5; return (it.sw === false ? 0 : (cp ? 14 : 19)) + it.t.length * fs * 0.6 + (cp ? 8 : 16); }
+  /* KEY-WIDTHS-2026-12-04 (master window; the overlapping volume legends of the 1-Dec QC, POINTER in SA - Position Management System): a key item's width is
+     the text's real width at its font (canvas measureText, bold, as keyToggles draws it), not 0.6 x the font size per character, which under-counted
+     "%", "M" and bold digits, so items touched at 1,504 pixels and wrapped over each other at the iPad mini's 1,133. keyRows uses the same width. */
+  var KEYCTX = (function () { try { return document.createElement('canvas').getContext('2d'); } catch (e) { return null; } })();
+  function keyTextW(s, fs) { if (KEYCTX) { KEYCTX.font = '600 ' + fs + 'px Segoe UI, system-ui, sans-serif'; var w = KEYCTX.measureText(s).width; if (w > 0) return w; } return s.length * fs * 0.62; }
+  function keyItemW(it, cp) { var fs = cp ? 9 : 10.5; return (it.sw === false ? 0 : (cp ? 15 : 19)) + Math.ceil(keyTextW(it.t, fs)) + (cp ? 9 : 16); }
   function keyRows(items, x0, x1, cp) { var x = x0, r = 1; items.forEach(function (it) { var w = keyItemW(it, cp); if (x + w > x1 && x > x0) { r++; x = x0; } x += w; }); return r; }
   function topKey(svg, x0, x1, y, items, cp) { var x = x0, r = 0, fs = cp ? 9 : 10.5, sl = cp ? 11 : 15, lh = cp ? 12 : KEYLH;
     items.forEach(function (it) { var w = keyItemW(it, cp); if (x + w > x1 && x > x0) { r++; x = x0; } var yy = y + r * lh;
