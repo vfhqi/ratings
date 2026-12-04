@@ -52,7 +52,7 @@ a.uplink { color:#0969da; font-size:11.5px; font-weight:600; text-decoration:und
 #os .asof.behind-os { color:#9a6700; font-weight:700; }
 </style>
 </head>
-<body class="v2"><!-- SYSTEM-CORE-2026-12-04: rebuilt to Part A (master window) --><div id="system-note" style="margin:10px auto 14px;max-width:1400px;padding:9px 14px;border:1px solid #9db4e0;border-radius:8px;background:#f3f7ff;color:#1d2b4f;font:13px/1.45 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><b>Investment System for Uptrending Markets</b> (signed by Richard on 4-Dec-2026; Position Entry and Exit Rules, Part A). <b>Core Investments</b> have no stop-loss line: the whole holding is sold only when Sell Criterion 1, 2 or 3 is met, at the Tuesday session; the one dashed 30% level drawn for them is Sell Criterion 3's (30% below the highest close since the New Investment; it also needs Stock RS below 70). The daily files still number the three criteria 3, 4 and 6 (Sell Criterion 1 = old 3, Sell Criterion 2 = old 4, Sell Criterion 3 = old 6). <b>Speculative Bets</b> keep their present stop-loss lines.<span id="system-note-holding"></span></div>
+<body class="v2">
 <!-- version 2.3 (29-Oct-2026, Richie login): see the note above item 1. version 2 (27-Oct-2026): Richard's rebuild, one column, his items only and in his order (D-PMS-V4-16, V4-33 to V4-57).
      1 SP and MAs; 2 volume, with relative price under it; 3 consensus by named FY; 4 analyst ratings and average PT against SP;
      5 Net Upgrade Breadth; 6 valuation, P/E; 7 valuation, EV/Sales; 8 distance from SLs; 9 peers; end notes.
@@ -541,4 +541,4 @@ a.uplink { color:#0969da; font-size:11.5px; font-weight:600; text-decoration:und
   pin(keep, false); mark();
 })();
 </script>
-<script src="pms-system-plan.js"></script><script>(function(){try{var t=new URLSearchParams(location.search).get("t");var S=window.PMS_SYSTEM;if(!t||!S||!S.holdings)return;var h=S.holdings[t]||S.holdings[t.replace("_",".")];if(!h)return;var p=h.plan||{},e=document.getElementById("system-note-holding");if(!e)return;var s=" <b>This holding: "+h.category+".</b>";if(h.category==="Core Investment"){s+=" Sell Criterion 3 level "+(p.sell_criterion_3_level!=null?p.sell_criterion_3_level:"n/a")+(p.pct_fall_to_sell_criterion_3_level!=null?" ("+p.pct_fall_to_sell_criterion_3_level+"% below the last close)":"")+". ";s+=(p.sell_criteria_named&&p.sell_criteria_named.length)?"<b style='color:#8a1c14'>SALE DUE: "+p.sell_criteria_named.join("; ")+"; the whole holding at the Tuesday session of "+p.sale_next_session+". Your decision.</b>":"Sell Criteria met: none.";s+=" Adding to an Existing Holding: "+(p.add_allowed?"allowed today.":"not allowed today"+((p.add_not_allowed_because||[]).length?" ("+p.add_not_allowed_because.join("; ")+")":"")+".");}s+=" <span style='color:#6b7280'>[close of "+((S._meta||{}).price_date||"")+"]</span>";e.innerHTML=s;}catch(x){}})();</script></body></html>
+</body></html>
