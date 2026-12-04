@@ -1,6 +1,6 @@
 {
  "source": "rs-dashboard.html",
- "current_week": "2026-12-02",
+ "current_week": "2026-12-03",
  "prior_week": "2026-10-02",
  "industry": {
   "A. Consumer staples": {
@@ -98,7 +98,7 @@
    "prior": "F"
   },
   "B.3. Hospitals, clinics and care homes": {
-   "current": "D",
+   "current": "C",
    "prior": "F"
   },
   "B.4. Pharma manufacturing services and supplies": {
@@ -118,7 +118,7 @@
    "prior": "D"
   },
   "B.8. Healthcare distribution and retail": {
-   "current": "C",
+   "current": "D",
    "prior": "D"
   },
   "C.1. Telecoms - MNOs": {
@@ -182,7 +182,7 @@
    "prior": "C"
   },
   "H.1. Luxury goods": {
-   "current": "D",
+   "current": "F",
    "prior": "F"
   },
   "H.11. Airlines and travel": {
@@ -210,7 +210,7 @@
    "prior": "D"
   },
   "H.2. Retail - apparel": {
-   "current": "B",
+   "current": "C",
    "prior": "F"
   },
   "H.3. Retail - general/physical": {
@@ -230,11 +230,11 @@
    "prior": "D"
   },
   "I.1. Logistics": {
-   "current": "A",
+   "current": "B",
    "prior": "A"
   },
   "J.1. IT services - consulting": {
-   "current": "C",
+   "current": "B",
    "prior": "B"
   },
   "J.2. IT services - reselling": {
@@ -250,11 +250,11 @@
    "prior": "C"
   },
   "J.5. Software - VMS": {
-   "current": "C",
+   "current": "D",
    "prior": "D"
   },
   "J.7. Software - Computer games": {
-   "current": "C",
+   "current": "D",
    "prior": "B"
   },
   "J.8. Hardware": {
@@ -266,7 +266,7 @@
    "prior": "A"
   },
   "K.1. Outsourced business services: facilities, security, catering, waste and support": {
-   "current": "B",
+   "current": "C",
    "prior": "D"
   },
   "K.11. Information services": {
@@ -274,7 +274,7 @@
    "prior": "D"
   },
   "K.3. Testing and inspection services": {
-   "current": "B",
+   "current": "A",
    "prior": "C"
   },
   "K.5. Advertising and consulting services": {
@@ -298,7 +298,7 @@
    "prior": "D"
   },
   "M.3. Chemicals - Specialty and industrial gases": {
-   "current": "B",
+   "current": "A",
    "prior": "B"
   },
   "M.4. Chemicals - Base": {
@@ -358,15 +358,15 @@
    "prior": "C"
   },
   "O.17. Engineered components, polymers and electronics manufacturing": {
-   "current": "D",
+   "current": "C",
    "prior": "B"
   },
   "O.18. Test, measurement, sensing and safety technology": {
-   "current": "F",
+   "current": "D",
    "prior": "B"
   },
   "O.19. Diversified industrial groups": {
-   "current": "C",
+   "current": "B",
    "prior": "B"
   },
   "O.2. Building technology and products": {
@@ -378,7 +378,7 @@
    "prior": "B"
   },
   "O.7. Flow control, process and production machinery": {
-   "current": "D",
+   "current": "C",
    "prior": "C"
   },
   "O.8. Mining, construction and material-handling equipment": {
@@ -390,7 +390,7 @@
    "prior": "A"
   },
   "P.2. Energy - upstream E&P": {
-   "current": "A",
+   "current": "B",
    "prior": "A"
   },
   "P.3. Energy - services and engineering contractors": {
