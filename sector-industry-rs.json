@@ -1,6 +1,6 @@
 {
  "source": "rs-dashboard.html",
- "current_week": "2026-12-03",
+ "current_week": "2026-12-04",
  "prior_week": "2026-10-02",
  "industry": {
   "A. Consumer staples": {
@@ -94,7 +94,7 @@
    "prior": "D"
   },
   "B.11. Biotech - clinical stage": {
-   "current": "D",
+   "current": "C",
    "prior": "F"
   },
   "B.3. Hospitals, clinics and care homes": {
@@ -214,7 +214,7 @@
    "prior": "F"
   },
   "H.3. Retail - general/physical": {
-   "current": "B",
+   "current": "C",
    "prior": "C"
   },
   "H.4. Retail - online and delivery platforms": {
@@ -238,7 +238,7 @@
    "prior": "B"
   },
   "J.2. IT services - reselling": {
-   "current": "F",
+   "current": "D",
    "prior": "C"
   },
   "J.3. Fintech/payment processing": {
@@ -254,7 +254,7 @@
    "prior": "D"
   },
   "J.7. Software - Computer games": {
-   "current": "D",
+   "current": "C",
    "prior": "B"
   },
   "J.8. Hardware": {
@@ -270,7 +270,7 @@
    "prior": "D"
   },
   "K.11. Information services": {
-   "current": "C",
+   "current": "B",
    "prior": "D"
   },
   "K.3. Testing and inspection services": {
@@ -358,11 +358,11 @@
    "prior": "C"
   },
   "O.17. Engineered components, polymers and electronics manufacturing": {
-   "current": "C",
+   "current": "D",
    "prior": "B"
   },
   "O.18. Test, measurement, sensing and safety technology": {
-   "current": "D",
+   "current": "F",
    "prior": "B"
   },
   "O.19. Diversified industrial groups": {
@@ -378,7 +378,7 @@
    "prior": "B"
   },
   "O.7. Flow control, process and production machinery": {
-   "current": "C",
+   "current": "D",
    "prior": "C"
   },
   "O.8. Mining, construction and material-handling equipment": {
