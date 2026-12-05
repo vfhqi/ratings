@@ -572,7 +572,12 @@ a.uplink { color:#0969da; font-size:11.5px; font-weight:600; text-decoration:und
   function nextPage() { if (part < parts(cur)) setP(cur, part + 1); else setP(cur + 1, 1); }
   function prevPage() { if (part > 1) setP(cur, part - 1); else { var p = cur === 1 ? N : cur - 1; setP(p, parts(p)); } }
   if (LQ && LQ.addEventListener) LQ.addEventListener('change', function () { setP(cur, 1); });
-  function opts() { return Array.prototype.filter.call(sel.options, function (o) { return o.value && !o.disabled; }); }
+  /* the stocks the previous and next buttons step through: those of the current stock's own kind in the drop-down. Its groups named "X: ..."
+     (Capital Deployment Priority: High, Medium, Low) are one kind each by X; the other groups (the holdings' classes) are one kind together, so the
+     buttons step through the holdings only, not on into the Capital Deployment Priority stocks listed after them. */
+  function fam(o) { var g = o.parentNode && o.parentNode.tagName === 'OPTGROUP' ? o.parentNode.label : ''; var i = g.indexOf(':'); return i > 0 ? g.slice(0, i) : '(own)'; }
+  function opts() { var all = Array.prototype.filter.call(sel.options, function (o) { return o.value && !o.disabled; }), c = sel.options[sel.selectedIndex];
+    if (!c || !c.value) return all; var f = fam(c); return all.filter(function (o) { return fam(o) === f; }); }
   function where() { var o = opts(), i = -1; for (var k = 0; k < o.length; k++) if (o[k].value === sel.value) i = k; return { o: o, i: i }; }
   function upd() { var w = where(); pos.textContent = w.i >= 0 ? (w.i + 1) + ' of ' + w.o.length : ''; bPrev.disabled = w.i <= 0; bNext.disabled = w.i < 0 || w.i >= w.o.length - 1; }
   function step(d) { var w = where(), j = w.i + d; if (w.i < 0 || j < 0 || j >= w.o.length) return; sel.value = w.o[j].value; if (sel.onchange) sel.onchange({ target: sel }); }

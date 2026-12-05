@@ -128,7 +128,7 @@
    wide). Nothing here applies to the laptop, the office PC or the iPads. The bar and the panel classes are made by holding.html's PHONE-PAGED script. */
 #os #phbar { display:none; }
 @media (max-width:600px), (max-height:500px) and (max-width:1000px) {
-  html.os-on, body.os-on { height:100%; overflow:hidden; }
+  html.os-on, body.os-on { height:100%; overflow:hidden; overscroll-behavior:none; }   /* no Safari pull-to-refresh or bounce on a page that does not scroll */
   #os:not(.mc) { height:100vh; height:100dvh; padding:4px 4px 0; gap:4px; }
   #os:not(.mc) .hdr { padding:4px 8px; gap:3px 8px; font-size:13px; }
   #os:not(.mc) .hdr .brand, #os:not(.mc) .hdr .sp, #os:not(.mc) .hdr a.btnlink, #os:not(.mc) .hdr .vtog, #os:not(.mc) .hdr input { display:none; }

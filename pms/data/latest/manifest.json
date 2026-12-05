@@ -3,33 +3,27 @@
  "files": {
   "AZA-SE": {
    "file": "AZA-SE.json",
-   "bytes": 541112,
+   "bytes": 540954,
    "warnings": []
   },
   "CARL.B-DK": {
    "file": "CARL_B-DK.json",
-   "bytes": 546507,
-   "warnings": [
-    "check rs: sector_rs on 2026-11-30 drawn 86, the reader says 85; the reader's value is used"
-   ]
+   "bytes": 546389,
+   "warnings": []
   },
   "CVSG-GB": {
    "file": "CVSG-GB.json",
-   "bytes": 623005,
-   "warnings": [
-    "check rs: sector_rs on 2026-11-30 drawn 70, the reader says 54; the reader's value is used"
-   ]
+   "bytes": 623073,
+   "warnings": []
   },
   "FEVR-GB": {
    "file": "FEVR-GB.json",
-   "bytes": 622770,
-   "warnings": [
-    "check rs: sector_rs on 2026-11-30 drawn 86, the reader says 85; the reader's value is used"
-   ]
+   "bytes": 622597,
+   "warnings": []
   },
   "HTWS-GB": {
    "file": "HTWS-GB.json",
-   "bytes": 561861,
+   "bytes": 561819,
    "warnings": [
     "sell-side eps: not joined: no monthly value within 40 days before the first daily reading",
     "sell-side ebitda: not joined: no monthly value within 40 days before the first daily reading",
@@ -38,14 +32,12 @@
   },
   "IMCD-NL": {
    "file": "IMCD-NL.json",
-   "bytes": 671377,
-   "warnings": [
-    "check rs: sector_rs on 2026-11-30 drawn 89, the reader says 88; the reader's value is used"
-   ]
+   "bytes": 671220,
+   "warnings": []
   },
   "EKTA.B-SE": {
    "file": "EKTA_B-SE.json",
-   "bytes": 663354,
+   "bytes": 663365,
    "warnings": [
     "sell-side eps: not joined: the daily file's value a month earlier (4.3327) differs from the 2026-08-31 month-end (4.4044) by -1.6%, so the two are on different bases",
     "sell-side tp: not joined: the daily file's value a month earlier (57.6063) differs from the 2026-08-31 month-end (58.5133) by -1.6%, so the two are on different bases"
@@ -53,55 +45,45 @@
   },
   "HTRO-SE": {
    "file": "HTRO-SE.json",
-   "bytes": 552788,
-   "warnings": [
-    "check rs: sector_rs on 2026-11-30 drawn 13, the reader says 14; the reader's value is used"
-   ]
+   "bytes": 552732,
+   "warnings": []
   },
   "SDIP.B-SE": {
    "file": "SDIP_B-SE.json",
-   "bytes": 560435,
+   "bytes": 560337,
    "warnings": []
   },
   "DIE-BE": {
    "file": "DIE-BE.json",
-   "bytes": 607111,
+   "bytes": 607080,
    "warnings": []
   },
   "HFG-GB": {
    "file": "HFG-GB.json",
-   "bytes": 557661,
+   "bytes": 557659,
    "warnings": []
   },
   "IDL-FR": {
    "file": "IDL-FR.json",
-   "bytes": 588396,
+   "bytes": 588520,
    "warnings": [
     "no block for this holding in the APM PMS Q&A SOP note APM-PMS-QA-SOP-2026-11-30-the-session-run-on-monday-on-the-30-nov-close.md"
    ]
   },
   "ART-ES": {
    "file": "ART-ES.json",
-   "bytes": 590230,
-   "warnings": [
-    "check rs: sector_rs on 2026-11-30 drawn 12, the reader says 13; the reader's value is used"
-   ]
+   "bytes": 590138,
+   "warnings": []
   }
  },
  "failed": [],
  "warnings": [
-  "CARL.B-DK: check rs: sector_rs on 2026-11-30 drawn 86, the reader says 85; the reader's value is used",
-  "CVSG-GB: check rs: sector_rs on 2026-11-30 drawn 70, the reader says 54; the reader's value is used",
-  "FEVR-GB: check rs: sector_rs on 2026-11-30 drawn 86, the reader says 85; the reader's value is used",
   "HTWS-GB: sell-side eps: not joined: no monthly value within 40 days before the first daily reading",
   "HTWS-GB: sell-side ebitda: not joined: no monthly value within 40 days before the first daily reading",
   "HTWS-GB: sell-side sales: not joined: no monthly value within 40 days before the first daily reading",
-  "IMCD-NL: check rs: sector_rs on 2026-11-30 drawn 89, the reader says 88; the reader's value is used",
   "EKTA.B-SE: sell-side eps: not joined: the daily file's value a month earlier (4.3327) differs from the 2026-08-31 month-end (4.4044) by -1.6%, so the two are on different bases",
   "EKTA.B-SE: sell-side tp: not joined: the daily file's value a month earlier (57.6063) differs from the 2026-08-31 month-end (58.5133) by -1.6%, so the two are on different bases",
-  "HTRO-SE: check rs: sector_rs on 2026-11-30 drawn 13, the reader says 14; the reader's value is used",
-  "IDL-FR: no block for this holding in the APM PMS Q&A SOP note APM-PMS-QA-SOP-2026-11-30-the-session-run-on-monday-on-the-30-nov-close.md",
-  "ART-ES: check rs: sector_rs on 2026-11-30 drawn 12, the reader says 13; the reader's value is used"
+  "IDL-FR: no block for this holding in the APM PMS Q&A SOP note APM-PMS-QA-SOP-2026-11-30-the-session-run-on-monday-on-the-30-nov-close.md"
  ],
- "seconds": 69.0
+ "seconds": 71.3
 }
