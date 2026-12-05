@@ -1261,10 +1261,17 @@
   }
   /* a toggle in a key: a light chip around the item; off = greyed, struck through; a click switches it */
   function keyToggles(svg, x0, x1, y, items, cp, onPick) {
+    /* IPAD-KEYS-2026-12-05 (D-FPA-MW-19 option A, built 5-Dec-2026, D-FPA-MW-62): on a one-screen size where the key needs more than one row and the
+       window is 1,280 pixels wide or less (the iPad mini, 1133x660), only the on/off buttons are drawn, on one row, and the readings move to each button's hover text. */
+    if (cp) { var tg = items.filter(function (it) { return it.toggle; }), rd = items.filter(function (it) { return !it.toggle; });
+      if (tg.length && (window.innerWidth || 9999) <= 1280 && keyRows(items, x0, x1, cp) > 1) { var tip = rd.map(function (it) { return it.t; }).join('; ');
+        items = tg.map(function (it) { var c = {}; for (var k in it) c[k] = it[k];
+          var sh = String(it.t).replace(/\s+\(?[-+]?[\d.,]+%?\)?%?$/, '');   /* a reading at the end of the button's text moves to the hover */
+          c.tip = (sh !== it.t ? it.t : '') + (sh !== it.t && tip ? '; ' : '') + tip; if (!c.tn) c.tn = sh; c.t = sh; return c; }); } }
     var x = x0, r = 0, fs = cp ? 9 : 10.5, sl = cp ? 11 : 15, lh = cp ? 12 : KEYLH;
     items.forEach(function (it) { var w = keyItemW(it, cp); if (x + w > x1 && x > x0) { r++; x = x0; } var yy = y + r * lh, off = it.toggle && !it.on;
       if (it.toggle) { var chip = el('rect', { x: x - 3, y: yy - (cp ? 9 : 11), width: w - (cp ? 4 : 8), height: cp ? 12 : 15, rx: 4, fill: off ? '#f6f8fa' : '#fff', stroke: off ? C.grid : C.border, 'stroke-width': 0.8, style: 'cursor:pointer' }, svg);
-        var tt = document.createElementNS('http://www.w3.org/2000/svg', 'title'); tt.textContent = (off ? 'Show' : 'Hide') + ' the ' + (it.tn || it.t.split(' ')[0]) + ' line'; chip.appendChild(tt); }
+        var tt = document.createElementNS('http://www.w3.org/2000/svg', 'title'); tt.textContent = (off ? 'Show' : 'Hide') + ' the ' + (it.tn || it.t.split(' ')[0]) + ' line' + (it.tip ? '. ' + it.tip : ''); chip.appendChild(tt); }
       if (it.sw !== false) el('line', { x1: x, x2: x + sl, y1: yy - 3.5, y2: yy - 3.5, stroke: off ? C.ink3 : it.c, 'stroke-width': it.w || 2, 'stroke-dasharray': it.dash || '', 'stroke-linecap': it.cap ? 'round' : 'butt', opacity: off ? 0.45 : 1, style: 'pointer-events:none' }, svg);
       var t = txt(svg, x + (it.sw === false ? 0 : sl + 4), yy, it.t, { fill: off ? C.ink3 : it.c, 'font-size': fs, 'font-weight': 600, halo: !it.toggle, 'text-decoration': off ? 'line-through' : 'none', style: 'pointer-events:none' });
       if (it.toggle) chip.addEventListener('click', function () { onPick(it.id); });

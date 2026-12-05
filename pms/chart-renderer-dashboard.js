@@ -1,5 +1,5 @@
 /* chart-renderer-dashboard.js: the PMS Per-stock Dashboard's copy of the Master Dashboard's share price chart.
- * Built by scripts/pms_dashboard_renderer_build.py v1.10 on 2026-12-05T06:14:04 from master-dashboard/index.html (md5 7deb197bb4e8e9ccb3a73f76ac8615d5),
+ * Built by scripts/pms_dashboard_renderer_build.py v1.11 on 2026-12-05T14:38:02 from master-dashboard/index.html (md5 2e1446d3afcfbf359dc4a585d2b22ce2),
  * lines between 'var chartVis={' and 'window.openChart=function(t){', with the changes marked PMS-DASH 1 to 26. DO NOT EDIT BY HAND: rebuild.
  */
 var CHART_REGISTRY=window.CHART_REGISTRY||{};window.CHART_REGISTRY=CHART_REGISTRY;
@@ -528,7 +528,7 @@ function drawMasterChart(ticker,_sspo){
         ctx.fillStyle=Q.c;ctx.textAlign='left';Q.ls.forEach(function(s,i){ctx.fillText(s,_lx+17,Q.y0+10+i*13)})});
     }else{ /* a narrow chart: the labels inside the plot, as before (PMS-DASH 12) */
       _labs.forEach(function(Q){Q.y=Q.ly});_labs.sort(function(a,b){return a.y-b.y});for(var _r=1;_r<_labs.length;_r++){if(_labs[_r].y<_labs[_r-1].y+14)_labs[_r].y=_labs[_r-1].y+14}
-      ctx.font='bold 11px sans-serif';ctx.textAlign='right';_labs.forEach(function(Q){var _tw=ctx.measureText(Q.t).width;ctx.fillStyle='rgba(255,255,255,0.88)';ctx.fillRect(W-pad.r-8-_tw,Q.y-11,_tw+6,14);ctx.fillStyle=Q.c;ctx.fillText(Q.t,W-pad.r-4,Q.y)});
+      ctx.font='bold 11px sans-serif';ctx.textAlign='right';_labs.forEach(function(Q){var _t=Q.t,_mx=W-pad.r-pad.l-12;if(ctx.measureText(_t).width>_mx)_t=_t.replace(/\s*\([^)]*\)\s*$/,'');if(ctx.measureText(_t).width>_mx){while(_t.length>3&&ctx.measureText(_t+'\u2026').width>_mx)_t=_t.slice(0,-1);_t+='\u2026'}var _tw=ctx.measureText(_t).width;ctx.fillStyle='rgba(255,255,255,0.88)';ctx.fillRect(W-pad.r-8-_tw,Q.y-11,_tw+6,14);ctx.fillStyle=Q.c;ctx.fillText(_t,W-pad.r-4,Q.y)}); /* PHONE-PORTRAIT-2026-12-05: a name wider than the plot (a phone held upright) drops its bracketed note, then is shortened, rather than run off the left edge */
     }
     /* PMS-DASH 23 (13-Nov-2026, Richard: "show all Tranch Entries, Adds, Promotes, Exits"): many dated marks, so each label takes the
        lowest row whose last label ends left of it (rows above the plot when the top margin allows, else at the plot's top), never on top

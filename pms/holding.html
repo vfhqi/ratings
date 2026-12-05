@@ -362,6 +362,9 @@ a.uplink { color:#0969da; font-size:11.5px; font-weight:600; text-decoration:und
   /* 11-Nov-2026 (APM, Capital Deployment In Range): ?view=one or ?view=full opens that view for this visit without changing the
      remembered choice; Richard: "Make clicking on the name open the per-stock dashboard in a new tab in the browser for that stock. in one-page mode" */
   function viewNow() { try { var qv = new URLSearchParams(location.search).get('view'); if (qv === 'one' || qv === 'full') return qv; } catch (e) { /* no URL parameters: fine */ }
+    /* PHONE-PORTRAIT-2026-12-05 (Richard, 5-Dec-2026: "A - light browsing only of key charts"): on a phone the page always opens on the one-screen view, laid out
+       as one scrolling column; the full page is for the laptop (its charts need 620 pixels and scroll sideways on a phone) */
+    if (window.matchMedia && window.matchMedia('(max-width:600px), (max-height:500px) and (max-width:1000px)').matches) return 'one';
     try { var v = localStorage.getItem('pmsPerStockView'); if (v === 'one' || v === 'full') return v; } catch (e) { /* storage refused: the default */ } return 'one'; }
   function setView(v, save) {
     document.body.classList.toggle('os-on', v === 'one'); document.documentElement.classList.toggle('os-on', v === 'one');
