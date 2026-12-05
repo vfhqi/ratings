@@ -120,30 +120,29 @@
 #os .tg button:disabled { opacity:0.45; cursor:not-allowed; background:#f6f8fa; color:#8c959f; }
 /* r9b (7-Nov-2026): the peers table's shading note is left to the full page here; the panel needs the height (no scroll bar, Richard 6-Nov 14:14) */
 #os .pr .pkey .mut { display:none; }
-/* PHONE-PORTRAIT-2026-12-05 (Richard, 5-Dec-2026: "A - light browsing only of key charts. Adapt the layout so scrolling is used, and each page shows a chart and little else";
-   then "If it helps, design the layout for landscape browsing, not portrait"): on a phone, held either way, the six panels stack in one column and the page scrolls;
-   each chart gets most of a screen. A phone is a window under 600 pixels wide, or one under 500 pixels tall and 1,000 wide (a phone on its side; iPads are 744 or more tall
-   and 1,024 or more wide). Nothing here applies to the laptop, the office PC or the iPads. */
+/* PHONE-PAGED-2026-12-05 (Richard, 5-Dec-2026: "A - light browsing only of key charts"; then "each main element should fit on a page and rather than
+   scrolling, there is a button to cycle through the "panels" for each stock" and, of the PMS Per-stock Dashboard working the same way and the next stock
+   keeping the panel, "Good ideas. I concur."): on a phone, held either way, the page does not scroll. One panel fills the screen under a short header;
+   the bar at the foot holds the panel button (it cycles 1 to 6 and round) and the previous and next stock; a swipe left or right changes stock, up or down
+   changes panel. A phone is a window under 600 pixels wide, or under 500 tall and 1,000 wide (on its side; iPads are 744 or more tall and 1,024 or more
+   wide). Nothing here applies to the laptop, the office PC or the iPads. The bar and the panel classes are made by holding.html's PHONE-PAGED script. */
+#os #phbar { display:none; }
 @media (max-width:600px), (max-height:500px) and (max-width:1000px) {
-  html.os-on, body.os-on { height:auto; }
-  body.os-on { overflow-x:hidden; overflow-y:auto; }
-  #os { height:auto; padding:4px 4px 12px; gap:8px; }
-  #os .hdr { padding:5px 8px; gap:4px 8px; font-size:13px; }
-  #os .hdr .brand, #os .hdr .sp, #os .hdr a.btnlink { display:none; }
-  #os .hdr select { font-size:16px; min-width:0; flex:1 1 40%; padding:3px 4px; }   /* 16 pixels: Safari on an iPhone zooms the page into any box with smaller text when it is tapped */
-  #os .hdr input { font-size:16px; min-width:0; flex:1 1 120px; order:2; }
-  #os .hdr .vtog { order:2; }
-  #os .hdr h1 { order:3; }
-  #os .hdr .hsub { order:4; }
-  #os .hdr .asof { order:5; }
-  #os .hdr h1 { font-size:17px; flex:1 1 100%; }
-  #os .hdr .hsub { font-size:12px; line-height:1.35; }
-  #os .hdr .asof { display:block; font-size:11px; color:#656d76; }
-  #os .hdr .vtog { display:none; }   /* one view on a phone: see viewNow() in holding.html */
-  #os .grid6 { display:block; }
-  #os .pnl { margin-bottom:10px; }
-  #os .pnl > .ph { flex-wrap:wrap; row-gap:4px; white-space:normal; padding:6px 8px 5px; }
-  #os .pnl > .ph b { font-size:14px; flex:1 1 100%; }
+  html.os-on, body.os-on { height:100%; overflow:hidden; }
+  #os:not(.mc) { height:100vh; height:100dvh; padding:4px 4px 0; gap:4px; }
+  #os:not(.mc) .hdr { padding:4px 8px; gap:3px 8px; font-size:13px; }
+  #os:not(.mc) .hdr .brand, #os:not(.mc) .hdr .sp, #os:not(.mc) .hdr a.btnlink, #os:not(.mc) .hdr .vtog, #os:not(.mc) .hdr input { display:none; }
+  #os:not(.mc) .hdr select { font-size:16px; min-width:0; flex:1 1 40%; padding:2px 4px; }   /* 16 pixels: Safari on an iPhone zooms the page into any box with smaller text when it is tapped */
+  #os:not(.mc) .hdr h1 { font-size:17px; flex:0 1 auto; order:3; }
+  #os:not(.mc) .hdr .os-pill { font-size:11px; order:3; }
+  #os:not(.mc) .hdr .hsub { order:4; flex:1 1 100%; font-size:12px; line-height:1.35; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  #os:not(.mc) .hdr .asof { order:5; display:block; flex:1 1 100%; font-size:11px; color:#656d76; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  /* one panel at a time: all six keep the full frame (so every chart is drawn at its true size), the one shown sits on top */
+  #os:not(.mc) .grid6 { display:block; position:relative; flex:1 1 auto; min-height:0; }
+  #os:not(.mc) .grid6 > .pnl { position:absolute; inset:0; z-index:0; pointer-events:none; }
+  #os.pp1 #os-p1, #os.pp2 #os-p2, #os.pp3 #os-p3, #os.pp4 #os-p4, #os.pp5 #os-p5, #os.pp6 #os-p6 { z-index:2; pointer-events:auto; }
+  #os .pnl > .ph { flex-wrap:wrap; row-gap:4px; white-space:normal; padding:5px 8px 4px; }
+  #os .pnl > .ph b { font-size:14px; flex:1 1 auto; }
   #os .pnl > .ph .mut { display:none; }
   #os .tg { flex-wrap:wrap; row-gap:3px; }
   #os .tg button, #os #os-p1 .tg button { font-size:12px; padding:3px 8px; }
@@ -151,27 +150,47 @@
   #os .lay1 { flex:1 1 100%; flex-wrap:wrap; white-space:normal; row-gap:3px; }
   #os .lay1 .lb, #os .lay1 button.ma { font-size:12px; }
   #os .lay1 button.ma { padding:1px 4px; line-height:18px; }
-  /* one chart, about one screen tall; svh is the height with Safari's bars showing, so it does not change while scrolling */
-  #os #os-p1, #os #os-p3, #os #os-p6 { height:calc(100svh - 24px); min-height:440px; max-height:760px; }
-  /* panels of several charts: each small chart gets its own row */
-  #os #os-p2, #os #os-p4, #os #os-p5 { height:auto; }
-  #os #os-p2 > .pb, #os #os-p4 > .pb, #os #os-p5 > .pb { flex:0 0 auto; }
-  #os .q4, #os .q3, #os .q3.os-est-rows, #os .q3.os-est-grid { position:relative; inset:auto; display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:none; grid-auto-rows:55svh; gap:10px; }
+  #os #os-bands, #os #os-bsides { display:none; }   /* light browsing: the band drawing controls stay as last chosen and are not shown */
   #os .sub .st { font-size:13px; padding:3px 8px; white-space:normal; }
   #os .sub .st .mut { font-size:12px; }
   #os .rskey1 { flex-wrap:wrap; white-space:normal; font-size:12px; row-gap:2px; }
-  #os .ov6 { font-size:11px; }
-  /* Richard's principle 27, nothing under 11 pixels, for the page's own text on a phone: the chart cards, their tables and buttons, the holding's label */
-  #os .ov6 .hh, #os .ov6.os-sum .tb, #os .ov6.os-sum .tb .h, #os .ov6.os-sum .tb .lab, #os .ov6.os-sum .tb .n, #os .hdr .os-pill { font-size:11px; }
-  #os .vab button { font-size:11px !important; line-height:16px !important; padding:0 6px !important; }   /* their size is written on each button (onescreen.js), so it needs !important here */
+  /* Richard's principle 27, nothing under 11 pixels, for the page's own text on a phone: the chart cards, their tables and buttons */
+  #os .ov6, #os .ov6 .hh, #os .ov6.os-sum .tb, #os .ov6.os-sum .tb .h, #os .ov6.os-sum .tb .lab, #os .ov6.os-sum .tb .n { font-size:11px; }
   #os .ov6.os-sum .tb { grid-template-columns:20px 40px repeat(3, 1fr); }
-  /* light browsing: the band drawing controls stay as last chosen and are not shown */
-  #os #os-bands, #os #os-bsides { display:none; }
+  #os .vab button { font-size:11px !important; line-height:16px !important; padding:0 6px !important; }   /* their size is written on each button, so !important */
+  /* the bar at the foot */
+  #os #phbar { display:flex; flex:0 0 auto; flex-wrap:wrap; align-items:center; gap:6px 8px; padding:6px 8px calc(6px + env(safe-area-inset-bottom)); margin:0 -4px; border-top:1px solid #d0d7de; background:#fff; box-shadow:0 -2px 6px rgba(31,35,40,0.08); font-size:14px; }
+  #os #phbar button { font:inherit; font-size:15px; height:38px; min-width:46px; padding:0 12px; border:1px solid #d0d7de; border-radius:8px; background:#fff; color:#1f2328; }
+  #os #phbar button:disabled { opacity:0.35; }
+  #os #phbar .ph-panel { flex:1 1 100%; order:-1; font-weight:600; background:#f6f8fa; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  #os #phbar .ph-pos { flex:1 1 auto; text-align:center; font-weight:600; white-space:nowrap; }
 }
-/* a phone on its side: wide but short, so every chart, large or small, is one screen tall */
+/* the panels of several small charts (2, 4 and 5) are shown in parts: upright, two charts per screen, one above the other; on its side, one chart per
+   screen. Every small chart keeps its place and size whichever part is shown (so none is redrawn); the charts of other parts are only made invisible.
+   The part shown is a class on #os (pt1, pt2, ...) made by holding.html's PHONE-PAGED script. */
+@media (max-width:600px), (max-height:500px) and (max-width:1000px) {
+  #os:not(.mc) .q4, #os:not(.mc) .q3, #os:not(.mc) .q3.os-est-rows, #os:not(.mc) .q3.os-est-grid { display:block; }
+  #os:not(.mc) .q4 > .sub, #os:not(.mc) .q3 > .sub { position:absolute; left:0; right:0; top:0; bottom:0; opacity:0; pointer-events:none; }
+}
+@media (max-width:600px) {
+  #os:not(.mc) .q4 > .sub:nth-child(odd), #os:not(.mc) .q3 > .sub:nth-child(odd) { bottom:calc(50% + 5px); }
+  #os:not(.mc) .q4 > .sub:nth-child(even), #os:not(.mc) .q3 > .sub:nth-child(even) { top:calc(50% + 5px); }
+  #os:not(.mc) .q4 > .sub:nth-child(odd):last-child, #os:not(.mc) .q3 > .sub:nth-child(odd):last-child { bottom:0; }   /* a part of one chart: the whole screen */
+  /* panel 4's charts each carry a change table above them, so upright too it shows one chart per screen */
+  #os #os-p4 .q3 > .sub, #os #os-p4 .q4 > .sub { top:0; bottom:0; opacity:0; pointer-events:none; }
+  #os.pt1 #os-p4 .q3 > .sub:nth-child(1), #os.pt2 #os-p4 .q3 > .sub:nth-child(2), #os.pt3 #os-p4 .q3 > .sub:nth-child(3), #os.pt4 #os-p4 .q3 > .sub:nth-child(4),
+  #os.pt1 #os-p4 .q4 > .sub:nth-child(1), #os.pt2 #os-p4 .q4 > .sub:nth-child(2), #os.pt3 #os-p4 .q4 > .sub:nth-child(3), #os.pt4 #os-p4 .q4 > .sub:nth-child(4) { opacity:1; pointer-events:auto; }
+  #os.pt1 .q4 > .sub:nth-child(-n+2), #os.pt1 .q3 > .sub:nth-child(-n+2), #os.pt2 .q4 > .sub:nth-child(n+3):nth-child(-n+4), #os.pt2 .q3 > .sub:nth-child(n+3):nth-child(-n+4) { opacity:1; pointer-events:auto; }
+}
 @media (max-height:500px) and (max-width:1000px) {
-  #os .hdr h1 { flex:0 1 auto; }
-  #os #os-p1, #os #os-p3, #os #os-p6 { height:calc(100svh - 12px); min-height:300px; max-height:none; }
-  #os .q4, #os .q3, #os .q3.os-est-rows, #os .q3.os-est-grid { grid-auto-rows:calc(100svh - 70px); }
-  #os .pnl > .ph b { flex:0 1 auto; }
+  #os.pt1 .q4 > .sub:nth-child(1), #os.pt1 .q3 > .sub:nth-child(1), #os.pt2 .q4 > .sub:nth-child(2), #os.pt2 .q3 > .sub:nth-child(2),
+  #os.pt3 .q4 > .sub:nth-child(3), #os.pt3 .q3 > .sub:nth-child(3), #os.pt4 .q4 > .sub:nth-child(4), #os.pt4 .q3 > .sub:nth-child(4) { opacity:1; pointer-events:auto; }
+}
+/* a phone on its side: wide but short, so the header is one line and the bar one row; the small charts keep the laptop's grid */
+@media (max-height:500px) and (max-width:1000px) {
+  #os:not(.mc) .hdr .hsub, #os:not(.mc) .hdr .asof { display:none; }
+  #os:not(.mc) .hdr select { flex:0 1 200px; }
+  #os #phbar { flex-wrap:nowrap; padding-top:3px; padding-bottom:calc(3px + env(safe-area-inset-bottom)); }
+  #os #phbar .ph-panel { flex:0 1 220px; order:0; }
+  #os #phbar button { height:32px; }
 }
