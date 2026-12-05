@@ -967,10 +967,10 @@ select.kind-select { width: 128px !important; font-size: 10px !important; paddin
     <section class="endnotes" id="notes-pms">
       <h2>Notes on the Position manager <span class="endnotes-date">rules as of 6-Nov-2026</span></h2>
       <dl>
-        <div class="note"><dt>Tranches</dt><dd>Each stock lists its tranches, held ones first by date, then any removed ones, greyed. To <b>add a tranche</b>, press <b>+ Add tranche</b> in the stock's Total row and fill in the row that opens (type, date entered, % at entry, MA for the stop-loss, MA→stop buffer); the first field typed creates the tranche. Type <b>%</b> as <kbd>3</kbd> for 3%. <b>Type</b>: Core Investment or Speculative Bet, per tranche; changing it is a ruling on the tranche (Probing or Speculative to Core is a promotion; a tranche above 1.67% is offered a split).</dd></div>
+        <div class="note"><dt>Tranches</dt><dd>Each stock lists its tranches, held ones first by date, then any removed ones, greyed. To <b>add a tranche</b>, press <b>+ Add tranche</b> in the stock's Total row and fill in the row that opens (type, date entered, % at entry, MA for the stop-loss, MA→stop buffer); the first field typed creates the tranche. Type <b>%</b> as <kbd>3</kbd> for 3%. <b>Type</b>: Core Investment or Speculative Bet, per tranche; changing it is a ruling on the tranche (a stock the Investment System offers is added as a Core Investment).</dd></div>
         <div class="note"><dt>Removing a tranche</dt><dd><b>Type 0</b> as its % at entry: it is kept, greyed, at the end of the stock's list, with its removal date (the latest close; change it in the Stop state column). Typing a size back puts it back. The <b>×</b> at the row's end deletes a tranche entirely (for a mistaken entry).</dd></div>
-        <div class="note"><dt>MA for the stop-loss and MA→stop buffer</dt><dd>Any whole number of days from 5 to 250 (type it, e.g. <kbd>75D</kbd>, or pick 20D, 50D, 100D, 150D or 200D); the <b>MA→stop buffer</b> defaults to 6% (the stop-loss is the MA × 0.94). Every tranche shows them, so all tranches look alike, but they <b>apply only to Speculative Bet tranches</b> (the 10-day stop-loss rule). On a Core Investment tranche they are greyed out and count toward no alert or total, because Core Investment tranches are sold by the six Sell Criteria.</dd></div>
-        <div class="note"><dt>Sizing</dt><dd>Speculative Bet tranches are sized to lose 0.5% of AUM at the stop-loss, capped at 3% (the size is shown beside the % box as "0.5% loss: …"; hover for the cap and the prices behind it). A Core Investment tranche is 1.67% at cost.</dd></div>
+        <div class="note"><dt>MA for the stop-loss and MA→stop buffer</dt><dd>Any whole number of days from 5 to 250 (type it, e.g. <kbd>75D</kbd>, or pick 20D, 50D, 100D, 150D or 200D); the <b>MA→stop buffer</b> defaults to 6% (the stop-loss is the MA × 0.94). Every tranche shows them, so all tranches look alike, but they <b>apply only to Speculative Bet tranches</b> (the 10-day stop-loss rule). On a Core Investment tranche they are greyed out and count toward no alert or total, because a Core Investment is sold only on Sell Criteria 1, 2 and 3 of Part A, the whole holding.</dd></div>
+        <div class="note"><dt>Sizing</dt><dd>Speculative Bet tranches are sized to lose 0.5% of AUM at the stop-loss, capped at 3% (the size is shown beside the % box as "0.5% loss: …"; hover for the cap and the prices behind it). A Core Investment: a New Investment is about 5% of AUM and an add about 2.5% (Position Entry and Exit Rules, Part A).</dd></div>
         <div class="note"><dt>UBS % of AUM</dt><dd>The shares UBS shows bought for each tranche (matched by date, from 1 trading day before to 3 after), valued at the latest close over the fund's value now; the stock's own UBS figure is in its Total row. A gap of 0.3 points or more shows in amber with an <b>Align</b> button, which sets the tranche's % at entry so its current % of AUM equals UBS's (or removes it at UBS's sale date if UBS sold those shares). A UBS purchase or sale that matches no tranche is listed under the stock, with <b>Add as tranche</b> for a purchase.</dd></div>
         <div class="note"><dt>The 10-day stop-loss rule (Probing and Speculative Bet tranches; Richard, 2-Nov-2026)</dt><dd>Two levels, the MA and the stop-loss (the MA less 6%). The test starts on the first close at or below the MA (day 1 of up to 10 trading days). The <b>exit is confirmed</b> on the first close where any of these holds: <b>(1)</b> the close is at or below the stop-loss, any day including day 1; <b>(2)</b> from day 2, the average volume of the days after day 1 reaches 0.75x the 50-day average (index-rebalance and expiry days left out of this test only); <b>(3)</b> three consecutive lower closes, all at or below the MA; <b>(4)</b> three consecutive closes at or below the MA, each in the bottom half of its day's range; <b>(5)</b> the 10th consecutive close at or below the MA. A close back above the MA ends the test. A confirmed exit sells at the next Tuesday session and stays confirmed until sold or kept. A dated change of a tranche's MA or type, or a promotion, restarts the count.</dd></div>
         <div class="note"><dt>Row colours by MA for the stop-loss</dt><dd><span class="note-swatch" style="background:#d97706"></span>20D, <span class="note-swatch" style="background:#2563eb"></span>50D, <span class="note-swatch" style="background:#0d9488"></span>100D, <span class="note-swatch" style="background:#db2777"></span>150D, <span class="note-swatch" style="background:#475569"></span>200D; other lengths are uncoloured. Exit states override them, and the stock's name cell takes the colour of its most serious tranche: exit confirmed (red), testing the MA (light red), bought below the MA (amber).</dd></div>
@@ -1052,7 +1052,7 @@ var TRADE_LABELS = {PB1:'PB/SB 1', PB2:'PB/SB 2', MM1:'Core MM 1', MM2:'Core MM 
 var SLOT_CAP_DECIMAL = {PB1:0.03, PB2:0.03, MM1:0.04, MM2:0.03, MM3:0.02, MM4:0.01};   // V4: a Probing Bet tranche is capped at 3% of AUM
 var PB_LOSS_BUDGET = 0.005;      // V4: a Probing Bet tranche is sized to lose 0.5% of AUM at its stop-loss
 var PB_TRANCHE_CAP = 0.03;       // ... capped at 3% of AUM per tranche (up to 2 tranches, 6% per holding)
-var CORE_TRANCHE_SIZE = 0.0167;  // V4: a Middle Innings Core Investment tranche is 1.67% of AUM at cost
+var CORE_TRANCHE_SIZE = 1;  // PART-A-NEW-INVESTMENT-2026-12-05 (D-FPA-MW-55): Part A sizes a New Investment about 5% and an add about 2.5%, so no Core tranche is offered a split (was 0.0167, the V4 Middle Innings tranche)
 var DEFAULT_STOP_MA = {PB1:'50D', PB2:'50D', MM1:'100D', MM2:'100D', MM3:'100D', MM4:'100D'};
 // THE 10-DAY STOP-LOSS RULE, version 4 (Richard, 2-Nov-2026). The constants mirror scripts/stop_rule.py exactly; change one,
 // change both, re-run both tests (scripts/stop_rule_cases.json). Version 3's extra levels are retired: two levels only.
@@ -2105,7 +2105,7 @@ var TRANCHE_KIND_LABEL = { core: 'Core Investment', probing: 'Speculative Bet', 
 var TRANCHE_KIND_ORDER = ['core', 'probing', 'speculative'];
 var TRANCHE_KIND_COLOUR = { core: '#2a4f9e', probing: '#c4581a', speculative: '#7a3fb0' };   // D-PMS-V4-154: refined   // blue, orange, purple
 var KIND_DEFAULT_STOP = { core: '100D', probing: '50D', speculative: '50D' };
-var KIND_CAP_DECIMAL = { core: 0.04, probing: 0.03, speculative: 0.03 };   // a warning on entry only, never a block
+var KIND_CAP_DECIMAL = { core: 0.06, probing: 0.03, speculative: 0.03 };   // PART-A-NEW-INVESTMENT-2026-12-05 (D-FPA-MW-55): a New Investment is about 5% of AUM (Part A rule 19), so 6% before the warning; was 4%   // a warning on entry only, never a block
 var NEW_ROW_KEY = '__new__';
 var CORE_INFO_TEXT = 'Information only: under the Investment System for Uptrending Markets (signed 4-Dec-2026; Position Entry and Exit Rules, Part A, rules 24 to 26) a Core Investment has no moving-average stop-loss and is sold only by Sell Criteria 1, 2 and 3, the whole holding at the Tuesday session; these levels count toward no alert or total';
 
@@ -2117,8 +2117,14 @@ function trancheKeys(invIdx) {
   if (!se || typeof se !== 'object') return [];
   return Object.keys(se).filter(function (k) { return isTrancheKey(k, se[k]); });
 }
+function sysOffer(ticker) {   // PART-A-NEW-INVESTMENT-2026-12-05: a stock the Investment System offers at the next session (pms-system-plan.js "offers")
+  var S = window.PMS_SYSTEM; if (!ticker || !S || !S.offers) return null;
+  if (S.offers[ticker]) return S.offers[ticker];
+  var k = holdingKey(ticker); for (var x in S.offers) { if (holdingKey(x) === k) return S.offers[x]; } return null;
+}
 function kindFromHoldingStatus(ticker) {
   var s = String((ticker && holdingStatus(ticker)) || '').trim().toLowerCase();
+  if (!s && sysOffer(ticker)) return 'core';   // PART-A-NEW-INVESTMENT-2026-12-05: a purchase of a stock the System offers is a Core Investment (Part A rules 5 and 6)
   if (/^core/.test(s)) return 'core';
   if (/speculative/.test(s)) return 'speculative';
   if (/probing/.test(s)) return 'probing';
@@ -2509,6 +2515,7 @@ function sysHolding(ticker) {
 function sysIsCore(ticker) {
   if (!ticker) return false;
   var h = sysHolding(ticker); if (h) return h.category === 'Core Investment';
+  if (sysOffer(ticker)) return true;   // PART-A-NEW-INVESTMENT-2026-12-05: bought today, before the nightly run records it as a Core Investment
   try { return holdingClassIsCore(invIdxOfTicker(ticker), ticker); } catch (e) { return false; }
 }
 function sysCategory(ticker) { var h = sysHolding(ticker); return h ? h.category : (sysIsCore(ticker) ? 'Core Investment' : null); }
@@ -2575,7 +2582,7 @@ function addTrancheField(invIdx, field, rawValue, inputEl) {
   if (!EDITS[invIdx]) EDITS[invIdx] = {};
   var key = newTrancheKey(invIdx);
   var t = { type: kind, stop_ma: ((kind === 'speculative' || kind === 'probing') && allowedLines(invIdx, ticker, kind) === LINES_BET ? tightestBetLine(ticker) : (allowedLines(invIdx, ticker, kind).indexOf(KIND_DEFAULT_STOP[kind]) >= 0 ? KIND_DEFAULT_STOP[kind] : allowedLines(invIdx, ticker, kind)[allowedLines(invIdx, ticker, kind).length - 1])), _added_at: new Date().toISOString() };   /* BETS-3-TYPES-2026-11-19 */
-  if (kind === 'core') t.own_line = true;   // CORE-OWN-LINE-2026-11-15: a new Core tranche starts on its own line (rules sections 2 and 5)
+  if (kind === 'core' && !sysOffer(ticker)) t.own_line = true;   // CORE-OWN-LINE-2026-11-15: a new Core tranche starts on its own line (rules sections 2 and 5); PART-A-NEW-INVESTMENT-2026-12-05: not a System purchase, which has no line (Part A rule 26)
   t[field] = value;
   EDITS[invIdx][key] = t;
   delete pendingNewKind[invIdx];
