@@ -934,6 +934,9 @@
     if (/Sell Criterion has fired/.test(add.why || '')) return '<b>No:</b> a Sell Criterion gives a sell signal, so the rule allows no add.';
     return '<b>No:</b> it holds ' + esc(String(add.why || '').split(';')[0].replace(/ \(.*\)$/, '')) + '.';
   }
+  /* AL-2026-12-07 (R5, Richard 5:21 UK): the List and the Trade Setup step in the page header */
+  function listWords(sy) { if (!sy || !sy.list) return ''; return (sy.list === 'Primary' ? 'Primary List' : 'Secondary/Backup List') + ' &middot; ' + (sy.step && sy.step !== 'none' ? sy.step : 'no Trade Setup step') + (sy.trade ? ' &middot; ' + sy.trade : '') + (sy.window_sessions_left != null ? ' &middot; ' + sy.window_sessions_left + ' session' + (sy.window_sessions_left === 1 ? '' : 's') + ' left in the purchase window' : ''); }
+  window.PMS_LIST_WORDS = listWords;
   function renderHeader(el_, m) {
     var R = m.R, e = m.e, now = m.H.at_now || null;
     var pill = m.probing ? 'blue' : /^AWAITING|^SELL|^MA SL/.test(m.order) || m.metCount || (m.ahead && m.ahead.length) ? 'red' : 'grey';
@@ -942,6 +945,7 @@
     el_.innerHTML =
       '<div><h1>' + esc(m.name) + ' <span class="mut" style="font-size:12px;font-weight:400">' + esc(m.t) + '</span></h1>' +
       '<div class="sub">' + esc(m.ind) + ' &middot; ' + esc(m.sec) + '</div>' +
+      (listWords(m.H.system) ? '<div class="sub" style="font-weight:600;color:#1d4f3a">' + listWords(m.H.system) + '</div>' : '') +
       '<div class="sub mut">Cohort: ' + esc(m.coh || 'no named cohort') + '</div>' +
       '<div style="margin-top:8px"><span class="pill ' + pill + '">' + esc(m.status) + '</span> ' + (m.oneOff ? '<span class="pill grey">held under your one-off in/out link</span>' : '') + '</div>' +
       '<div class="kv" style="margin-top:6px"><span class="k">Order sheet</span><span class="v">' + esc(stateWords(m)) + '</span></div></div>' +
