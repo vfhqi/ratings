@@ -8,7 +8,7 @@
   },
   "CARL.B-DK": {
    "file": "CARL_B-DK.json",
-   "bytes": 547657,
+   "bytes": 547656,
    "warnings": []
   },
   "CVSG-GB": {
@@ -18,7 +18,7 @@
   },
   "FEVR-GB": {
    "file": "FEVR-GB.json",
-   "bytes": 622656,
+   "bytes": 622685,
    "warnings": []
   },
   "HTWS-GB": {
@@ -37,7 +37,7 @@
   },
   "EKTA.B-SE": {
    "file": "EKTA_B-SE.json",
-   "bytes": 663396,
+   "bytes": 663401,
    "warnings": [
     "sell-side eps: not joined: the daily file's value a month earlier (4.3327) differs from the 2026-08-31 month-end (4.4044) by -1.6%, so the two are on different bases",
     "sell-side tp: not joined: the daily file's value a month earlier (57.6063) differs from the 2026-08-31 month-end (58.5133) by -1.6%, so the two are on different bases"
@@ -50,7 +50,7 @@
   },
   "SDIP.B-SE": {
    "file": "SDIP_B-SE.json",
-   "bytes": 561546,
+   "bytes": 561545,
    "warnings": []
   },
   "DIE-BE": {
@@ -85,5 +85,5 @@
   "EKTA.B-SE: sell-side tp: not joined: the daily file's value a month earlier (57.6063) differs from the 2026-08-31 month-end (58.5133) by -1.6%, so the two are on different bases",
   "IDL-FR: no block for this holding in the APM PMS Q&A SOP note APM-PMS-QA-SOP-2026-11-30-the-session-run-on-monday-on-the-30-nov-close.md"
  ],
- "seconds": 90.7
+ "seconds": 91.8
 }
