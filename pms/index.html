@@ -883,12 +883,13 @@ select.kind-select { width: 128px !important; font-size: 10px !important; paddin
         <button class="btn" id="btnSort-risk" onclick="setPosSort('risk')">Loss risk</button>
         <button class="btn" id="btnSort-l1w" onclick="setPosSort('l1w')">SP Trend L1W</button>
         <button class="btn" id="btnSort-l2w" onclick="setPosSort('l2w')">SP Trend L2W</button>
-        <button class="btn" id="btnSort-kind" onclick="setPosSort('kind')">Core/Probing</button>
+        <button class="btn" id="btnSort-kind" onclick="setPosSort('kind')">Core/Speculative</button>
       </div>
     </details>
     <span class="bar-seg pms-only"><span class="bar-label">Order tranches</span><button class="btn" id="btnTrancheByDate" title="Each stock's held tranches by date entered (removed ones last)">By date</button><button class="btn" id="btnSortByStopMa" title="Each stock's held tranches by their MA for the stop-loss, shortest first (removed ones last)">By stop MA</button></span>
     <details class="bar-menu" id="menuShow"><summary>Show</summary>
       <div class="bar-menu-list">
+        <button class="btn" id="btnShowSold" onclick="toggleShowSold()" title="Stocks with no tranche held (sold holdings)">Show sold holdings</button>
         <button class="btn" id="btnHideAtEntry" title="Hide or show the &quot;at entry&quot; columns">Hide at-entry</button>
         <button class="btn pms-only" id="btnHideAlerts" title="Hide or show alert banner and warn-line rows">Hide alerts</button>
         <button class="btn overview-only" id="btnSparkCollapse" title="D-PMS-115: collapse same-MA tranches in the sparkline into summed pills">Sparkline expanded</button>
@@ -972,9 +973,9 @@ select.kind-select { width: 128px !important; font-size: 10px !important; paddin
         <div class="note"><dt>MA for the stop-loss and MA→stop buffer</dt><dd>Any whole number of days from 5 to 250 (type it, e.g. <kbd>75D</kbd>, or pick 20D, 50D, 100D, 150D or 200D); the <b>MA→stop buffer</b> defaults to 6% (the stop-loss is the MA × 0.94). Every tranche shows them, so all tranches look alike, but they <b>apply only to Speculative Bet tranches</b> (the 10-day stop-loss rule). On a Core Investment tranche they are greyed out and count toward no alert or total, because a Core Investment is sold only on Sell Criteria 1, 2 and 3 of Part A, the whole holding.</dd></div>
         <div class="note"><dt>Sizing</dt><dd>Speculative Bet tranches are sized to lose 0.5% of AUM at the stop-loss, capped at 3% (the size is shown beside the % box as "0.5% loss: …"; hover for the cap and the prices behind it). A Core Investment: a New Investment is about 5% of AUM and an add about 2.5% (Position Entry and Exit Rules, Part A).</dd></div>
         <div class="note"><dt>UBS % of AUM</dt><dd>The shares UBS shows bought for each tranche (matched by date, from 1 trading day before to 3 after), valued at the latest close over the fund's value now; the stock's own UBS figure is in its Total row. A gap of 0.3 points or more shows in amber with an <b>Align</b> button, which sets the tranche's % at entry so its current % of AUM equals UBS's (or removes it at UBS's sale date if UBS sold those shares). A UBS purchase or sale that matches no tranche is listed under the stock, with <b>Add as tranche</b> for a purchase.</dd></div>
-        <div class="note"><dt>The 10-day stop-loss rule (Probing and Speculative Bet tranches; Richard, 2-Nov-2026)</dt><dd>Two levels, the MA and the stop-loss (the MA less 6%). The test starts on the first close at or below the MA (day 1 of up to 10 trading days). The <b>exit is confirmed</b> on the first close where any of these holds: <b>(1)</b> the close is at or below the stop-loss, any day including day 1; <b>(2)</b> from day 2, the average volume of the days after day 1 reaches 0.75x the 50-day average (index-rebalance and expiry days left out of this test only); <b>(3)</b> three consecutive lower closes, all at or below the MA; <b>(4)</b> three consecutive closes at or below the MA, each in the bottom half of its day's range; <b>(5)</b> the 10th consecutive close at or below the MA. A close back above the MA ends the test. A confirmed exit sells at the next Tuesday session and stays confirmed until sold or kept. A dated change of a tranche's MA or type, or a promotion, restarts the count.</dd></div>
+        <div class="note"><dt>The 10-day stop-loss rule (Speculative Bet tranches; Richard, 2-Nov-2026)</dt><dd>Two levels, the MA and the stop-loss (the MA less 6%). The test starts on the first close at or below the MA (day 1 of up to 10 trading days). The <b>exit is confirmed</b> on the first close where any of these holds: <b>(1)</b> the close is at or below the stop-loss, any day including day 1; <b>(2)</b> from day 2, the average volume of the days after day 1 reaches 0.75x the 50-day average (index-rebalance and expiry days left out of this test only); <b>(3)</b> three consecutive lower closes, all at or below the MA; <b>(4)</b> three consecutive closes at or below the MA, each in the bottom half of its day's range; <b>(5)</b> the 10th consecutive close at or below the MA. A close back above the MA ends the test. A confirmed exit sells at the next Tuesday session and stays confirmed until sold or kept. A dated change of a tranche's MA or type, or a promotion, restarts the count.</dd></div>
         <div class="note"><dt>Row colours by MA for the stop-loss</dt><dd><span class="note-swatch" style="background:#d97706"></span>20D, <span class="note-swatch" style="background:#2563eb"></span>50D, <span class="note-swatch" style="background:#0d9488"></span>100D, <span class="note-swatch" style="background:#db2777"></span>150D, <span class="note-swatch" style="background:#475569"></span>200D; other lengths are uncoloured. Exit states override them, and the stock's name cell takes the colour of its most serious tranche: exit confirmed (red), testing the MA (light red), bought below the MA (amber).</dd></div>
-        <div class="note"><dt>Slots, ordering and saving</dt><dd><b>Empty slots</b> can have a ticker typed in. <b>Order stocks</b> and <b>Order tranches</b> (in the dark bar at the top) change the display only, never the data. <b>SP Trend L1W</b> and <b>SP Trend L2W</b> rank the stocks by their share price over the last 5 or 10 trading days relative to STOXX Europe 600, best first (the same figures are in each Total row); <b>Core/Probing</b> puts Speculative Bets first, then stocks holding both types, then Core Investments. Choose an order again to reverse it. <b>Connect to disk</b> (top right) saves automatically to pms-data/ and reconnects on reload. After a browser or computer restart, the first click or key press on the page asks Chrome for permission (no folder to choose); pick <b>Allow on every visit</b> once and later visits reconnect with no click. Until connected, edits live in this browser only.</dd></div>
+        <div class="note"><dt>Slots, ordering and saving</dt><dd><b>Empty slots</b> can have a ticker typed in. <b>Order stocks</b> and <b>Order tranches</b> (in the dark bar at the top) change the display only, never the data. <b>SP Trend L1W</b> and <b>SP Trend L2W</b> rank the stocks by their share price over the last 5 or 10 trading days relative to STOXX Europe 600, best first (the same figures are in each Total row); <b>Core/Speculative</b> puts Speculative Bets first, then stocks holding both types, then Core Investments. Choose an order again to reverse it. <b>Connect to disk</b> (top right) saves automatically to pms-data/ and reconnects on reload. After a browser or computer restart, the first click or key press on the page asks Chrome for permission (no folder to choose); pick <b>Allow on every visit</b> once and later visits reconnect with no click. Until connected, edits live in this browser only.</dd></div>
       </dl>
     </section>
   </div>
@@ -5762,11 +5763,25 @@ function isDuplicateEmptySlot(invIdx) {   // D-PMS-V4-154
     return trancheKeys(j).some(function (k) { return hasAnyTrancheData(ej[k]); });
   });
 }
+// AJ-2026-12-07 (Richard, 5:41 UK: Bally's Intralot "removed or removable"): a stock with no tranche held is hidden unless "Show sold holdings"
+var showSoldHoldings = false;
+try { showSoldHoldings = localStorage.getItem('pms_show_sold_v1') === '1'; } catch (e) {}
+function isSoldHolding(invIdx) {
+  var inv = CONFIG.investments[invIdx];
+  if (!inv || inv.is_placeholder || !inv.ticker || showNewRow[invIdx]) return false;
+  return orderedTrancheKeys(invIdx).every(function (k) { return !trancheHeld(getEdit(invIdx, k)); });
+}
+function toggleShowSold() {
+  showSoldHoldings = !showSoldHoldings;
+  try { localStorage.setItem('pms_show_sold_v1', showSoldHoldings ? '1' : '0'); } catch (e) {}
+  var b = document.getElementById('btnShowSold'); if (b) b.textContent = showSoldHoldings ? 'Hide sold holdings' : 'Show sold holdings';
+  renderTable();
+}
 function renderTable() {
   var tbl = document.getElementById('posTable');
   if (!CONFIG || !CONFIG.investments) { tbl.innerHTML = ''; return; }
   var html = buildColgroup() + buildHeaderRow() + '<tbody>';
-  var order = sortedInvestmentOrder();  // D-PMS-192: display-only ordering, never re-indexes EDITS
+  var order = sortedInvestmentOrder().filter(function (k) { return showSoldHoldings || !isSoldHolding(k); });  // D-PMS-192: display-only ordering, never re-indexes EDITS; AJ-2026-12-07: sold holdings hidden unless shown
   order.forEach(function(invIdx, renderPos) {
     var inv = CONFIG.investments[invIdx];
     var edSlot = EDITS[invIdx] || {};
@@ -5799,6 +5814,7 @@ function renderTable() {
   });
   html += '</tbody>';
   tbl.innerHTML = html;
+  var sb = document.getElementById('btnShowSold'); if (sb) sb.textContent = showSoldHoldings ? 'Hide sold holdings' : 'Show sold holdings';   // AJ-2026-12-07
 }
 
 // D-PMS-68: count warn-line rows that will be emitted for this investment (so the ticker rowspan covers them)
@@ -5891,7 +5907,8 @@ function renderTrancheRow(inv, invIdx, slotType, isFirstSlot, isPlaceholder, tot
     cells += '<td class="al ticker-cell' + (sev ? ' tk-sev-' + sev : '') + (isPlaceholder ? '' : classCls(heldClassName(ticker))) + '" rowspan="' + (totalRowspan || 1) + '">' + tickerCellHtml + '</td>';
   }
   // --- Type (the drop-down) + the tranche's number
-  var opts = TRANCHE_KIND_ORDER.map(function (k) { return '<option value="' + k + '"' + (k === kind ? ' selected' : '') + '>' + esc(TRANCHE_KIND_LABEL[k]) + '</option>'; }).join('');
+  // AJ-2026-12-07: Richard's two kinds only (Core Investment, Speculative Bet); an old "probing" tranche shows as Speculative Bet
+  var opts = ['core', 'speculative'].map(function (k) { return '<option value="' + k + '"' + (k === kind || (k === 'speculative' && kind === 'probing') ? ' selected' : '') + '>' + esc(TRANCHE_KIND_LABEL[k]) + '</option>'; }).join('');
   var num = (!isNew && !isPlaceholder) ? trancheNumber(invIdx, slotType) : null;
   // D-PMS-V4-159: the tranche's number before the drop-down, on the same line ("+" on the row for a new tranche)
   cells += '<td class="al type-cell"><span class="tranche-no" title="' + (isNew ? (isPlaceholder ? '' : 'New tranche') : (num ? 'Tranche ' + num : '')) + '">' + (isNew ? (isPlaceholder ? '' : '+') : (num || '')) + '</span><select class="edit-input kind-select kind-' + kind + '"' + dis
@@ -5928,10 +5945,14 @@ function renderTrancheRow(inv, invIdx, slotType, isFirstSlot, isPlaceholder, tot
   // CORE-OWN-LINE-2026-11-15: a Core tranche shows its "own line" tick (a new Core tranche is created ticked)
   var ownTick = (kind === 'core' && !sysCore && !isPlaceholder && !exited && (isNew || ownMarked)) ? '<label class="own-line-tick" title="' + esc(OWN_LINE_TEXT) + '"><input type="checkbox"' + ((isNew || ownMarked) ? ' checked' : '') + (isNew ? ' disabled' : '')
     + ' onchange="setOwnLine(' + invIdx + ',\'' + slotType + '\',this.checked,this)">own</label>' : '';
+  if (sysCore && !isNew && !isPlaceholder) {   // AJ-2026-12-07: a Core Investment has no stop-loss line (Part A rule 26): no MA or buffer control
+    cells += '<td class="cell-not-used">&mdash;</td><td class="cell-not-used">&mdash;</td>';
+  } else {
   cells += '<td class="col-key-bold' + (shadeCore ? ' cell-not-used' : '') + (ownTick ? ' ma-own-cell' : '') + '"' + (shadeCore ? notUsedTitle : '') + '><select class="edit-input ma' + (maColour(stopMa) ? ' ma-col" style="color:' + maColour(stopMa) + ';border-color:' + maColour(stopMa) : '') + '"' + dis + ' title="' + esc('Lines this tranche may use (Position Entry and Exit Rules, section 2): ' + allowedLinesText(allowedLines(invIdx, ticker, kind)) + (isNew ? '' : '. A wider line is a promotion: the test is shown before it changes.')) + '"'
     + ' onchange="' + (isNew ? onNew('stop_ma') : call('setStopMaEdit', ',this')) + '">' + maOptionsHtml(allowedLines(invIdx, ticker, kind), stopMa) + '</select>' + ownTick + '</td>';
   cells += '<td' + (shadeCore ? ' class="cell-not-used"' + notUsedTitle : '') + '><span class="input-with-suffix"><input type="number" step="any" min="0" max="50" class="edit-input pct buf" value="' + esc(String(+(bufferDecimal * 100).toFixed(1))) + '" placeholder="6"' + dis
     + ' onchange="' + (isNew ? onNew('buffer_pct') : call('setBufferEdit', ',this')) + '"><span class="input-suffix">%</span></span></td>';
+  }
   // --- 4 derived "at entry" cells (col-atentry, hideable)
   var notUsed = '<span class="not-used"' + notUsedTitle + '>not used</span>';
   var info = function (html) { return '<span class="info-only"' + notUsedTitle + '>' + html + '</span>'; };
@@ -6103,7 +6124,7 @@ function mdBadgesHtml(ticker) {
   var fr = (FILTER_RESULTS.data || {})[ticker];
   if (!fr || fr.cls_today === undefined) return '<span class="md-badge cls-today cls-none" title="The daily classification file has not reached this page yet">Classification today: not yet built</span>';
   var name = fr.cls_today || 'none of the six fits', when = fr.cls_date ? ' (close of ' + fr.cls_date + ')' : '';
-  return '<span class="md-badge cls-today" title="' + esc('Investment Classification as new capital today under the signed rules' + when + ': ' + name + '. Furthest step: ' + (fr.cls_step || 'none') + '. Your held classification is under the stock\'s name.') + '">Today: ' + esc(name) + '</span>'
+  return '<span class="md-badge cls-today" title="' + esc('Investment Classification as new capital today under the signed rules' + when + ': ' + name + '. Furthest step: ' + (fr.cls_step || 'none') + '. Your held classification is under the stock\'s name.') + '">Today: ' + esc(name.replace(/Probing Bet/g, 'Speculative Bet')) + '</span>'
     + '<span class="md-badge cls-step" title="Furthest step reached on that classification\'s route (Early Stage Indicator, Late Stage Indicator, trigger day)">' + esc(({ 'early indicator': 'Early Stage Indicator', 'late indicator': 'Late Stage Indicator' })[fr.cls_step] || fr.cls_step || 'none') + '</span>';
 }
 // D-PMS-V4-159: the stock's name cell takes the colour of its most serious tranche (exit confirmed, then testing, then
