@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 07:10:05",
+ "generated": "2026-12-07 07:26:08",
  "clock": "the computer that ran the builder (UK time on Richard's PC)",
  "builder": "build-canonical-ratings.py 1.8",
  "rule": {
@@ -26,7 +26,9 @@
   "stocks_from_triaging_memos": 164,
   "graded_cells": 19855
  },
- "problems": [],
+ "problems": [
+  "unreadable card C:\\Users\\richb\\Documents\\COWORK\\briefings\\new-memo-conveyor\\cards\\2026-12-04-091117-mildef-se.json"
+ ],
  "items": {
   "Q:1:C-01": {
    "kind": "question",
