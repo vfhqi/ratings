@@ -1,6 +1,6 @@
 {
  "ticker": "REP-ES",
- "generated": "2026-12-07 09:00:06",
+ "generated": "2026-12-07 09:10:09",
  "builder": "build-canonical-ratings.py 1.8",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -148,9 +148,9 @@
    "score": 52.0,
    "grade": "D",
    "letter": "D",
-   "rank": 162,
+   "rank": 161,
    "n": 279,
-   "p": 0.414,
+   "p": 0.4176,
    "provisional": false,
    "no_grade": false,
    "model": "the Rater (opus)",
@@ -170,7 +170,7 @@
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",
-   "item_mean": 56.2,
+   "item_mean": 56.1,
    "item_sd": 16.0,
    "boundaries": {
     "A": 78.0,
@@ -209,15 +209,15 @@
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",
-   "item_mean": 55.4,
+   "item_mean": 55.3,
    "item_sd": 12.6,
    "boundaries": {
     "A": 72.0,
     "B+": 68.0,
     "B": 66.0,
-    "C+": 63.0,
+    "C+": 62.0,
     "C": 60.0,
-    "C-": 58.0,
+    "C-": 57.0,
     "D": 46.0,
     "F": 15.0
    }
@@ -248,7 +248,7 @@
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",
-   "item_mean": 63.6,
+   "item_mean": 63.5,
    "item_sd": 23.2,
    "boundaries": {
     "A": 90.0,
@@ -265,9 +265,9 @@
    "score": 34.0,
    "grade": "F",
    "letter": "F",
-   "rank": 208,
+   "rank": 207,
    "n": 279,
-   "p": 0.2455,
+   "p": 0.2491,
    "provisional": false,
    "no_grade": false,
    "model": "the Rater (opus)",
@@ -287,7 +287,7 @@
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",
-   "item_mean": 42.2,
+   "item_mean": 42.1,
    "item_sd": 12.2,
    "boundaries": {
     "A": 57.0,
@@ -444,7 +444,7 @@
    "layer": "the memo",
    "group": "the twelve topics",
    "item_mean": 55.3,
-   "item_sd": 21.9,
+   "item_sd": 21.8,
    "boundaries": {
     "A": 90.0,
     "B+": 84.0,
@@ -606,7 +606,7 @@
     "B+": 72.0,
     "B": 70.0,
     "C+": 67.0,
-    "C": 65.0,
+    "C": 64.0,
     "C-": 62.0,
     "D": 50.0,
     "F": 6.0
@@ -638,7 +638,7 @@
    "kind": "memo bottom-up rating",
    "layer": "the memo",
    "group": "The Eight Master Ratings of Capital Deployment Worthiness, bottom-up four",
-   "item_mean": 44.8,
+   "item_mean": 44.9,
    "item_sd": 15.8,
    "boundaries": {
     "A": 66.0,
