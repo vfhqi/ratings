@@ -23,7 +23,7 @@
   },
   "HTWS-GB": {
    "file": "HTWS-GB.json",
-   "bytes": 563109,
+   "bytes": 563108,
    "warnings": [
     "sell-side eps: not joined: no monthly value within 40 days before the first daily reading",
     "sell-side ebitda: not joined: no monthly value within 40 days before the first daily reading",
@@ -32,7 +32,7 @@
   },
   "IMCD-NL": {
    "file": "IMCD-NL.json",
-   "bytes": 671211,
+   "bytes": 671212,
    "warnings": []
   },
   "EKTA.B-SE": {
@@ -65,7 +65,7 @@
   },
   "IDL-FR": {
    "file": "IDL-FR.json",
-   "bytes": 588569,
+   "bytes": 588574,
    "warnings": [
     "no block for this holding in the APM PMS Q&A SOP note APM-PMS-QA-SOP-2026-11-30-the-session-run-on-monday-on-the-30-nov-close.md"
    ]
@@ -85,5 +85,5 @@
   "EKTA.B-SE: sell-side tp: not joined: the daily file's value a month earlier (57.6063) differs from the 2026-08-31 month-end (58.5133) by -1.6%, so the two are on different bases",
   "IDL-FR: no block for this holding in the APM PMS Q&A SOP note APM-PMS-QA-SOP-2026-11-30-the-session-run-on-monday-on-the-30-nov-close.md"
  ],
- "seconds": 70.7
+ "seconds": 90.7
 }
