@@ -33,12 +33,13 @@ td.sent2 { min-width:200px; max-width:280px; font-size:12px; line-height:1.4; }
   </div>
 </div>
 <style>
-.book td.c { min-width:150px; max-width:240px; font-size:12px; line-height:1.4; }
+.book td.c, .book td.spec { white-space:normal; }
+.book td.c { min-width:110px; max-width:240px; font-size:12px; line-height:1.4; }
 .book td.c b.sig { color:#b42318; }
 .book td.c .sub { display:block; color:var(--fg3); font-size:11px; }
 .book td.spec { font-size:12px; line-height:1.4; max-width:520px; }
 .book .kind { white-space:nowrap; }
-@media (max-width:700px){ .book td.c{min-width:120px} }
+@media (max-width:900px){ .book .kind{white-space:normal} .book td.spec{min-width:240px} }
 </style>
 <script src="dashboard.js"></script>
 <script>
