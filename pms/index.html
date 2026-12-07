@@ -5768,8 +5768,9 @@ var showSoldHoldings = false;
 try { showSoldHoldings = localStorage.getItem('pms_show_sold_v1') === '1'; } catch (e) {}
 function isSoldHolding(invIdx) {
   var inv = CONFIG.investments[invIdx];
-  if (!inv || inv.is_placeholder || !inv.ticker || showNewRow[invIdx]) return false;
-  return orderedTrancheKeys(invIdx).every(function (k) { return !trancheHeld(getEdit(invIdx, k)); });
+  if (!inv || !effectiveTicker(inv, invIdx) || isDuplicateEmptySlot(invIdx) || showNewRow[invIdx]) return false;
+  var ks = orderedTrancheKeys(invIdx);   // a stock just typed into an empty slot has no tranche yet and stays shown
+  return ks.length > 0 && ks.every(function (k) { return !trancheHeld(getEdit(invIdx, k)); });
 }
 function toggleShowSold() {
   showSoldHoldings = !showSoldHoldings;
@@ -5911,9 +5912,13 @@ function renderTrancheRow(inv, invIdx, slotType, isFirstSlot, isPlaceholder, tot
   var opts = ['core', 'speculative'].map(function (k) { return '<option value="' + k + '"' + (k === kind || (k === 'speculative' && kind === 'probing') ? ' selected' : '') + '>' + esc(TRANCHE_KIND_LABEL[k]) + '</option>'; }).join('');
   var num = (!isNew && !isPlaceholder) ? trancheNumber(invIdx, slotType) : null;
   // D-PMS-V4-159: the tranche's number before the drop-down, on the same line ("+" on the row for a new tranche)
+  if (sysCore && !isNew && !isPlaceholder) {   // AJ-2026-12-07: under Part A every tranche of a Core Investment is part of it (rule 8)
+    cells += '<td class="al type-cell"><span class="tranche-no">' + (num || '') + '</span><span class="kind-pill kind-core">Core Investment</span></td>';
+  } else {
   cells += '<td class="al type-cell"><span class="tranche-no" title="' + (isNew ? (isPlaceholder ? '' : 'New tranche') : (num ? 'Tranche ' + num : '')) + '">' + (isNew ? (isPlaceholder ? '' : '+') : (num || '')) + '</span><select class="edit-input kind-select kind-' + kind + '"' + dis
     + ' title="' + (isNew ? (isPlaceholder ? '' : 'New tranche: its type') : (num ? 'Tranche ' + num : '')) + '"'
     + ' onchange="' + (isNew ? onNew('type') : 'setTrancheType(' + invIdx + ',\'' + slotType + '\',this.value)') + '">' + opts + '</select></td>';
+  }
   cells += '<td class="al">' + (isNew ? '<span style="color:var(--fg3);font-size:11px;">&mdash;</span>' : lastEditedHtml(edit)) + '</td>';
   // --- Date entered (+ promotion note; + exit date when removed)
   var promo = '', splitBtn = '';
@@ -5957,7 +5962,9 @@ function renderTrancheRow(inv, invIdx, slotType, isFirstSlot, isPlaceholder, tot
   var notUsed = '<span class="not-used"' + notUsedTitle + '>not used</span>';
   var info = function (html) { return '<span class="info-only"' + notUsedTitle + '>' + html + '</span>'; };
   var ri = (r && r.info) || {};
-  if (r && r.ok && r.core) {
+  if (r && r.ok && sysCore) {   // AJ-2026-12-07: a Core Investment has no MA or stop-loss (Part A rule 26)
+    cells += '<td class="col-atentry col-group-start">' + fmtPrice(r.entry_close) + '</td><td class="col-atentry cell-not-used">&mdash;</td><td class="col-atentry cell-not-used">&mdash;</td><td class="col-atentry cell-not-used">&mdash;</td>';
+  } else if (r && r.ok && r.core) {
     cells += '<td class="col-atentry col-group-start">' + fmtPrice(r.entry_close) + '</td>';
     cells += '<td class="col-atentry cell-not-used">' + info(maTint(stopMa, fmtPrice(ri.entry_ma))) + '</td><td class="col-atentry cell-not-used">' + info(fmtPrice(ri.entry_stop)) + '</td><td class="col-atentry cell-not-used">' + info(pctSD(ri.initial_stop_distance_pct)) + '</td>';
   } else if (r && r.ok) {
@@ -5969,7 +5976,10 @@ function renderTrancheRow(inv, invIdx, slotType, isFirstSlot, isPlaceholder, tot
     cells += '<td class="col-atentry col-group-start">—</td><td class="col-atentry">—</td><td class="col-atentry">—</td><td class="col-atentry">—</td>';
   }
   // --- 5 derived "current" cells + UBS % of AUM
-  if (r && r.ok && r.core) {
+  if (r && r.ok && sysCore) {   // AJ-2026-12-07
+    cells += '<td class="col-group-start">' + fmtPrice(r.current_price) + '</td><td class="cell-not-used">&mdash;</td><td class="cell-not-used">&mdash;</td><td class="col-key-bold cell-not-used">&mdash;</td>';
+    cells += '<td>' + pctNoSign1dp(r.value_aum_pct) + '</td>';
+  } else if (r && r.ok && r.core) {
     cells += '<td class="col-group-start">' + fmtPrice(r.current_price) + '</td>';
     cells += '<td class="cell-not-used">' + info(maTint(stopMa, fmtPrice(ri.current_ma))) + '</td><td class="cell-not-used">' + info(fmtPrice(ri.current_stop)) + '</td><td class="col-key-bold cell-not-used">' + info(pctSD(ri.stop_distance_pct)) + '</td>';
     cells += '<td>' + pctNoSign1dp(r.value_aum_pct) + '</td>';
