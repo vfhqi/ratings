@@ -769,11 +769,13 @@
       marks: [{ v: e ? e.rdh : null, kind: 'entry', label: 'bought' }, { v: rd(m.me3), kind: 'm3' }, { v: rd(m.me1), kind: 'm1' }, { v: rd(m.me0), kind: 'm0' }, { v: rd(m.trendFrom), kind: 'tf' }, { v: c5.value, kind: 'latest' }, { v: c5.today, kind: 'today' }],
       text: (c5.fires ? 'Sell signal: relative price was ' : 'No sell signal: relative price was ') + Math.round(-c5.value * 100) + '% below its 52-week high at the ' + fmtD(c5.reading_day) + ' month-end.', text2: (dl.trig && cl) ? (dl.trig <= cl ? 'Today the share price is ' + Math.round((cl - dl.trig) / cl * 100) + '% above the price at which this rule sells, about ' + Math.round(dl.trig) + '.' : 'Today the share price is ' + Math.round((dl.trig - cl) / dl.trig * 100) + '% below the price at which this rule sells, about ' + Math.round(dl.trig) + '.') : '' });
     if (m.tranches.length) {
-      var tr = m.tranches.slice().sort(function (a, b) { return a.distance_to_level_pct - b.distance_to_level_pct; })[0];
+      var coreA = !!(Hd.system && Hd.system.category === 'Core Investment');   /* AJ-2026-12-07: Part A Sell Criterion 3 is measured from the New Investment (the earliest tranche), on the whole holding */
+      var tr = coreA ? m.tranches.slice().sort(function (a, b) { return (a.tranche_number || 0) - (b.tranche_number || 0); })[0]
+                     : m.tranches.slice().sort(function (a, b) { return a.distance_to_level_pct - b.distance_to_level_pct; })[0];
       var lv = (Hd.levels.filter(function (x) { return x.tranche === tr.tranche_number; })[0] || { pts: [] }).pts;
       var fallAt = function (d) { if (!d) return null; var q = null; for (var i = 0; i < lv.length; i++) { if (lv[i][0] <= d) q = lv[i]; else break; } var c = dailyAt(d); return (q && c && c.c) ? (c.c - q[1]) / c.c : null; };
       var lt = tr.distance_to_level_pct / 100;
-      m.rows.push({ id: 'C6', label: 'The 30% level: the share price against the nearest tranche\'s level, 30% below its highest close since it was bought', sub: 'a close below it, with Stock RS below 70, sells that tranche', lo: -0.1, hi: 0.35, trigger: 0, triggerSide: 'below', fmt: function (v) { return pct0(v); }, state: info ? 'info' : tr.state !== 'no trigger' ? 'fires' : lt <= 0.10 ? 'near' : 'clear',
+      m.rows.push({ id: 'C6', label: coreA ? 'Sell Criterion 3: the share price against its level, 30% below the highest close since the New Investment' : 'The 30% level: the share price against the nearest tranche\'s level, 30% below its highest close since it was bought', sub: coreA ? 'a close below it, with Stock RS below 70, sells the whole holding (read daily)' : 'a close below it, with Stock RS below 70, sells that tranche', lo: -0.1, hi: 0.35, trigger: 0, triggerSide: 'below', fmt: function (v) { return pct0(v); }, state: info ? 'info' : tr.state !== 'no trigger' ? 'fires' : lt <= 0.10 ? 'near' : 'clear',
         marks: [{ v: 0.30, kind: 'entry', label: 'bought' }, { v: fallAt(m.me3), kind: 'm3' }, { v: fallAt(m.me1), kind: 'm1' }, { v: fallAt(m.me0), kind: 'm0' }, { v: fallAt(m.trendFrom), kind: 'tf' }, { v: lt, kind: 'latest' }],
         text: (function () { if (tr.state === 'no trigger') return 'The share price can fall a further ' + Math.round(tr.distance_to_level_pct) + '% before it reaches tranche ' + tr.tranche_number + '\'s 30% level' + ((Hd.levels.filter(function (x) { return x.tranche === tr.tranche_number; })[0] || {}).level != null ? ', ' + fpx(Hd.levels.filter(function (x) { return x.tranche === tr.tranche_number; })[0].level) : '') + '.'; var rel = /close >= ([0-9.]+)/.exec(tr.state), td = tr.trigger && tr.trigger.day; if (info) return 'Tranche ' + tr.tranche_number + ' fell below its 30% level' + (td ? ' on ' + fmtD(td) : '') + '; for a Probing Bet this is information only.'; return 'Triggered' + (td ? ' on ' + fmtD(td) : '') + ': tranche ' + tr.tranche_number + ' is in its release window, sold after a close at or above ' + (rel ? (+rel[1]).toFixed(2) : 'its release price') + ' or on the 63rd trading day.'; })(),
         text2: (tr.state !== 'no trigger' ? 'The price is ' + Math.round(tr.distance_to_level_pct) + '% above the 30% level; ' : '') + 'Stock RS today is ' + tr.stock_rs_today + '.' });
@@ -792,6 +794,9 @@
         marks: [{ v: dAbove(t.entry), kind: 'entry', label: 'bought' }, { v: dAbove(m.me3), kind: 'm3' }, { v: dAbove(m.me1), kind: 'm1' }, { v: dAbove(m.me0), kind: 'm0' }, { v: dAbove(m.trendFrom), kind: 'tf' }, { v: now, kind: 'latest' }],
         text: maRowText(t, now), text2: 'The MA is ' + (maNow != null ? fpx(maNow) : 'n/a') + ' and the stop-loss ' + (s.stop_level != null ? fpx(+s.stop_level) : 'n/a') + (now != null ? '; the price is ' + Math.round(Math.abs(now) * 100) + '% ' + (now >= 0 ? 'above' : 'below') + ' the stop-loss' + (aboveMa != null ? ' and ' + Math.round(Math.abs(aboveMa) * 100) + '% ' + (aboveMa > 0 ? 'above' : 'at or below') + ' the MA.' : '.') : '.') });
     });
+    /* AJ-2026-12-07 (Richard 06:48: "REMOVE "RULES" RELATED TO CAPITAL DEPLOYMENT"; Part A rule 26): a Core Investment's exit section shows only
+       Part A's three Sell Criteria (Sector RS with Stock RS, Net Upgrade Breadth with Stock RS, the 30% level from the New Investment) */
+    if (Hd.system && Hd.system.category === 'Core Investment') m.rows = m.rows.filter(function (r) { return ['C3s', 'C34', 'C4b', 'C6'].indexOf(r.id) >= 0; });
     /* 28-Oct-2026 (Richard: "today's value ... should be most prominent visual"): today's value is the large mark; its colour says
        whether the Sell Criterion would be met on today's readings (red), is close (amber) or is clear (black). Net Upgrade Breadth
        gets a today's value too: the weaker of the latest daily 100-day counts for sales estimates and target prices (the same
@@ -998,7 +1003,7 @@
     }
     /* PMS-CORE200-2026-11-13: the 200-day line rule's stop-loss (the absolute 200D MA less 6%), light and dashed, on every stock (SHOW_200D_ALL; information on a class it does not sell) */
     var C2 = H.core200;
-    if (C2 && C2.pts && (C2.rule_for_this_holding || SHOW_200D_ALL)) {
+    if (C2 && C2.pts && (C2.rule_for_this_holding || SHOW_200D_ALL) && !(H.system && H.system.category === 'Core Investment')) {   /* AJ-2026-12-07: the 200-day line rule is retired for a Core Investment (Part A rule 26) */
       var b2 = {}; C2.pts.forEach(function (q) { b2[q[0]] = q[1]; });
       var s2 = C2.pts.length ? fpx(C2.pts[C2.pts.length - 1][1]) : null, inf2 = C2.rule_for_this_holding ? '' : ' (information: not this class\'s selling rule)';
       lines.push({ label: (s2 ? s2 + ': ' : '') + 'the 200-day line rule\'s stop-loss, the absolute 200D MA less ' + bufWords(C2.buffer_pct) + inf2, num: s2,
