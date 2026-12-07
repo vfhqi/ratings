@@ -1214,7 +1214,7 @@
     var sw = function (svg, t) { return '<span class="lk">' + svg + '<span>' + t + '</span></span>'; };
     return [sw('<svg width="22" height="14"><line x1="1" x2="21" y1="7" y2="7" stroke="' + C.stock + '" stroke-width="2"/></svg>', 'Stock RS'), sw('<svg width="22" height="14"><line x1="1" x2="21" y1="7" y2="7" stroke="' + C.sector + '" stroke-width="2"/></svg>', 'Sector RS'), sw('<svg width="22" height="14"><line x1="1" x2="21" y1="7" y2="7" stroke="' + C.industry + '" stroke-width="2"/></svg>', 'Industry RS'),
       sw('<svg width="12" height="14"><circle cx="6" cy="7" r="3.4" fill="#57606a"/></svg>', 'a month-end reading'),
-      sw(ln(C.stock), '<b>70</b>: Stock RS below it sells, with Sector RS below 50'), sw(ln(C.sector), '<b>50</b>: Sector RS below it sells, with Stock RS below 70; SS Sales or SS PT Net Upgrade Breadth below zero AND Stock RS below it sells'), sw(ln(C.industry), '<b>30</b>: Industry RS below it sells (shaded)')].join('');
+      sw(ln(C.stock), m.partA ? '<b>70</b>: Stock RS below it, with Sector RS below 50, at the month-end: Sell Criterion 1' : '<b>70</b>: Stock RS below it sells, with Sector RS below 50'), sw(ln(C.sector), m.partA ? '<b>50</b>: Sector RS below it, with Stock RS below 70: Sell Criterion 1; Stock RS below it, with SS Sales or SS PT Net Upgrade Breadth below zero: Sell Criterion 2' : '<b>50</b>: Sector RS below it sells, with Stock RS below 70; SS Sales or SS PT Net Upgrade Breadth below zero AND Stock RS below it sells'), sw(ln(C.industry), m.partA ? '<b>30</b>: Industry RS, information (the old test is retired)' : '<b>30</b>: Industry RS below it sells (shaded)')].join('');
   }
   function volumeKey() {
     var sw = function (svg, t) { return '<span class="lk">' + svg + '<span>' + t + '</span></span>'; };
@@ -1555,7 +1555,7 @@
     var itC = (lastQ && lastQ.dist25 != null ? [{ t: lastQ.dist25 + ' distribution day' + (lastQ.dist25 === 1 ? '' : 's') + ' now', c: C.red, w: 1.8 }, { t: '6: the warning level', c: C.red, dash: '5 3', w: 1.2 }] : [])
       .concat(uL ? [{ t: 'beneath: up days less down days, ' + uL.u + ' up, ' + uL.n + ' down', c: net[L] >= 0 ? GREEN : C.red, w: 6 }] : []);
     var lastD = null; for (var k3 = n - 1; k3 >= 0; k3--) if (rd[k3] != null) { lastD = k3; break; }
-    var itD = (lastD != null ? [{ t: (rd[lastD] >= 0 ? 'at' : '(' + Math.round(-rd[lastD]) + '%) below') + ' its 52W high now', c: C.rel, w: 1.9 }] : []).concat([{ t: '(25%): the sell line, read at the month-end', c: C.red, dash: '3 2', w: 1.4 }]);
+    var itD = (lastD != null ? [{ t: (rd[lastD] >= 0 ? 'at' : '(' + Math.round(-rd[lastD]) + '%) below') + ' its 52W high now', c: C.rel, w: 1.9 }] : []).concat([{ t: m.partA ? '(25%): the retired old test, information' : '(25%): the sell line, read at the month-end', c: C.red, dash: '3 2', w: 1.4 }]);
     var itE = rangeKey(m, dates, false).items, itF = closesKey(m, dates, false).items.concat(uL ? [{ t: 'bars: up days less down days, last 25 sessions: ' + uL.u + ' up, ' + uL.n + ' down', c: GREEN, w: 6 }] : []);
     var kr = Math.max(keyRows(itA, kx0, kx1), keyRows(itB, kx0, kx1), keyRows(itD, kx0, kx1), keyRows(itE, kx0, kx1), keyRows(itF, kx0, kx1));
     var pT = keyY + (kr - 1) * KEYLH + 9, hP = 170, H = pT + hP + DLB + FOOT + 4;
