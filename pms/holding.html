@@ -51,6 +51,14 @@ a.uplink { color:#0969da; font-size:11.5px; font-weight:600; text-decoration:und
 .behind { margin:6px 0 2px; padding:6px 12px; border:1px solid #d4a72c; border-left:5px solid #9a6700; background:#fff8c5; color:#4d2d00; border-radius:6px; font-size:13px; }
 #os .asof.behind-os { color:#9a6700; font-weight:700; }
 </style>
+<style>/* SLIDE-OUT-2026-12-07 (window AL, R15) */
+.so-btn{position:fixed;right:0;top:330px;z-index:61;background:#1d4f3a;color:#fff;border:none;border-radius:8px 0 0 8px;padding:10px 7px;writing-mode:vertical-rl;font-size:12px;cursor:pointer;font-family:Segoe UI,system-ui,sans-serif;letter-spacing:.3px}
+.so-pan{position:fixed;top:0;right:0;bottom:0;width:250px;overflow:auto;background:#fff;border-left:1px solid #d0d7de;z-index:60;display:none;font:12.5px/1.35 Segoe UI,system-ui,sans-serif;padding:8px 0 24px;box-sizing:border-box}
+body.so-open .so-pan{display:block} body.so-open{padding-right:250px;box-sizing:border-box} body.so-open .so-btn,body.so-open .ov-btn{right:250px}
+.so-pan a{display:block;padding:3px 10px;color:#24292f;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.so-pan a:hover{background:#f6f8fa}.so-pan a.cur{background:#ddf4ff;font-weight:700}
+.so-g{font-weight:700;color:#57606a;padding:8px 10px 2px;font-size:11.5px}.so-h{font-weight:700;padding:2px 10px 6px;border-bottom:1px solid #eaeef2;color:#1d4f3a}.so-k{color:#6e7781;font-size:11px;padding:4px 10px}
+@media (max-width:600px){body.so-open{padding-right:0}.so-pan{width:78vw;box-shadow:-4px 0 16px rgba(0,0,0,.18)}body.so-open .so-btn,body.so-open .ov-btn{right:78vw}}
+</style>
 </head>
 <body class="v2">
 <!-- version 2.3 (29-Oct-2026, Richie login): see the note above item 1. version 2 (27-Oct-2026): Richard's rebuild, one column, his items only and in his order (D-PMS-V4-16, V4-33 to V4-57).
@@ -317,6 +325,37 @@ a.uplink { color:#0969da; font-size:11.5px; font-weight:600; text-decoration:und
     }
     var v0 = ''; try { v0 = localStorage.getItem(KEY) || ''; } catch (e) {}
     if (v0 && lists[v0]) apply(v0);
+    /* SLIDE-OUT-2026-12-07 (window AL; R15; projects/SA - Master Dashboard/BRIEF-2026-12-07-...-AGREED.md Part 1): ?list=<a list id of the
+       Master Dashboard's lists file> or ?tickers=A,B,C opens the page on that list; a "Stocks" tab at the right edge opens a panel listing the
+       picker's stocks (closed: the page as before; open: the charts narrow); a click or the Up and Down arrow keys move through them. */
+    var q = new URLSearchParams(location.search), qL = q.get('list'), qT = q.get('tickers');
+    if (qT) { var tt = qT.split(',').map(function (x) { return x.trim().toUpperCase(); }).filter(function (x) { return byT[x]; });
+      if (tt.length) { lists.__link = { label: q.get('title') || 'Stocks from the link', group: '', t: tt }; apply('__link'); } }
+    else if (qL && lists[qL]) { apply(qL); try { localStorage.setItem(KEY, qL); } catch (e) {} }
+    slideOut(q, qT);
+  }
+
+  function slideOut(q, qT) {
+    var KEYO = 'pmsSlideOpen', pk = document.getElementById('picker'); if (!pk) return;
+    var go = function (t) { var u = links.holding(t); if (qT && !HASHMODE) u += '&tickers=' + encodeURIComponent(qT) + (q.get('title') ? '&title=' + encodeURIComponent(q.get('title')) : ''); location.href = u; };
+    if (qT) ['picker', 'os-picker'].forEach(function (id) { var el = document.getElementById(id); if (el) el.onchange = function (e) { go(e.target.value); }; });
+    var btn = document.createElement('button'), pan = document.createElement('div'); btn.type = 'button'; btn.className = 'so-btn'; pan.className = 'so-pan';
+    btn.title = 'Show or hide the list of stocks; while it is open, the Up and Down arrow keys move through it'; document.body.appendChild(pan); document.body.appendChild(btn);
+    var items = function () { return [].slice.call(pk.options).filter(function (o) { return o.value; }).map(function (o) { return { t: o.value, n: o.textContent, g: o.parentNode.tagName === 'OPTGROUP' ? o.parentNode.label : '' }; }); };
+    var draw = function () { var it = items(), lastG = null, fr = document.getElementById('picker-from');
+      pan.innerHTML = '<div class="so-h">' + esc(qT ? (q.get('title') || 'Stocks from the link') : (fr && fr.value ? fr.options[fr.selectedIndex].text : 'Holdings')) + '</div><div class="so-k">Up and Down arrow keys: previous and next</div>' +
+        it.map(function (s) { var h = ''; if (s.g !== lastG) { lastG = s.g; h = s.g ? '<div class="so-g">' + esc(s.g) + '</div>' : ''; } return h + '<a href="#" data-t="' + esc(s.t) + '"' + (s.t === T ? ' class="cur"' : '') + '>' + esc(s.n) + '</a>'; }).join('');
+      [].forEach.call(pan.querySelectorAll('a'), function (a) { a.onclick = function (e) { e.preventDefault(); go(a.getAttribute('data-t')); }; });
+      var c = pan.querySelector('a.cur'); if (c) c.scrollIntoView({ block: 'center' }); };
+    var set = function (open, save) { document.body.classList.toggle('so-open', open); btn.innerHTML = open ? 'Stocks &#9656;' : '&#9666; Stocks'; if (open) draw();
+      if (save) { try { localStorage.setItem(KEYO, open ? '1' : '0'); } catch (e) { /* not kept: fine */ } } window.__pmsForce = true; window.dispatchEvent(new Event('resize')); };
+    btn.onclick = function () { set(!document.body.classList.contains('so-open'), true); };
+    ['picker-from', 'os-picker-from'].forEach(function (id) { var fr = document.getElementById(id); if (fr) fr.addEventListener('change', function () { setTimeout(function () { if (document.body.classList.contains('so-open')) draw(); }, 0); }); });
+    document.addEventListener('keydown', function (e) { if (!document.body.classList.contains('so-open') || (e.key !== 'ArrowDown' && e.key !== 'ArrowUp')) return;
+      if (/^(INPUT|SELECT|TEXTAREA)$/.test((e.target || {}).tagName || '')) return; var it = items().map(function (x) { return x.t; }), j = it.indexOf(T) + (e.key === 'ArrowDown' ? 1 : -1);
+      if (j < 0 || j >= it.length) return; e.preventDefault(); go(it[j]); });
+    var o0 = false; try { o0 = localStorage.getItem(KEYO) === '1'; } catch (e) { /* none kept */ }
+    set(o0 || !!qT || !!q.get('list'), false);
   }
 
   /* any stock in the universe: type a name or ticker, pick it, and the page opens on it */
@@ -356,7 +395,7 @@ a.uplink { color:#0969da; font-size:11.5px; font-weight:600; text-decoration:und
     setView(viewNow());
     Array.prototype.forEach.call(document.querySelectorAll('.vtog'), function (g) { g.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) setView(b.dataset.v, true); }); });
     lastW = window.innerWidth;
-    window.addEventListener('resize', debounce(function () { if (!fullDrawn || document.body.classList.contains('os-on')) return; if (Math.abs(window.innerWidth - lastW) < 2) return; lastW = window.innerWidth; drawAll(); }, 200));
+    window.addEventListener('resize', debounce(function () { if (!fullDrawn || document.body.classList.contains('os-on')) return; if (Math.abs(window.innerWidth - lastW) < 2 && !window.__pmsForce) return; window.__pmsForce = false; lastW = window.innerWidth; drawAll(); }, 200));
   }
   var fullDrawn = false;
   /* 11-Nov-2026 (APM, Capital Deployment In Range): ?view=one or ?view=full opens that view for this visit without changing the
