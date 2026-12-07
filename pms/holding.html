@@ -349,13 +349,15 @@ body.so-open .so-pan{display:block} body.so-open{padding-right:250px;box-sizing:
       var c = pan.querySelector('a.cur'); if (c) c.scrollIntoView({ block: 'center' }); };
     var set = function (open, save) { document.body.classList.toggle('so-open', open); btn.innerHTML = open ? 'Stocks &#9656;' : '&#9666; Stocks'; if (open) draw();
       if (save) { try { localStorage.setItem(KEYO, open ? '1' : '0'); } catch (e) { /* not kept: fine */ } } window.__pmsForce = true; window.dispatchEvent(new Event('resize')); };
+    var place = function () { var ov = document.querySelector('.ov-btn'), r = ov && ov.getBoundingClientRect(); btn.style.top = (r && r.height ? Math.round(r.bottom + 10) : 330) + 'px'; };   /* clear of the Peers tab */
+    setTimeout(place, 50); window.addEventListener('resize', place);
     btn.onclick = function () { set(!document.body.classList.contains('so-open'), true); };
     ['picker-from', 'os-picker-from'].forEach(function (id) { var fr = document.getElementById(id); if (fr) fr.addEventListener('change', function () { setTimeout(function () { if (document.body.classList.contains('so-open')) draw(); }, 0); }); });
     document.addEventListener('keydown', function (e) { if (!document.body.classList.contains('so-open') || (e.key !== 'ArrowDown' && e.key !== 'ArrowUp')) return;
       if (/^(INPUT|SELECT|TEXTAREA)$/.test((e.target || {}).tagName || '')) return; var it = items().map(function (x) { return x.t; }), j = it.indexOf(T) + (e.key === 'ArrowDown' ? 1 : -1);
       if (j < 0 || j >= it.length) return; e.preventDefault(); go(it[j]); });
     var o0 = false; try { o0 = localStorage.getItem(KEYO) === '1'; } catch (e) { /* none kept */ }
-    set(o0 || !!qT || !!q.get('list'), false);
+    var byUrl = !!qT || !!q.get('list'); set(o0 || byUrl, byUrl);   /* opened by a link: stays open as you move through the list */
   }
 
   /* any stock in the universe: type a name or ticker, pick it, and the page opens on it */
@@ -420,6 +422,7 @@ body.so-open .so-pan{display:block} body.so-open{padding-right:250px;box-sizing:
     var R = m.R, trs = m.tranches.map(function (tr) { return 'tranche ' + tr.tranche_number + ' ' + fmtDY(tr.entry_date) + ' (' + tr.size_pct.toFixed(1) + '%)'; }).join(', ');
     document.getElementById('head').innerHTML = '<h1>' + esc(m.name) + ' <span class="tk">' + esc(m.t) + '</span></h1>' +
       '<div class="sub">' + esc(m.ind) + ' &middot; ' + esc(m.sec) + ' &middot; cohort: ' + esc(m.coh || 'none named') + '</div>' +
+      (window.PMS_LIST_WORDS && window.PMS_LIST_WORDS(m.H.system) ? '<div class="sub" style="font-weight:600;color:#1d4f3a">' + window.PMS_LIST_WORDS(m.H.system) + '</div>' : '') +   /* AL-2026-12-07 R5 */
       (m.notHeld ? '<div class="sub"><span class="pill grey">Not held</span> Sell Criteria 1 to 5 are read as if it were held, as the Master Dashboard reads them; no tranches, stop-losses or item 10.</div>'
         : '<div class="sub"><span class="pill ' + (m.probing ? 'blue' : 'grey') + '">' + esc(m.status) + '</span> <b>' + R.size_pct.toFixed(1) + '%</b> of capital now: ' + esc(trs) + '</div>' + DASH.orderLine(m));   /* 31-Oct-2026 (D-PMS-V4-126): what the rules do today, and the room to add, at the top */
   }
