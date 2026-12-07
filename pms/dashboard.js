@@ -15,9 +15,9 @@
    item 10 added. */
 /* version 2.2 (2-Nov-2026, D-PMS-V4-132; Richard's words in RICHARD-VERBATIM-2026-11-02-POSITION-ENTRY-AND-EXIT-RULES-SUMMARY-CHANGES-
    AND-ANSWERS.md): MA SLs are retired for Middle Innings Core Investments (no rows, lines or texts; the six Sell Criteria alone);
-   an Early Innings Probing Bet's tranches are sold by the 10-day stop-loss rule (the MA and the stop-loss, the MA less the tranche's
+   an Speculative Bet's tranches are sold by the 10-day stop-loss rule (the MA and the stop-loss, the MA less the tranche's
    buffer_pct), each drawn as two lines; the cases the rules left to Richard are retired (only "data to check" remains); Sell
-   Criterion 4 is written breadth first; a Probing Bet's next add carries the reader's tranche_size_why. */
+   Criterion 4 is written breadth first; a Speculative Bet's next add carries the reader's tranche_size_why. */
 (function () {
   'use strict';
   var C = {
@@ -75,7 +75,7 @@
        pms-data/held-classifications.json through the extract; the tranche classes below are the fallback. */
     var hc = R && R.held_classification;
     if (hc && hc.name) return { key: hc.key, label: hc.name, group: hc.name + 's' };
-    var ks = {}, names = { core: 'Core Middle Innings Investment', probing: 'Early S2 Probing Bet', S1: 'S1 Speculative Bet', S3: 'S3 Speculative Bet' };
+    var ks = {}, names = { core: 'Core Investment', probing: 'Early S2 Speculative Bet', S1: 'S1 Speculative Bet', S3: 'S3 Speculative Bet' };
     ((R && R.tranches) || []).forEach(function (x) { var k = x.kind || x.type; if (k === 'speculative') k = (x.bet_stage === 'S3') ? 'S3' : 'S1'; if (names[k]) ks[k] = 1; });
     var got = ['core', 'probing', 'S1', 'S3'].filter(function (k) { return ks[k]; });
     if (!got.length) got = [probingFlag ? 'probing' : 'core'];
@@ -340,7 +340,7 @@
   var SL_WIN = { L1M: 31, L3M: 92, L6M: 183, L1Y: 366 };
   window.PMS_SL_WIN = window.PMS_SL_WIN || 'L3M';
   function slAt(a, d) { var v = null; for (var i = 0; i < (a || []).length; i++) { if (a[i][0] <= d) v = a[i][1]; else break; } return v; }
-  /* the 200-day line rule (D-PMS-V4-168), measured as the ladder measures a Probing Bet's stop-loss: the close against the stop-loss */
+  /* the 200-day line rule (D-PMS-V4-168), measured as the ladder measures a Speculative Bet's stop-loss: the close against the stop-loss */
   function row200(m) {
     var C2 = m.H.core200, R2 = (m.H.reading || {}).core_200d || {};
     if (!C2 || !C2.pts || !C2.pts.length) return null;
@@ -359,7 +359,7 @@
       lo: -0.2, hi: 0.3, trigger: 0, triggerSide: 'below', fmt: pct0, nfmt: pct0, state: st, todayState: st, ruleIsToday: true, m1d: m.trendFrom, dist: now == null ? 9 : now / 0.5,
       marks: [{ v: t1 ? dAbove(t1.entry_date) : null, kind: 'entry' }, { v: dAbove(m.me3), kind: 'm3' }, { v: dAbove(m.me1), kind: 'm1' }, { v: dAbove(m.me0), kind: 'm0' }, { v: dAbove(m.trendFrom), kind: 'tf' }, { v: now, kind: 'latest' }],
       text: text, text2: rule ? 'The 200D MA is ' + (maNow != null ? fpx(maNow) : 'n/a') + ' and the stop-loss ' + (stNow != null ? fpx(stNow) : 'n/a') + (aboveMa != null ? '; the price is ' + Math.round(Math.abs(aboveMa) * 100) + '% ' + (aboveMa > 0 ? 'above' : 'at or below') + ' the MA.' : '.')
-        : 'Information only: the 200-day line rule sells a Core Investment. Its stop-loss is ' + (stNow != null ? fpx(stNow) : 'n/a') + ', the 200D MA ' + (maNow != null ? fpx(maNow) : 'n/a') + '.' };
+        : 'Information only: the 200-day line rule is not a selling rule for this holding' + (m.core ? ' (a Core Investment is sold only by Sell Criteria 1, 2 and 3)' : '') + '. Its stop-loss is ' + (stNow != null ? fpx(stNow) : 'n/a') + ', the 200D MA ' + (maNow != null ? fpx(maNow) : 'n/a') + '.' };
   }
   var SL_ORDER = { fires: 0, near: 1, clear: 2, info: 3 };
   function slWrap(s, n) { var out = [], cur = ''; String(s || '').split(' ').forEach(function (w) { if ((cur + ' ' + w).trim().length > n && cur) { out.push(cur); cur = w; } else cur = (cur + ' ' + w).trim(); }); if (cur) out.push(cur); return out; }
@@ -402,19 +402,20 @@
     /* the date of each row's reading that decides (the ring): a Friday or a month-end, as the rule reads it */
     var readDay = { C1: c1.reading_day, C2: c2.reading_day, C3s: c3.reading_day, C34: c3.reading_day, C4b: c4.reading_day, C5: c5.reading_day };
     var P = [];
-    P.push({ k: 'rs', title: 'Relative strength', sub: 'Industry RS read each Friday; Sector RS and Stock RS at the month-end; each sells the whole holding', rows: ['C1', 'C3s', 'C34'], h: 146,
+    P.push({ k: 'rs', title: 'Relative strength', sub: m.partA ? 'Sector RS and Stock RS at the month-end (Sell Criteria 1 and 2); Industry RS for information' : 'Industry RS read each Friday; Sector RS and Stock RS at the month-end; each sells the whole holding', rows: ['C1', 'C3s', 'C34'], h: 146,
       series: [{ pts: ser(rsW, 'ind'), color: C.industry, label: 'Industry RS', fmt: String }, { pts: ser(rsW, 'sec'), color: C.sector, label: 'Sector RS', fmt: String }, { pts: ser(rsW, 's'), color: C.stock, label: 'Stock RS', fmt: String }],
-      rowColor: { C1: C.industry, C3s: C.sector, C34: C.stock }, dom: [0, 100], ticks: [0, 30, 50, 70, 100], yFmt: String, zone: { v: 30 },
-      lines: [{ v: 70, color: C.stock, label: 'Stock RS 70: sells with Sector RS below 50' }, { v: 50, color: C.sector, label: 'Sector RS 50: sells with Stock RS below 70; Stock RS 50: sells with SS Breadth below zero' }, { v: 30, color: C.industry, label: 'Industry RS 30: sells' }] });
+      rowColor: { C1: C.industry, C3s: C.sector, C34: C.stock }, dom: [0, 100], ticks: [0, 30, 50, 70, 100], yFmt: String, zone: m.partA ? null : { v: 30 },
+      lines: [{ v: 70, color: C.stock, label: 'Stock RS 70: sells with Sector RS below 50' }, { v: 50, color: C.sector, label: 'Sector RS 50: sells with Stock RS below 70; Stock RS 50: sells with SS Breadth below zero' }].concat(m.partA ? [] : [{ v: 30, color: C.industry, label: 'Industry RS 30: sells' }]) });
     P.push({ k: 'c2', title: 'The relative 200D MA: its change over the month', sub: (R_.C2 || {}).sub, rows: ['C2'], h: 68,
       series: [{ pts: ser(m.daily, 'slope'), color: C.ma, w: 1.8, label: 'Change over the month', fmt: pc }], rowColor: { C2: '#57606a' }, yFmt: function (v) { return br(Math.round(v * 1000) / 10 + '%'); }, zone: { v: 0 }, lines: [{ v: 0, color: C.red, label: '0: sells at 0 or below' }] });
     P.push({ k: 'c5', title: 'Relative price against its 52-week high', sub: (R_.C5 || {}).sub, rows: ['C5'], h: 68,
       series: [{ pts: ser(m.daily, 'rdh'), color: C.rel, w: 1.8, label: 'Relative price against its 52-week high', fmt: pct0 }], rowColor: { C5: C.rel }, yFmt: pct0, zone: { v: -0.25 }, lines: [{ v: -0.25, color: C.red, label: '25% below the high: sells when more than 25% below' }], capHi: 0.02 });
+    if (m.partA) P = P.filter(function (q) { return q.k !== 'c2' && q.k !== 'c5'; });   /* AL-2026-12-07: old Sell Criteria 2 and 5 are retired for a Core Investment (Part A rule 26) */
     P.push({ k: 'c4b', title: 'Net Upgrade Breadth, the weaker of the two counts', sub: (R_.C4b || {}).sub, rows: ['C4b'], h: 68,
       series: [{ pts: nubD.filter(function (q) { return q.d >= dPre; }), color: C.tp, w: 1.6, label: 'Each stored weekday, the weaker of the two', fmt: pctS },
         { pts: nubM.filter(function (q) { return q.d >= addDays(d0, -40); }), color: C.tp, w: 1.2, dash: '4 3', label: 'Month-end reading, the weaker of the two', fmt: pctS, dots: true }],
       rowColor: { C4b: C.tp }, dom: [-1, 1], ticks: [-1, -0.5, 0, 0.5, 1], yFmt: pctS, zone: { v: 0 }, lines: [{ v: 0, color: C.red, label: '0: sells below zero, with Stock RS below 50' }] });
-    /* the share price, its 30% levels and stop-loss lines; its rules (the 30% level, the 200-day line rule, a Probing Bet's tranches) read each day's close */
+    /* the share price, its 30% levels and stop-loss lines; its rules (the 30% level, the 200-day line rule, a Speculative Bet's tranches) read each day's close */
     var pxRows = ['C6', 'L200'].concat(m.rows.filter(function (r) { return /^MA/.test(r.id); }).map(function (r) { return r.id; })).filter(function (id) { return id === 'L200' ? !!r200 : !!R_[id]; });
     var pxSer = [{ pts: ser(m.daily, 'c'), color: C.price, w: 1.8, label: 'Share price', fmt: fpx }];
     var lvg = {}; (m.H.levels || []).forEach(function (lv) { var k = lv.level.toFixed(4); (lvg[k] = lvg[k] || []).push(lv); });
@@ -546,7 +547,7 @@
       (p.lines || []).forEach(function (ln) { var t_ = ln.label, w_ = t_.length * 5.4 + 8; if (w_ > X1 - L - 70) { t_ = t_.split(';')[0]; w_ = t_.length * 5.4 + 8; }
         var yy = y(ln.v) - 3; if (!put(L + 4 + w_ / 2, yy, w_, 10)) { yy = y(ln.v) + 11; if (!put(L + 4 + w_ / 2, yy, w_, 10)) return; }
         txt(g, L + 4, yy, t_, { fill: info ? C.neutral : ln.color, 'font-size': 9.5, 'font-weight': 600, halo: true }); });
-      /* the lines of the rule that sells this holding are named first: a Probing Bet's MA and stop-loss, a Core holding's 200-day line, then the 30% levels */
+      /* the lines of the rule that sells this holding are named first: a Speculative Bet's MA and stop-loss, a Core holding's 200-day line, then the 30% levels */
       if (p.price) p.series.slice(1).map(function (s, i) { return { s: s, k: (s.pri == null ? 5 : s.pri) * 100 + i }; }).sort(function (a, b) { return a.k - b.k; }).map(function (o) { return o.s; }).forEach(function (s) { var lq = s.pts.filter(function (q) { return q.d <= d1; }).pop(); if (!lq || !s.end || lq.d < d0) return; var w_ = s.end.length * 5.3 + 6, yy = y(lq.v) - 3, xr = X1 - 22 - w_ / 2;
         if (!put(xr, yy, w_, 10)) { yy = y(lq.v) + 11; if (!put(xr, yy, w_, 10)) return; } txt(g, X1 - 22, yy, s.end, { 'text-anchor': 'end', fill: s.ink || s.color, 'font-size': 9.5, 'font-weight': 600, halo: true }); });
       /* right: each row's own sentences, nearest first, in the ladder's words and colours; the panel is tall enough for all of them */
@@ -592,10 +593,10 @@
     ].join('');
   }
 
-  /* ------------------------------------------------------------------ the 10-day stop-loss rule, Early Innings Probing Bets only
+  /* ------------------------------------------------------------------ the 10-day stop-loss rule, Speculative Bets only
      2-Nov-2026 (D-PMS-V4-132; Richard: MA SLs on a Core Investment, "we should retire this concept from the PMS please"): a Middle
      Innings Core Investment has no MA SL rows, lines or words; the data carries none (H.stops is empty, each tranche's ma_sl null).
-     A Probing Bet's tranche has two levels, the MA Richard chose (any length) and the stop-loss (the MA less its buffer_pct, 6% by
+     A Speculative Bet's tranche has two levels, the MA Richard chose (any length) and the stop-loss (the MA less its buffer_pct, 6% by
      default). The cases the rules left to Richard are retired ("Q4 = A"); the reader flags only an exit dated on or before the
      purchase, as data to check. */
   var DATA_CHECK = 'the exit is dated on or before the purchase: data to check';
@@ -630,7 +631,7 @@
     if (t.state === 'triggered') return 'Tranche ' + t.n + ' is ' + testWords(t) + ': it closed at or below its MA, and the 10-day stop-loss rule decides.';
     return now == null ? 'No reading.' : 'Tranche ' + t.n + ' can fall a further ' + Math.round(now * 100) + '% before it reaches its stop-loss.';
   }
-  /* one or two sentences, action first: what the 10-day stop-loss rule says for a Probing Bet */
+  /* one or two sentences, action first: what the 10-day stop-loss rule says for a Speculative Bet */
   function maWords(m, bold) {
     var T = maTranches(m), ex = T.filter(function (t) { return t.state === 'exit_confirmed'; }), hit = T.filter(function (t) { return t.state === 'triggered'; });
     var b = function (s) { return bold ? '<b>' + s + '</b>' : s; }, out = [];
@@ -647,6 +648,8 @@
   }
 
   /* ------------------------------------------------------------------ the model: the data file turned into what the panels draw */
+  var PA_WORDS = { C3: 'Sell Criterion 1, Sector RS below 50 and Stock RS below 70', C4: 'Sell Criterion 2, SS Sales or SS PT Net Upgrade Breadth below zero and Stock RS below 50', C6: 'Sell Criterion 3, the close 30% or more below the highest close since the New Investment, with Stock RS below 70' };
+  function SIXN(m) { return m.partA ? 'Sell Criteria 1, 2 and 3' : 'the six Sell Criteria'; }
   var CRIT_WORDS = { C1: 'Industry RS below 30', C2: 'The relative 200D MA falling over the month', C3: 'Sector RS below 50 and Stock RS below 70', C4: 'SS Sales or SS PT Net Upgrade Breadth below zero AND Stock RS below 50', C5: 'Relative price more than 25% below its 52-week high', C6: 'A tranche 30% below its highest close since purchase, with Stock RS below 70' };
   /* 28-Oct-2026: a universe file (scripts/pms_dashboard_universe.py, extract --compact) writes daily and volume as columns and rows */
   function expandCols(Hd) { ['daily', 'volume'].forEach(function (k) { var x = Hd[k]; if (x && !Array.isArray(x) && x.cols && x.rows) Hd[k] = x.rows.map(function (r) { var o = {}; x.cols.forEach(function (c, i) { o[c] = r[i]; }); return o; }); });
@@ -706,13 +709,15 @@
     var R = Hd.reading, m = { H: Hd, R: R };
     m.t = Hd.ticker; m.name = Hd.name; m.ind = Hd.industry; m.sec = Hd.sector; m.coh = Hd.cohort_name || Hd.cohort;
     /* BET-IN-CORE-2026-11-19 (D-PMS-V4-183; Richard, 18-Nov-2026): m.probing = the Sell Criteria are information only (a holding classified under one of the four
-       non-Core classifications); m.betLines = it holds Probing or Speculative Bet tranches whose own lines are drawn. Before this one flag did both, so the
+       non-Core classifications); m.betLines = it holds Speculative Bet tranches whose own lines are drawn. Before this one flag did both, so the
        Sell Criteria of Avanza, Carlsberg, Helios Towers and Hilton Food were greyed as information only although they sell those Core Investments. */
     m.betLines = !!Hd.probing; m.probing = (Hd.sell_info_only === undefined || Hd.sell_info_only === null) ? !!Hd.probing : !!Hd.sell_info_only;
     m.status = (R.held_classification && R.held_classification.name) || classOf(R, m.probing).label;   /* Richard's six names first; D-PMS-V4-175 fallback from the tranches */ m.oneOff = !!R.one_off_in_out_link; m.order = R.order_state || '';
     /* 28-Oct-2026 (Richard: "I want to be able to per-stock dashboard for any stock in our universe"; Watson's Q2 = A, D-PMS-V4-102): a stock
        we do not hold has Sell Criteria 1 to 5 read as if held (the Master Dashboard's own readings), and no tranche, MA SL, 30% or item 10 rows */
     m.notHeld = !!R.not_held;
+    /* AL-2026-12-07 (Part A, Investment Approach, Signed Off Dec-26): m.core = a Core Investment; m.partA = Part A's three Sell Criteria are the ones shown (a Core Investment, or a stock not held, which would be bought as one) */
+    m.core = !!(Hd.system && Hd.system.category === 'Core Investment'); m.plan = (Hd.system && Hd.system.plan) || null; m.partA = m.core || m.notHeld;
     m.asof = Hd._meta.asof; window.__PMS_ASOF = m.asof; m.lastFriday = Hd._meta.last_friday; m.lastME = Hd._meta.last_month_end;
     m.daily = Hd.daily; m.rs = Hd.rs; m.nub = Hd.nub; m.tranches = R.tranches || [];
     m.e = Hd.at_entry.length ? Hd.at_entry[0] : null;
@@ -722,6 +727,9 @@
     m.fired = R.criteria.filter(function (c) { return c.fires; }).map(function (c) { return c.id; });
     m.trFired = m.tranches.filter(function (x) { return x.state !== 'no trigger'; });
     m.metCount = m.fired.length + (m.trFired.length ? 1 : 0);
+    if (m.partA) { m.fired = m.fired.filter(function (id) { return id === 'C3' || id === 'C4'; });
+      var pm = (m.plan && m.plan.sell_criteria_met) || null; if (pm) m.fired = pm.filter(function (id) { return id === 'C3' || id === 'C4'; });
+      m.metCount = m.fired.length + ((pm ? pm.indexOf('C6') >= 0 : m.trFired.length) ? 1 : 0); }
     var me = m.rs.filter(function (q) { return q.k === 'me'; }).map(function (q) { return q.d; });
     m.me3 = me.length >= 4 ? me[me.length - 4] : null; m.me1 = me.length >= 2 ? me[me.length - 2] : null;
     /* 29-Oct-2026 08:33 (Richard: "Q3 = B", D-PMS-V4-104; replaces 28-Oct's "from the last month-end"): the trend arrow starts at the last
@@ -777,10 +785,10 @@
       var lt = tr.distance_to_level_pct / 100;
       m.rows.push({ id: 'C6', label: coreA ? 'Sell Criterion 3: the share price against its level, 30% below the highest close since the New Investment' : 'The 30% level: the share price against the nearest tranche\'s level, 30% below its highest close since it was bought', sub: coreA ? 'a close below it, with Stock RS below 70, sells the whole holding (read daily)' : 'a close below it, with Stock RS below 70, sells that tranche', lo: -0.1, hi: 0.35, trigger: 0, triggerSide: 'below', fmt: function (v) { return pct0(v); }, state: info ? 'info' : tr.state !== 'no trigger' ? 'fires' : lt <= 0.10 ? 'near' : 'clear',
         marks: [{ v: 0.30, kind: 'entry', label: 'bought' }, { v: fallAt(m.me3), kind: 'm3' }, { v: fallAt(m.me1), kind: 'm1' }, { v: fallAt(m.me0), kind: 'm0' }, { v: fallAt(m.trendFrom), kind: 'tf' }, { v: lt, kind: 'latest' }],
-        text: (function () { if (tr.state === 'no trigger') return 'The share price can fall a further ' + Math.round(tr.distance_to_level_pct) + '% before it reaches tranche ' + tr.tranche_number + '\'s 30% level' + ((Hd.levels.filter(function (x) { return x.tranche === tr.tranche_number; })[0] || {}).level != null ? ', ' + fpx(Hd.levels.filter(function (x) { return x.tranche === tr.tranche_number; })[0].level) : '') + '.'; var rel = /close >= ([0-9.]+)/.exec(tr.state), td = tr.trigger && tr.trigger.day; if (info) return 'Tranche ' + tr.tranche_number + ' fell below its 30% level' + (td ? ' on ' + fmtD(td) : '') + '; for a Probing Bet this is information only.'; return 'Triggered' + (td ? ' on ' + fmtD(td) : '') + ': tranche ' + tr.tranche_number + ' is in its release window, sold after a close at or above ' + (rel ? (+rel[1]).toFixed(2) : 'its release price') + ' or on the 63rd trading day.'; })(),
+        text: (function () { if (tr.state === 'no trigger') return 'The share price can fall a further ' + Math.round(tr.distance_to_level_pct) + '% before it reaches tranche ' + tr.tranche_number + '\'s 30% level' + ((Hd.levels.filter(function (x) { return x.tranche === tr.tranche_number; })[0] || {}).level != null ? ', ' + fpx(Hd.levels.filter(function (x) { return x.tranche === tr.tranche_number; })[0].level) : '') + '.'; var rel = /close >= ([0-9.]+)/.exec(tr.state), td = tr.trigger && tr.trigger.day; if (info) return 'Tranche ' + tr.tranche_number + ' fell below its 30% level' + (td ? ' on ' + fmtD(td) : '') + '; for a Speculative Bet this is information only.'; return 'Triggered' + (td ? ' on ' + fmtD(td) : '') + ': tranche ' + tr.tranche_number + ' is in its release window, sold after a close at or above ' + (rel ? (+rel[1]).toFixed(2) : 'its release price') + ' or on the 63rd trading day.'; })(),
         text2: (tr.state !== 'no trigger' ? 'The price is ' + Math.round(tr.distance_to_level_pct) + '% above the 30% level; ' : '') + 'Stock RS today is ' + tr.stock_rs_today + '.' });
     }
-    /* 2-Nov-2026 (D-PMS-V4-132): one row per Early Innings Probing Bet tranche under the 10-day stop-loss rule (a Core Investment has
+    /* 2-Nov-2026 (D-PMS-V4-132): one row per Speculative Bet tranche under the 10-day stop-loss rule (a Core Investment has
        none); the rule's verdict is the alignment calculation script's (H.stops), the sale date and data check the Framework 14 reader's.
        The row measures the price against the stop-loss; it is "near" while testing or within 3% of the MA. */
     maTranches(m).forEach(function (t) {
@@ -796,11 +804,11 @@
     });
     /* AJ-2026-12-07 (Richard 06:48: "REMOVE "RULES" RELATED TO CAPITAL DEPLOYMENT"; Part A rule 26): a Core Investment's exit section shows only
        Part A's three Sell Criteria (Sector RS with Stock RS, Net Upgrade Breadth with Stock RS, the 30% level from the New Investment) */
-    if (Hd.system && Hd.system.category === 'Core Investment') m.rows = m.rows.filter(function (r) { return ['C3s', 'C34', 'C4b', 'C6'].indexOf(r.id) >= 0; });
+    if (m.partA) m.rows = m.rows.filter(function (r) { return ['C3s', 'C34', 'C4b', 'C6'].indexOf(r.id) >= 0; });
     /* 28-Oct-2026 (Richard: "today's value ... should be most prominent visual"): today's value is the large mark; its colour says
        whether the Sell Criterion would be met on today's readings (red), is close (amber) or is clear (black). Net Upgrade Breadth
        gets a today's value too: the weaker of the latest daily 100-day counts for sales estimates and target prices (the same
-       counts the month-end rule reads). A Probing Bet's 10-day stop-loss rule rows and the 30% level row read each day's close, so their deciding reading is today's. */
+       counts the month-end rule reads). A Speculative Bet's 10-day stop-loss rule rows and the 30% level row read each day's close, so their deciding reading is today's. */
     var c3t_ = c3.today || {}, SSm = (Hd.ss || {}).metrics || {}, lastBD = function (k) { var a = ((SSm[k] || {}).breadth_daily || []).filter(function (q) { return q.v != null; }); return a.length ? a[a.length - 1] : null; };
     var bS = lastBD('sales'), bP = lastBD('tp'), bT = minNub({ sales: bS ? bS.v : null, tp: bP ? bP.v : null }), bTd = [bS, bP].filter(Boolean).map(function (q) { return q.d; }).sort().pop() || null;
     var stT = c3t_.stock_rs, seT = c3t_.sector_rs;
@@ -840,19 +848,22 @@
     });
     m.rowsSorted = m.rows.slice().sort(function (a, b) { return (order[a.state] - order[b.state]) || (a.dist - b.dist); });
     m.nearestRow = m.rows.filter(function (r) { return r.state === 'near' || r.state === 'clear'; }).sort(function (a, b) { return a.dist - b.dist; })[0] || m.rows[0];
-    m.ahead = m.probing ? [] : lookAhead(R, m.asof, bT);
+    m.ahead = m.probing ? [] : lookAhead(R, m.asof, bT).filter(function (a) { return !m.partA || a.id === 'C3' || a.id === 'C4'; });
     m.earlyText = aheadWords(m.ahead, m.asof);
     return m;
   }
 
   /* ------------------------------------------------------------------ text pieces */
   function stateWords(m) {
+    if (m.core) { var po = (m.plan && m.plan.order_state) || '';
+      if (/^SELL/.test(po)) return po;
+      return m.ahead && m.ahead.length ? 'No sell signal yet at the last readings of Sell Criteria 1, 2 and 3. ' + m.earlyText : 'No sell signal from Sell Criteria 1, 2 and 3 of the Investment Approach, Signed Off Dec-26.'; }
     if (m.probing) return m.status + ': the 10-day stop-loss rule decides the sale. ' + maWords(m) + ' The six Sell Criteria are shown for information.';
-    var ma = (m.betLines && !m.probing && maWords(m)) ? ' Its Probing or Speculative Bet tranches, each also on its own line under the 10-day stop-loss rule: ' + maWords(m).replace(/^./, function (c) { return c.toLowerCase(); }) : '';   /* 2-Nov-2026: MA SLs are retired for a full Core tranche; BET-IN-CORE-2026-11-19: a Bet tranche inside a Core Investment keeps its own line */
+    var ma = (m.betLines && !m.probing && maWords(m)) ? ' Its Speculative Bet tranches, each also on its own line under the 10-day stop-loss rule: ' + maWords(m).replace(/^./, function (c) { return c.toLowerCase(); }) : '';   /* 2-Nov-2026: MA SLs are retired for a full Core tranche; BET-IN-CORE-2026-11-19: a Bet tranche inside a Core Investment keeps its own line */
     var o = m.R.order_state_criteria != null ? m.R.order_state_criteria : m.order;
-    if (/^AWAITING/.test(o)) return 'AWAITING REPLACEMENT: ' + m.metCount + ' of the six Sell Criteria ' + (m.metCount === 1 ? 'gives a sell signal' : 'give a sell signal') + '; it is sold when a replacement is bought, under your one-off in/out link.' + ma;
+    if (/^AWAITING/.test(o)) return 'AWAITING REPLACEMENT: ' + m.metCount + ' of ' + SIXN(m) + ' ' + (m.metCount === 1 ? 'gives a sell signal' : 'give a sell signal') + '; it is sold when a replacement is bought, under your one-off in/out link.' + ma;
     if (/^SELL/.test(o)) return o + ma;
-    if (o === 'no signal' || !o) return (ma ? ma.slice(1) + ' ' : '') + (m.ahead && m.ahead.length ? 'No sell signal yet at the six Sell Criteria\'s last readings. ' + m.earlyText : 'No sell signal from any of the six Sell Criteria.');
+    if (o === 'no signal' || !o) return (ma ? ma.slice(1) + ' ' : '') + (m.ahead && m.ahead.length ? 'No sell signal yet at ' + SIXN(m) + '\'s last readings. ' + m.earlyText : 'No sell signal from any of ' + SIXN(m) + '.');
     return o + ma;
   }
   /* 31-Oct-2026 re-check (D-PMS-V4-126): the per-stock page's header had no order line, so after the 30-Oct month-end Arteche's page
@@ -860,7 +871,7 @@
      "no sell signal" and "the rules allow an add". One line now says what the rules do today, from the readings, with the add room. */
   var ME_TESTS = { C3: 1, C4: 1, C5: 1 };
   function firedWords(m) {
-    return m.fired.map(function (id) { var c = m.c(id), w = CRIT_WORDS[id] || id; w = w.replace(/^(Relative|The|A) /, function (s) { return s.toLowerCase(); });   /* Sector RS, Stock RS and Industry RS keep their capitals */
+    return m.fired.map(function (id) { var c = m.c(id), w = (m.partA && PA_WORDS[id]) || CRIT_WORDS[id] || id; if (!(m.partA && PA_WORDS[id])) w = w.replace(/^(Relative|The|A) /, function (s) { return s.toLowerCase(); });   /* Sector RS, Stock RS and Industry RS keep their capitals */
       return w + ' (' + (ME_TESTS[id] ? 'the ' + fmtD(c.reading_day) + ' month-end reading' : 'the Friday ' + fmtD(c.reading_day) + ' reading') + ')'; }).join('; ');
   }
   function orderLine(m) {
@@ -870,8 +881,8 @@
     else if (/^AWAITING/.test(o) && m.fired.length) { pill = 'AWAITING REPLACEMENT'; words = '<b>Sell signal:</b> ' + esc(firedWords(m)) + '. It is held under your one-off in/out link, so the rules sell it when its replacement is bought.'; }
     else if (/^SELL/.test(o) && m.fired.length) { pill = 'SELL ON TUESDAY' + (tue ? ' ' + fmtD(tue).toUpperCase() : ''); words = '<b>Sell signal:</b> ' + esc(firedWords(m)) + '. The rules sell the whole holding at the Tuesday ' + (tue ? fmtD(tue) + ' ' : '') + 'session.'; }
     else if (/^(SELL|AWAITING)/.test(o)) { pill = /^AWAITING/.test(o) ? 'AWAITING REPLACEMENT' : 'SELL ON TUESDAY'; words = esc(o); }
-    else if (m.ahead && m.ahead.length) { pill = aheadPill(m.ahead); words = '<b>No sell signal yet</b> at the six Sell Criteria\'s last readings. ' + esc(m.earlyText); }
-    else words = '<b>No sell signal</b> from any of the six Sell Criteria.';
+    else if (m.ahead && m.ahead.length) { pill = aheadPill(m.ahead); words = '<b>No sell signal yet</b> at ' + SIXN(m) + '\'s last readings. ' + esc(m.earlyText); }
+    else words = '<b>No sell signal</b> from any of ' + SIXN(m) + '.';
     return '<div class="sub orderline">' + (pill ? '<span class="pill red">' + esc(pill) + '</span> ' : '') + words + '</div>' +
       '<div class="sub">Room to add: ' + roomWords(m, m.R.add_rule || {}) + '</div>';
   }
@@ -884,7 +895,7 @@
     var f = firedWords(m), n = m.fired.length, o = m.R.order_state_criteria != null ? m.R.order_state_criteria : m.order, tue = (/(\d{4}-\d{2}-\d{2})/.exec(o || '') || [])[1];
     var gives = m.probing ? (n ? (n === 1 ? 'would give a sell signal' : 'would give sell signals') + ' for a Core Investment (information only for ' + (/^[AEIOU]/.test(m.status) ? 'an ' : 'a ') + m.status + '): ' + f : 'would give no sell signal even for a Core Investment')
       : n ? (n === 1 ? 'give a sell signal: ' : 'give sell signals: ') + f + (/^AWAITING/.test(o) ? '. It is held under your one-off in/out link, so the rules sell it when its replacement is bought' : /^SELL/.test(o) ? '. The rules sell the whole holding at the Tuesday ' + (tue ? fmtD(tue) + ' ' : '') + 'session' : '')
-      : 'give no sell signal from the six Sell Criteria';
+      : 'give no sell signal from ' + SIXN(m) + '';
     return '<div class="wbefore" style="border-left:3px solid ' + C.amber + ';background:rgba(191,135,0,0.08);padding:6px 10px;margin:2px 0 10px;font-size:13px;line-height:1.45">' +
       '<b>Written before the ' + dl.map(function (d) { return fmtD(d); }).join(' and ') + ' readings.</b> The ' + dl.map(function (d) { return fmtD(d); }).join(' and ') + ' readings ' + esc(gives) + '. ' +
       'Where this text differs from the top of the page or item 10 (Distance from SLs), those show today\'s readings.</div>';
@@ -898,19 +909,25 @@
   }
   function oneLine(m) {
     var stop = (m.H.stops && m.H.stops[0]) ? String(m.H.stops[0].label || '').replace(/(\d{4})-(\d{2})-(\d{2})/g, function (s) { return fmtD(s); }).replace(/^[A-Z ]+(?= )/, function (s) { return s.toLowerCase(); }) : '';
-    var lose = ' What we could lose: ' + (m.estNearer != null ? Math.max(0, m.estNearer).toFixed(2) : 'n/a') + '% of capital.';
+    var lose = m.core ? ' ' + coreLoseWords(m) : ' What we could lose: ' + (m.estNearer != null ? Math.max(0, m.estNearer).toFixed(2) : 'n/a') + '% of capital.';
     if (m.probing) return m.name + ' is ' + (/^[AEIOU]/.test(m.status) ? 'an ' : 'a ') + m.status + ', so the 10-day stop-loss rule decides the sale. ' + maWords(m) + lose;
     var nr = m.nearestRow, ex = !!m.betLines;   /* 2-Nov-2026: MA SLs are retired for a full Core tranche; BET-IN-CORE-2026-11-19: a Bet tranche's own line is named */
-    return (ex ? maWords(m) + ' ' : '') + (m.metCount ? m.metCount + ' of the six Sell Criteria ' + (m.metCount === 1 ? 'gives a sell signal' : 'give a sell signal') + (/^AWAITING/.test(m.order) ? '; it is held under your one-off in/out link until a replacement is bought.' : '.') : 'No sell signal from any of the six Sell Criteria. ' + (m.earlyText || 'Nearest to selling: ' + (nr ? nr.text : ''))) + lose;
+    return (ex ? maWords(m) + ' ' : '') + (m.metCount ? m.metCount + ' of ' + SIXN(m) + ' ' + (m.metCount === 1 ? 'gives a sell signal' : 'give a sell signal') + (/^AWAITING/.test(m.order) ? '; it is held under your one-off in/out link until a replacement is bought.' : '.') : 'No sell signal from any of ' + SIXN(m) + '. ' + (m.earlyText || 'Nearest to selling: ' + (nr ? nr.text : ''))) + lose;
   }
 
   function below(v) { return v == null ? 'n/a against' : Math.round(Math.abs(v) * 100) + '% ' + (v < 0 ? 'below' : 'above'); }
-  /* round 3 (17-Oct-2026): the holding page said "yes" to an add for a Probing Bet whose stop exit is confirmed (IMCD, D'Ieteren);
+  /* round 3 (17-Oct-2026): the holding page said "yes" to an add for a Speculative Bet whose stop exit is confirmed (IMCD, D'Ieteren);
      the front page was fixed in round 2, this fixes the holding page. The data's add rule does not yet know about stop exits. */
+  function coreLoseWords(m) { var p = m.plan || {}, f = p.pct_fall_to_sell_criterion_3_level, z = m.R.size_pct;
+    return (f != null && z != null) ? 'What we could lose: ' + (z * f / 100).toFixed(2) + '% of AUM if the price falls to the Sell Criterion 3 level (' + fpx(p.sell_criterion_3_level) + ', ' + f.toFixed(1) + '% below the last close).' : 'What we could lose: n/a.'; }
   function roomWords(m, add) {
+    if (m.core) { var pl = m.plan || {};   /* Part A rule 20: about 2.5% of AUM, 10% or more above the New Investment, a new Trade Setup inside its purchase window, a Filter passed today, at most two adds, never above 15% */
+      if (pl.add_allowed === true) return '<b>Yes today:</b> an add of about 2.5% of AUM is allowed (Part A rule 20); the decision is yours.';
+      if (pl.add_allowed === false) return '<b>No:</b> ' + esc((pl.add_not_allowed_because || []).join('; ')) + '.';
+      return '<b>Not known:</b> no reading from the daily calculation.'; }
     var sx = m.betLines && !/MA SL/.test(add.why || '') ? /EXIT CONFIRMED (\d{4}-\d{2}-\d{2})/.exec((m.H.stops && m.H.stops[0] && m.H.stops[0].label) || '') : null;
     if (sx) return '<b>No:</b> its exit under the 10-day stop-loss rule was confirmed on ' + fmtD(sx[1]) + ', so the rule allows no add.';
-    if (/MA SL is not intact/.test(add.why || '')) return '<b>No:</b> a tranche is testing its MA or has a confirmed exit under the 10-day stop-loss rule, so the rule allows no add to a Probing Bet.';
+    if (/MA SL is not intact/.test(add.why || '')) return '<b>No:</b> a tranche is testing its MA or has a confirmed exit under the 10-day stop-loss rule, so the rule allows no add to a Speculative Bet.';
     if (add.allowed === null && /no MA SL reading/.test(add.why || '')) return '<b>Not known:</b> a tranche has no reading under the 10-day stop-loss rule.';
     if (add.allowed && m.ahead && m.ahead.length) return aheadAddWords(m.ahead, add);
     if (add.allowed) return '<b>Yes:</b> the rule allows a next add of ' + add.next_add_pct + '% of capital (' + (add.room_pct != null ? add.room_pct.toFixed(2) : 'n/a') + '% of room below its ' + add.limit_pct + '% limit' + (add.tranche_size_why ? '; tranche size: ' + esc(add.tranche_size_why) : '') + ').';
@@ -931,7 +948,8 @@
       '<div class="kv"><span class="k">Position</span><span class="v"><span class="big">' + R.size_pct.toFixed(1) + '%</span> of capital now in ' + m.tranches.length + ' tranche' + (m.tranches.length === 1 ? '' : 's') + (R.ubs_weight_pct != null ? ' <span class="mut">(UBS: ' + R.ubs_weight_pct.toFixed(2) + '% on ' + fmtDY(R.ubs_asof) + (R.ubs_diff_pp != null && Math.abs(R.ubs_diff_pp) >= 0.3 ? '; the PMS book differs from UBS by ' + Math.abs(R.ubs_diff_pp).toFixed(2) + ' points on that date' : '') + ')</span>' : '') + '</span>' +
       '<span class="k">Tranches</span><span class="v">' + m.tranches.map(function (tr) { return 'tranche ' + tr.tranche_number + ': ' + tr.size_pct.toFixed(1) + '% now (' + (tr.entry_size_pct != null ? tr.entry_size_pct.toFixed(2) : '?') + '% at entry), bought ' + fmtDY(tr.entry_date) + (tr.entry_date_caution ? ' <span class="mut">(record start, not necessarily the purchase date)</span>' : ''); }).join('<br>') + '</span>' +
       '<span class="k">Room to add</span><span class="v">' + roomWords(m, add) + '</span></div>' +
-      '<div class="kv"><span class="k">What we could lose (% of capital)</span><span class="v"><span class="big">' + (m.estNearer != null ? Math.max(0, m.estNearer).toFixed(2) : 'n/a') + '%</span> if the price falls to each tranche\'s nearer exit level; ' + (m.est != null ? Math.max(0, m.est).toFixed(2) : 'n/a') + '% if it falls to the 30% levels only.' + (m.est < 0 ? ' <span class="mut">The price is already below a 30% level, so that tranche is in its release window.</span>' : '') + '</span>' +
+      (m.core ? '<div class="kv"><span class="k">What we could lose (% of AUM)</span><span class="v">' + esc(coreLoseWords(m).replace(/^What we could lose: /, '')) + '</span>' :
+      '<div class="kv"><span class="k">What we could lose (% of capital)</span><span class="v"><span class="big">' + (m.estNearer != null ? Math.max(0, m.estNearer).toFixed(2) : 'n/a') + '%</span> if the price falls to each tranche\'s nearer exit level; ' + (m.est != null ? Math.max(0, m.est).toFixed(2) : 'n/a') + '% if it falls to the 30% levels only.' + (m.est < 0 ? ' <span class="mut">The price is already below a 30% level.</span>' : '') + '</span>') +
       '<span class="k">Readings when tranche 1 was bought (' + (e ? fmtDY(e.entry_date) : 'n/a') + ')</span><span class="v">' + (e ? 'Stock RS ' + e.s + ', Sector RS ' + e.sec + ' and Industry RS ' + e.ind + '; relative price ' + below(e.rdh) + ' its 52-week high.' : 'n/a') + '</span>' +
       '<span class="k">Readings today (' + fmtD(m.asof) + ')</span><span class="v">Stock RS ' + (c3.today || {}).stock_rs + ', Sector RS ' + (c3.today || {}).sector_rs + ' and Industry RS ' + c1.today + '; relative price ' + below(c5.today) + ' its 52-week high.</span></div>';
   }
@@ -1614,7 +1632,7 @@
     /* ---- 6. relative price against its 52W high, last (Richard, 12-Nov-2026) */
     if (two) { FB = cellFrame(dates, gw, PL, PR); kx1 = gw - FB.pad.r; }   /* PMS-PANEL2-2026-11-27: five charts now, so the last spans both columns */
     var cD = vCell(grid, two ? gw : cw, H), sD = cD.svg; if (two) cD.div.style.gridColumn = '1 / -1';
-    tdBand(sD, FB, 22, 'Relative price against its 52W high (%): more than 25% below at a month-end is a sell signal', 'Relative price against its 52W high: below (25%) at a month-end is a sell signal');
+    tdBand(sD, FB, 22, m.partA ? 'Relative price against its 52W high (%): information (TBD - Possibly Tangential to Investment Approach, Signed Off Dec-26); not a Sell Criterion' : 'Relative price against its 52W high (%): more than 25% below at a month-end is a sell signal', m.partA ? 'Relative price against its 52W high (%): information' : 'Relative price against its 52W high: below (25%) at a month-end is a sell signal');
     topKey(sD, kx0, kx1, keyY, itD);
     tdGrid(sD, FB, top, hP);
     var dLo = Math.min(-35, Math.floor((Math.min.apply(null, rdv.concat([0])) - 3) / 5) * 5), dHi = 0;
@@ -1627,7 +1645,7 @@
     tdTranches(sD, FB, m, top, top + hP);
     el('line', { x1: kx0, x2: kx1, y1: top + hP, y2: top + hP, stroke: C.border }, sD);
     tdLabels(sD, FB, top + hP + 14);
-    foot(sD, 'Relative price: the stock against the average of the European companies of EUR 500m or more. Sell Criterion 5 reads it at each month-end.');
+    foot(sD, 'Relative price: the stock against the average of the European companies of EUR 500m or more.' + (m.partA ? ' The (25%) line is the retired old Sell Criterion 5, kept for information.' : ' Sell Criterion 5 reads it at each month-end.'));
     cellHover(cD.div, sD, FB, top, top + hP, function (i) { return rd[i] != null ? '<div>relative price ' + (rd[i] >= 0 ? 'at' : '(' + Math.round(-rd[i]) + '%) below') + ' its 52W high</div>' : ''; });
   }
   /* item 3: RS, on the SP chart's trading days. Each Friday's reading (and the latest day's) is a point; the month-end readings are dots;
@@ -1643,9 +1661,9 @@
     var svg = el('svg', { width: W, height: Htot, viewBox: '0 0 ' + W + ' ' + Htot, style: 'display:block;max-width:100%;font-family:Segoe UI,system-ui,sans-serif' }, host);
     var y = function (v) { return top + h - v / 99 * h; };
     tdGrid(svg, F, top, h);
-    el('rect', { x: pad.l, y: y(30), width: W - pad.l - pad.r, height: top + h - y(30), fill: 'rgba(207,34,46,0.06)' }, svg);
+    if (!m.partA) el('rect', { x: pad.l, y: y(30), width: W - pad.l - pad.r, height: top + h - y(30), fill: 'rgba(207,34,46,0.06)' }, svg);
     [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 99].forEach(function (v) { el('line', { x1: pad.l, x2: W - pad.r, y1: y(v), y2: y(v), stroke: C.grid }, svg); var lc = v === 70 ? C.stock : v === 50 ? C.sector : v === 30 ? C.industry : C.ink3; txt(svg, pad.l - 6, y(v) + 4, String(v), { 'text-anchor': 'end', 'font-size': 10.5, fill: lc, 'font-weight': lc === C.ink3 ? 400 : 700 }); });
-    [[70, C.stock], [50, C.sector], [30, C.industry]].forEach(function (a) { el('line', { x1: pad.l, x2: W - pad.r, y1: y(a[0]), y2: y(a[0]), stroke: a[1], 'stroke-width': 1.1, 'stroke-dasharray': '5 3', opacity: 0.8 }, svg); });
+    [[70, C.stock], [50, C.sector]].concat(m.partA ? [] : [[30, C.industry]]).forEach(function (a) { el('line', { x1: pad.l, x2: W - pad.r, y1: y(a[0]), y2: y(a[0]), stroke: a[1], 'stroke-width': 1.1, 'stroke-dasharray': '5 3', opacity: 0.8 }, svg); });
     var ser = [['s', C.stock, 'Stock RS'], ['sec', C.sector, 'Sector RS'], ['ind', C.industry, 'Industry RS']], ends = [];
     ser.forEach(function (s) {
       var dp = ''; P.forEach(function (o) { var v = o.q[s[0]]; if (v == null) { return; } dp += (dp ? 'L' : 'M') + xi(o.i).toFixed(1) + ',' + y(v).toFixed(1); });
@@ -1719,7 +1737,7 @@
     if (!F.wide) tdBandKey(svg, F, top1, [{ t: 'relative price', s: 'relative price', c: C.ink, w: 1.5 }, { t: 'its relative 200D MA: green while its change over the month is above 0, red at or below', s: 'its relative 200D MA', c: lastI >= 0 ? rmCol(slo[lastI]) : C.industry, w: 3 }], (t1w.length * 6.3 > W - pad.l - pad.r - 14 ? 'Relative price and its relative 200D MA' : t1w).length * 6.3);
     tdTranches(svg, F, m, top1, top1 + h1, 22);
     /* pane 2: the sell test */
-    tdBand(svg, F, top2, 'The sell test, read each Friday: the relative 200D MA\'s change over the month (%). At or below 0 (red) is a sell signal', 'Sell test: relative 200D MA change over the month (%); at or below 0 is a sell signal');
+    tdBand(svg, F, top2, m.partA ? 'The relative 200D MA\'s change over the month (%): information (TBD - Possibly Tangential to Investment Approach, Signed Off Dec-26); not a Sell Criterion' : 'The sell test, read each Friday: the relative 200D MA\'s change over the month (%). At or below 0 (red) is a sell signal', m.partA ? 'Relative 200D MA change over the month (%): information' : 'Sell test: relative 200D MA change over the month (%); at or below 0 is a sell signal');
     var sv = slo.filter(function (v) { return v != null; }), smin = Math.min.apply(null, sv.concat([-0.5])), smax = Math.max.apply(null, sv.concat([0.5]));
     var T2 = niceTicks(smin, smax, 4), z0 = Math.min(T2[0], smin), z1 = Math.max(T2[T2.length - 1], smax);
     var y2 = function (v) { return top2 + h2 - (v - z0) / (z1 - z0) * h2; };
@@ -1753,8 +1771,8 @@
         { pts: pts(rsW, 'sec'), color: C.sector, w: 1.6, label: 'Sector RS', endLabel: compact ? String(lme.sec) : 'Sector RS ' + lme.sec + ' at ' + fmtD(m.lastME), endDy: 12 },
         { pts: pts(rsW, 'ind'), color: C.industry, w: 1.6, label: 'Industry RS', endLabel: compact ? String(lfr.ind) : 'Industry RS ' + lfr.ind + ' at ' + fmtD(m.lastFriday), endDy: -12 },
         { kind: 'dots', pts: pts(me, 's'), color: C.stock, r: compact ? 2.2 : 3 }, { kind: 'dots', pts: pts(me, 'sec'), color: C.sector, r: compact ? 2.2 : 3 }],
-      thresholds: compact ? [{ v: 70, color: C.stock }, { v: 50, color: C.sector }, { v: 30, color: C.industry, zone: 'below', fill: 'rgba(207,34,46,0.06)' }]
-        : [{ v: 80, color: C.stock, label: 'Stock RS 80: the Pool\'s test' }, { v: 70, color: C.stock, label: 'Stock RS 70: sells with Sector RS below 50' }, { v: 50, color: C.sector, label: 'Sector RS 50: sells with Stock RS below 70 (and Stock RS 50: sells with SS Breadth below zero)' }, { v: 30, color: C.industry, label: 'Industry RS 30: below it, sells', zone: 'below', fill: 'rgba(207,34,46,0.06)' }],
+      thresholds: compact ? [{ v: 70, color: C.stock }, { v: 50, color: C.sector }].concat(m.partA ? [] : [{ v: 30, color: C.industry, zone: 'below', fill: 'rgba(207,34,46,0.06)' }])
+        : [{ v: 80, color: C.stock, label: m.partA ? 'Stock RS 80: the \'Primary Filter\' test' : 'Stock RS 80: the Pool\'s test' }, { v: 70, color: C.stock, label: 'Stock RS 70: sells with Sector RS below 50' }, { v: 50, color: C.sector, label: 'Sector RS 50: sells with Stock RS below 70 (and Stock RS 50: sells with SS Breadth below zero)' }].concat(m.partA ? [] : [{ v: 30, color: C.industry, label: 'Industry RS 30: below it, sells', zone: 'below', fill: 'rgba(207,34,46,0.06)' }]),
       yDomain: [0, 100], yTicks: [0, 50, 100] };
   }
   function relPanel(m, h) {
@@ -2275,7 +2293,7 @@
   function testColour(m, id) {
     if (/^(red|green|grey)$/.test(id || '')) return id;
     if (id === 'MA' && !m.betLines) return 'grey';   /* 2-Nov-2026: MA SLs are retired for a Core Investment; an older note's {MA} tag reads grey */
-    if (m.probing && /^C[1-6]$/.test(id || '')) return 'grey';   /* 29-Oct-2026 re-check (D-PMS-V4-118): a Probing Bet's Sell Criteria are information only (all seven of Alfen's items showed red) */
+    if (m.probing && /^C[1-6]$/.test(id || '')) return 'grey';   /* 29-Oct-2026 re-check (D-PMS-V4-118): a Speculative Bet's Sell Criteria are information only (all seven of Alfen's items showed red) */
     var rs = id === 'MA' ? m.rows.filter(function (r) { return /^MA/.test(r.id); }) : (TESTROWS[id] || []).map(function (k) { return m.rows.filter(function (r) { return r.id === k; })[0]; }).filter(Boolean);
     if (!rs.length) return null;
     var red = false, green = true;
@@ -2288,7 +2306,7 @@
   function insItems(host, items, m, key) {
     host.innerHTML = (key ? '<div class="inskey">' + key + '</div>' : '') + items.map(function (it) {
       var col = testColour(m, it.id), bl = it.bullets && it.bullets.length ? '<ul class="insb">' + it.bullets.map(function (b) { return '<li>' + (b.sign ? '<b>' + esc(b.sign) + ':</b> ' : '') + mdInline(b.text) + '</li>'; }).join('') + '</ul>' : '<div class="say">' + mdInline(it.text || '') + '</div>';
-      return '<div class="ins ins2' + (col ? ' ic-' + col : '') + '"><div class="crit">' + (col ? '<i class="icd"></i>' : '') + esc(it.criterion) + (it.sub ? '<span class="mut">' + esc(it.sub) + '</span>' : '') + (col && it.id && !/^(red|green|grey)$/.test(it.id) ? '<span class="icw">' + (it.id === 'MA' && !m.probing ? 'MA SLs are retired for a Core Investment' : m.probing && /^C[1-6]$/.test(it.id) ? 'information only for a Probing Bet' : COLWORD[col]) + '</span>' : '') + (INSUP[it.id] ? '<span class="uplinks"><a class="uplink" href="' + INSUP[it.id][0] + '">&uarr; see ' + esc(INSUP[it.id][1]) + '</a><a class="uplink" href="#s8">&uarr; see 10. Distance from SLs</a></span>' : '') + '</div><div>' + bl + '</div></div>';
+      return '<div class="ins ins2' + (col ? ' ic-' + col : '') + '"><div class="crit">' + (col ? '<i class="icd"></i>' : '') + esc(it.criterion) + (it.sub ? '<span class="mut">' + esc(it.sub) + '</span>' : '') + (col && it.id && !/^(red|green|grey)$/.test(it.id) ? '<span class="icw">' + (it.id === 'MA' && !m.probing ? 'MA SLs are retired for a Core Investment' : m.probing && /^C[1-6]$/.test(it.id) ? 'information only for a Speculative Bet' : COLWORD[col]) + '</span>' : '') + (INSUP[it.id] ? '<span class="uplinks"><a class="uplink" href="' + INSUP[it.id][0] + '">&uarr; see ' + esc(INSUP[it.id][1]) + '</a><a class="uplink" href="#s8">&uarr; see 10. Distance from SLs</a></span>' : '') + '</div><div>' + bl + '</div></div>';
     }).join('');
   }
   /* 29-Oct-2026 19:xx (D-PMS-V4-122): the note's date is the day it was WRITTEN, which is not always an APM PMS Q&A SOP run (the
@@ -2300,7 +2318,7 @@
     say.innerHTML = 'written on ' + fmtDY(I.date) + (I.readings_asof ? ', on the readings of ' + fmtDY(I.readings_asof) : '') + (I.date && m.asof && I.date < addDays(m.asof, -7) ? ' <b style="color:' + C.amber + '">(more than a week old)</b>' : '');
     var tagged = I.items.some(function (it) { return it.id; });
     var wb11 = writtenBefore(m, I.readings_asof);
-    insItems(host, I.items, m, tagged ? 'Colour, from today\'s readings in item 10 (Distance from SLs): <b class="ck-red">red</b> when the test gives a sell signal, is close to one, or has moved towards one since the ' + fmtD(m.trendFrom || m.lastME) + ' month-end; <b class="ck-grey">grey</b> when there is no sell signal and little change, or when the test is information only (a Probing Bet\'s six Sell Criteria); <b class="ck-green">green</b> when there is no sell signal and it has moved away.' : '');
+    insItems(host, I.items, m, tagged ? 'Colour, from today\'s readings in item 10 (Distance from SLs): <b class="ck-red">red</b> when the test gives a sell signal, is close to one, or has moved towards one since the ' + fmtD(m.trendFrom || m.lastME) + ' month-end; <b class="ck-grey">grey</b> when there is no sell signal and little change, or when the test is information only (a Speculative Bet\'s six Sell Criteria); <b class="ck-green">green</b> when there is no sell signal and it has moved away.' : '');
     if (wb11) host.insertAdjacentHTML('afterbegin', wb11);
   }
   function addsRender(host, say, m) {
