@@ -3,28 +3,29 @@
  "files": {
   "AZA-SE": {
    "file": "AZA-SE.json",
-   "bytes": 542582,
+   "bytes": 542571,
    "warnings": []
   },
   "CARL.B-DK": {
    "file": "CARL_B-DK.json",
-   "bytes": 547738,
+   "bytes": 547659,
    "warnings": []
   },
   "CVSG-GB": {
    "file": "CVSG-GB.json",
-   "bytes": 623125,
+   "bytes": 622654,
    "warnings": []
   },
   "FEVR-GB": {
    "file": "FEVR-GB.json",
-   "bytes": 622775,
+   "bytes": 622597,
    "warnings": []
   },
   "HTWS-GB": {
    "file": "HTWS-GB.json",
-   "bytes": 563116,
+   "bytes": 563152,
    "warnings": [
+    "check rs: Industry RS on 2026-12-04 drawn 66, the reader says 73; the reader's value is used",
     "sell-side eps: not joined: no monthly value within 40 days before the first daily reading",
     "sell-side ebitda: not joined: no monthly value within 40 days before the first daily reading",
     "sell-side sales: not joined: no monthly value within 40 days before the first daily reading"
@@ -32,12 +33,12 @@
   },
   "IMCD-NL": {
    "file": "IMCD-NL.json",
-   "bytes": 671216,
+   "bytes": 670809,
    "warnings": []
   },
   "EKTA.B-SE": {
    "file": "EKTA_B-SE.json",
-   "bytes": 663396,
+   "bytes": 662852,
    "warnings": [
     "sell-side eps: not joined: the daily file's value a month earlier (4.3327) differs from the 2026-08-31 month-end (4.4044) by -1.6%, so the two are on different bases",
     "sell-side tp: not joined: the daily file's value a month earlier (57.6063) differs from the 2026-08-31 month-end (58.5133) by -1.6%, so the two are on different bases"
@@ -45,45 +46,50 @@
   },
   "HTRO-SE": {
    "file": "HTRO-SE.json",
-   "bytes": 554027,
+   "bytes": 553836,
    "warnings": []
   },
   "SDIP.B-SE": {
    "file": "SDIP_B-SE.json",
-   "bytes": 561545,
+   "bytes": 561457,
    "warnings": []
   },
   "DIE-BE": {
    "file": "DIE-BE.json",
-   "bytes": 607137,
+   "bytes": 607076,
    "warnings": []
   },
   "HFG-GB": {
    "file": "HFG-GB.json",
-   "bytes": 558960,
+   "bytes": 558798,
    "warnings": []
   },
   "IDL-FR": {
    "file": "IDL-FR.json",
-   "bytes": 588579,
+   "bytes": 588515,
    "warnings": [
+    "check rs: sector_rs on 2026-11-30 drawn 89, the reader says 91; the reader's value is used",
+    "check stop: tranche T1's stop-loss line (today's line less its buffer) ends at 370.736, the alignment calculation script says 373.368",
     "no block for this holding in the APM PMS Q&A SOP note APM-PMS-QA-SOP-2026-11-30-the-session-run-on-monday-on-the-30-nov-close.md"
    ]
   },
   "ART-ES": {
    "file": "ART-ES.json",
-   "bytes": 590125,
+   "bytes": 590011,
    "warnings": []
   }
  },
  "failed": [],
  "warnings": [
+  "HTWS-GB: check rs: Industry RS on 2026-12-04 drawn 66, the reader says 73; the reader's value is used",
   "HTWS-GB: sell-side eps: not joined: no monthly value within 40 days before the first daily reading",
   "HTWS-GB: sell-side ebitda: not joined: no monthly value within 40 days before the first daily reading",
   "HTWS-GB: sell-side sales: not joined: no monthly value within 40 days before the first daily reading",
   "EKTA.B-SE: sell-side eps: not joined: the daily file's value a month earlier (4.3327) differs from the 2026-08-31 month-end (4.4044) by -1.6%, so the two are on different bases",
   "EKTA.B-SE: sell-side tp: not joined: the daily file's value a month earlier (57.6063) differs from the 2026-08-31 month-end (58.5133) by -1.6%, so the two are on different bases",
+  "IDL-FR: check rs: sector_rs on 2026-11-30 drawn 89, the reader says 91; the reader's value is used",
+  "IDL-FR: check stop: tranche T1's stop-loss line (today's line less its buffer) ends at 370.736, the alignment calculation script says 373.368",
   "IDL-FR: no block for this holding in the APM PMS Q&A SOP note APM-PMS-QA-SOP-2026-11-30-the-session-run-on-monday-on-the-30-nov-close.md"
  ],
- "seconds": 226.6
+ "seconds": 150.0
 }
