@@ -982,8 +982,17 @@
         var trs = g.map(function (x) { return x.tranche; }).sort(function (a, b) { return a - b; }), cs = cols(trs), was = trs.length > 1 ? ' were' : ' was';
         lines.push({ label: short ? '30% level ' + fp(g[0].level) : fp(g[0].level) + ': 30% below the highest close since ' + trw(trs) + was + ' bought', num: fp(g[0].level),
           key: '30% below the highest close since ' + trw(trs) + was + ' bought', skey: '30% level, ' + trw(trs), color: cs[0], colors: cs, ink: cs[0], dash: [3, 3], width: 1.8, byDate: by, labelDy: 14 }); });
+      /* SC12-EST-2026-12-07 (Richard, 7-Dec-2026 05:10 UK: "Estimate where the line would be ... I want this estimated level displayed in stop loss / exit section"):
+         the estimated share price at which Stock RS would read below 70 (Sell Criterion 1) and below 50 (Sell Criterion 2), every other stock at today's close;
+         solid when the criterion's other half is met today, faint when not; read at month-end */
+      (H.exit_est || []).forEach(function (e) { if (!e.level) return; var by = {}; H.daily.slice(-90).forEach(function (q) { by[q.d] = e.level; });
+        var on = !!e.other_half_met_today, col = e.n === 1 ? '#d4700a' : '#8250df', nm = 'Sell Criterion ' + e.n + ' (estimated)';
+        var why = 'Stock RS below ' + e.stock_rs_below + ' (today ' + e.stock_rs_now + ') at about ' + fp(e.level) + ', ' + e.pct_fall + '% below the last close; with ' + e.other_half + (on ? ': met today' : ': not met today') + '. Estimated at today\'s close of every other stock; read at month-end';
+        lines.push({ label: short ? nm + ' ' + fp(e.level) : fp(e.level) + ': ' + nm + ', ' + why, num: fp(e.level), key: nm + ': ' + why, skey: nm,
+          color: on ? col : lighten(col, 0.55), ink: col, dash: on ? [8, 3] : [2, 4], width: on ? 1.7 : 1.2, byDate: by, labelDy: e.n === 1 ? -5 : 14 }); });
       var bt = {}; H.daily.forEach(function (q) { if (q.trig) bt[q.d] = q.trig; });
       var lastT = H.daily[H.daily.length - 1].trig;
+      if (!(H.system && H.system.category === 'Core Investment'))   /* SC12-EST-2026-12-07: old Sell Criterion 5 (52-week high) is removed for a Core Investment (Part A rule 26) */
       lines.push({ label: short ? '52-week-high line ' + (lastT ? fp(lastT) : '') : (lastT ? fp(lastT) + ': ' : '') + 'below this price, relative price is more than 25% under its 52-week high', num: lastT ? fp(lastT) : null,
         key: 'below this price, relative price is more than 25% under its 52-week high', skey: '52-week-high line (relative price 25% under its high below it)', color: '#bf3989', dash: [6, 3], width: 1.4, byDate: bt, labelDy: -5 });
     }

@@ -164,6 +164,13 @@
        month-end reading (the one the rule acts on); red when today's distance is beyond the (25%) sell line */
     var rdT = null; for (var ri = m.daily.length - 1; ri >= 0; ri--) if (m.daily[ri] && m.daily[ri].rdh != null) { rdT = m.daily[ri].rdh; break; }
     var c5 = ((R && R.criteria) || []).filter(function (c) { return c.id === 'C5'; })[0], par = function (v) { return v >= 0 ? 'at' : '(' + Math.round(-v * 100) + '%) below'; };
+    var sysx = (m.H && m.H.system) || m.system, exx = (m.H && m.H.exit_est) || m.exit_est || [];
+    if (sysx && sysx.category === 'Core Investment') {   /* SC12-EST-2026-12-07: a Core Investment's three Sell Criteria in the header, in place of old Sell Criterion 5 */
+      var pl = sysx.plan || {}, bits = exx.filter(function (e) { return e.level; }).map(function (e) { return '<span title="' + String(e.other_half + '; ' + e.note).replace(/"/g, '&quot;') + '" style="color:' + (e.other_half_met_today ? C.red : 'inherit') + '">' + e.n + ' at about <b>' + e.level + '</b> (' + e.pct_fall + '% below; ' + (e.other_half_met_today ? 'other half met' : 'other half not met') + ')</span>'; });
+      exx.filter(function (e) { return !e.level && e.why_none === 'already below'; }).forEach(function (e) { bits.push('<span style="color:' + C.red + '">' + e.n + ': Stock RS already below ' + e.stock_rs_below + '</span>'); });
+      if (pl.sell_criterion_3_level) bits.push('3 at <b>' + pl.sell_criterion_3_level + '</b> (' + pl.pct_fall_to_sell_criterion_3_level + '% below)');
+      if (bits.length) document.getElementById('os-hsub').innerHTML += ' &middot; Sell Criteria: ' + bits.join(' &middot; ');
+    } else
     if (rdT != null) document.getElementById('os-hsub').innerHTML += ' &middot; <span class="os-rdh" title="Sell Criterion 5: relative price more than 25% below its 52W high at a month-end" style="color:' + (rdT <= -0.25 ? C.red : 'inherit') + '">relative price <b>' + par(rdT) + '</b> its 52W high' +
       (c5 && c5.value != null && c5.reading_day ? ' (' + fmtD(c5.reading_day) + ': ' + (c5.value >= 0 ? 'at it' : '(' + Math.round(-c5.value * 100) + '%)') + '; sell line (25%) at a month-end)' : '; sell line (25%) at a month-end') + '</span>';
     document.getElementById('os-asof').textContent = 'readings as at ' + fmtDY(m.asof) + ' (Fridays read ' + fmtD(m.lastFriday) + '; month-end read ' + fmtD(m.lastME) + ')';
