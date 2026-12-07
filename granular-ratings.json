@@ -69,7 +69,7 @@
      "elements": [
       {
        "code": "T1",
-       "label": "Tailwinds in the operating environment | 66 | B | 52nd of 282",
+       "label": "Tailwinds in the operating environment | 66 | B | 53rd of 282",
        "question": "Tailwinds in the operating environment",
        "grade": "B",
        "ras": []
@@ -83,7 +83,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 63 | C | 105th of 282",
+       "label": "Value chain, structure, model, financials, management | 63 | C | 104th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "C",
        "ras": []
@@ -104,14 +104,14 @@
       },
       {
        "code": "T6",
-       "label": "Forecast financials | 68 | C | 143rd of 282",
+       "label": "Forecast financials | 68 | C | 142nd of 282",
        "question": "Forecast financials",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 35 | D | 198th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 35 | D | 197th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -132,14 +132,14 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 59 | C+ | 82nd of 282",
+       "label": "Position in the lifecycle | 59 | C+ | 81st of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 62 | C | 100th of 282",
+       "label": "The fair multiple | 62 | C | 99th of 282",
        "question": "The fair multiple",
        "grade": "C",
        "ras": []
@@ -8494,21 +8494,21 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 76 | B+ | 31st of 282",
+       "label": "Value chain, structure, model, financials, management | 76 | B+ | 30th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "B",
        "ras": []
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 50 | D | 166th of 282",
+       "label": "Conservatism of guidance and record of delivery | 50 | D | 165th of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 58 | C- | 117th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 58 | C- | 118th of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
@@ -8522,7 +8522,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 35 | D | 198th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 35 | D | 197th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -8543,7 +8543,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 47 | D | 190th of 282",
+       "label": "Position in the lifecycle | 47 | D | 189th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
@@ -11058,14 +11058,14 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 57 | F | 207th of 282",
+       "label": "Internal change forces | 57 | F | 206th of 282",
        "question": "Internal change forces",
        "grade": "F",
        "ras": []
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 51 | D | 201st of 282",
+       "label": "Value chain, structure, model, financials, management | 51 | D | 200th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
@@ -11107,14 +11107,14 @@
       },
       {
        "code": "T9",
-       "label": "Riskiness and simplicity of forecasts | 46 | C- | 125th of 282",
+       "label": "Riskiness and simplicity of forecasts | 46 | C- | 126th of 282",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 59 | C+ | 82nd of 282",
+       "label": "Position in the lifecycle | 59 | C+ | 81st of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
@@ -11128,7 +11128,7 @@
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 53 | C | 163rd of 282",
+       "label": "Total shareholder return | 53 | C | 162nd of 282",
        "question": "Total shareholder return",
        "grade": "C",
        "ras": []
@@ -12168,7 +12168,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 62 | C- | 116th of 282",
+       "label": "Value chain, structure, model, financials, management | 62 | C- | 115th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "C",
        "ras": []
@@ -18952,7 +18952,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 60 | C | 99th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 60 | C | 100th of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
@@ -18966,7 +18966,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 36 | D | 190th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 36 | D | 189th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -18980,14 +18980,14 @@
       },
       {
        "code": "T9",
-       "label": "Riskiness and simplicity of forecasts | 70 | A | 9th of 282",
+       "label": "Riskiness and simplicity of forecasts | 70 | A | 10th of 282",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "A",
        "ras": []
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 47 | D | 190th of 282",
+       "label": "Position in the lifecycle | 47 | D | 189th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
@@ -20278,7 +20278,7 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 58 | D | 186th of 282",
+       "label": "Internal change forces | 58 | D | 185th of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
@@ -20299,7 +20299,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 57 | C- | 130th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 57 | C- | 131st of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
@@ -20327,7 +20327,7 @@
       },
       {
        "code": "T9",
-       "label": "Riskiness and simplicity of forecasts | 20 | F | 266th of 282",
+       "label": "Riskiness and simplicity of forecasts | 20 | F | 265th of 282",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "F",
        "ras": []
@@ -20348,7 +20348,7 @@
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 41 | D | 196th of 282",
+       "label": "Total shareholder return | 41 | D | 195th of 282",
        "question": "Total shareholder return",
        "grade": "D",
        "ras": []
@@ -21374,7 +21374,7 @@
      "elements": [
       {
        "code": "T1",
-       "label": "Tailwinds in the operating environment | 48 | D | 188th of 282",
+       "label": "Tailwinds in the operating environment | 48 | D | 187th of 282",
        "question": "Tailwinds in the operating environment",
        "grade": "D",
        "ras": []
@@ -21437,7 +21437,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 50 | D | 160th of 282",
+       "label": "Position in the lifecycle | 50 | D | 158th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
@@ -24418,7 +24418,7 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 62 | D | 145th of 282",
+       "label": "Internal change forces | 62 | D | 144th of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
@@ -24432,7 +24432,7 @@
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 60 | C- | 122nd of 282",
+       "label": "Conservatism of guidance and record of delivery | 60 | C- | 121st of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "C",
        "ras": []
@@ -24453,14 +24453,14 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 44 | D | 146th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 44 | D | 144th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T8",
-       "label": "Current momentum | 82 | B | 57th of 282",
+       "label": "Current momentum | 82 | B | 58th of 282",
        "question": "Current momentum",
        "grade": "B",
        "ras": []
@@ -24474,21 +24474,21 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 51 | D | 158th of 282",
+       "label": "Position in the lifecycle | 51 | D | 156th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 29 | D | 242nd of 282",
+       "label": "The fair multiple | 29 | D | 241st of 282",
        "question": "The fair multiple",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 40 | D | 199th of 282",
+       "label": "Total shareholder return | 40 | D | 198th of 282",
        "question": "Total shareholder return",
        "grade": "D",
        "ras": []
@@ -27089,7 +27089,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 58 | C- | 117th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 58 | C- | 118th of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
@@ -27110,7 +27110,7 @@
       },
       {
        "code": "T8",
-       "label": "Current momentum | 79 | B | 79th of 282",
+       "label": "Current momentum | 79 | B | 80th of 282",
        "question": "Current momentum",
        "grade": "B",
        "ras": []
@@ -27124,7 +27124,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 54 | C- | 122nd of 282",
+       "label": "Position in the lifecycle | 54 | C- | 121st of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
@@ -28178,21 +28178,21 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 51 | D | 201st of 282",
+       "label": "Value chain, structure, model, financials, management | 51 | D | 200th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 55 | D | 149th of 282",
+       "label": "Conservatism of guidance and record of delivery | 55 | D | 148th of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 38 | F | 252nd of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 38 | F | 253rd of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "F",
        "ras": []
@@ -28206,7 +28206,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 37 | D | 188th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 37 | D | 187th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -28227,7 +28227,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 47 | D | 190th of 282",
+       "label": "Position in the lifecycle | 47 | D | 189th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
@@ -30840,7 +30840,7 @@
       },
       {
        "code": "T8",
-       "label": "Current momentum | 80 | B | 67th of 282",
+       "label": "Current momentum | 80 | B | 68th of 282",
        "question": "Current momentum",
        "grade": "B",
        "ras": []
@@ -33413,14 +33413,14 @@
       },
       {
        "code": "T6",
-       "label": "Forecast financials | 60 | C | 171st of 282",
+       "label": "Forecast financials | 60 | C | 170th of 282",
        "question": "Forecast financials",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 39 | D | 185th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 39 | D | 184th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -33441,7 +33441,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 50 | D | 160th of 282",
+       "label": "Position in the lifecycle | 50 | D | 158th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
@@ -37750,14 +37750,14 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 58 | D | 186th of 282",
+       "label": "Internal change forces | 58 | D | 185th of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 68 | C+ | 71st of 282",
+       "label": "Value chain, structure, model, financials, management | 68 | C+ | 70th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "C",
        "ras": []
@@ -37771,7 +37771,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 60 | C | 99th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 60 | C | 100th of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
@@ -37785,7 +37785,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 40 | D | 170th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 40 | D | 169th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -38853,21 +38853,21 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 57 | F | 207th of 282",
+       "label": "Internal change forces | 57 | F | 206th of 282",
        "question": "Internal change forces",
        "grade": "F",
        "ras": []
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 55 | D | 178th of 282",
+       "label": "Value chain, structure, model, financials, management | 55 | D | 177th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 50 | D | 166th of 282",
+       "label": "Conservatism of guidance and record of delivery | 50 | D | 165th of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
@@ -38881,14 +38881,14 @@
       },
       {
        "code": "T6",
-       "label": "Forecast financials | 70 | C | 140th of 282",
+       "label": "Forecast financials | 70 | C | 139th of 282",
        "question": "Forecast financials",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 44 | D | 146th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 44 | D | 144th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -38909,7 +38909,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 57 | C | 99th of 282",
+       "label": "Position in the lifecycle | 57 | C | 98th of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
@@ -41639,14 +41639,14 @@
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 49 | D | 179th of 282",
+       "label": "Conservatism of guidance and record of delivery | 49 | D | 178th of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 40 | F | 242nd of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 40 | F | 243rd of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "F",
        "ras": []
@@ -41660,14 +41660,14 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 40 | D | 170th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 40 | D | 169th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T8",
-       "label": "Current momentum | 81 | B | 63rd of 282",
+       "label": "Current momentum | 81 | B | 64th of 282",
        "question": "Current momentum",
        "grade": "B",
        "ras": []
@@ -41681,14 +41681,14 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 58 | C+ | 86th of 282",
+       "label": "Position in the lifecycle | 58 | C+ | 85th of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 58 | C | 117th of 282",
+       "label": "The fair multiple | 58 | C | 116th of 282",
        "question": "The fair multiple",
        "grade": "C",
        "ras": []
@@ -43169,7 +43169,7 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 58 | D | 186th of 282",
+       "label": "Internal change forces | 58 | D | 185th of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
@@ -43197,7 +43197,7 @@
       },
       {
        "code": "T6",
-       "label": "Forecast financials | 64 | C | 156th of 282",
+       "label": "Forecast financials | 64 | C | 155th of 282",
        "question": "Forecast financials",
        "grade": "C",
        "ras": []
@@ -43211,7 +43211,7 @@
       },
       {
        "code": "T8",
-       "label": "Current momentum | 84 | B | 50th of 282",
+       "label": "Current momentum | 84 | B | 51st of 282",
        "question": "Current momentum",
        "grade": "B",
        "ras": []
@@ -43232,14 +43232,14 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 32 | D | 227th of 282",
+       "label": "The fair multiple | 32 | D | 226th of 282",
        "question": "The fair multiple",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 39 | D | 205th of 282",
+       "label": "Total shareholder return | 39 | D | 204th of 282",
        "question": "Total shareholder return",
        "grade": "D",
        "ras": []
@@ -44272,7 +44272,7 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 53 | F | 252nd of 282",
+       "label": "Internal change forces | 53 | F | 253rd of 282",
        "question": "Internal change forces",
        "grade": "F",
        "ras": []
@@ -45375,7 +45375,7 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 58 | D | 186th of 282",
+       "label": "Internal change forces | 58 | D | 185th of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
@@ -45410,7 +45410,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 46 | C | 102nd of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 46 | C | 101st of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "C",
        "ras": []
@@ -52008,7 +52008,7 @@
      "elements": [
       {
        "code": "T1",
-       "label": "Tailwinds in the operating environment | 27 | F | 270th of 282",
+       "label": "Tailwinds in the operating environment | 27 | F | 269th of 282",
        "question": "Tailwinds in the operating environment",
        "grade": "F",
        "ras": []
@@ -52029,7 +52029,7 @@
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 47 | D | 184th of 282",
+       "label": "Conservatism of guidance and record of delivery | 47 | D | 183rd of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
@@ -52064,7 +52064,7 @@
       },
       {
        "code": "T9",
-       "label": "Riskiness and simplicity of forecasts | 23 | F | 258th of 282",
+       "label": "Riskiness and simplicity of forecasts | 23 | F | 257th of 282",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "F",
        "ras": []
@@ -52929,14 +52929,14 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 60 | D | 162nd of 282",
+       "label": "Internal change forces | 60 | D | 161st of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 56 | D | 163rd of 282",
+       "label": "Value chain, structure, model, financials, management | 56 | D | 162nd of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
@@ -52957,14 +52957,14 @@
       },
       {
        "code": "T6",
-       "label": "Forecast financials | 63 | C | 160th of 282",
+       "label": "Forecast financials | 63 | C | 159th of 282",
        "question": "Forecast financials",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 35 | D | 198th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 35 | D | 197th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -52985,7 +52985,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 53 | C- | 134th of 282",
+       "label": "Position in the lifecycle | 53 | C- | 132nd of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
@@ -54332,14 +54332,14 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 56 | D | 163rd of 282",
+       "label": "Value chain, structure, model, financials, management | 56 | D | 162nd of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 50 | D | 166th of 282",
+       "label": "Conservatism of guidance and record of delivery | 50 | D | 165th of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
@@ -54360,7 +54360,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 40 | D | 170th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 40 | D | 169th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -57664,7 +57664,7 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 57 | F | 207th of 282",
+       "label": "Internal change forces | 57 | F | 206th of 282",
        "question": "Internal change forces",
        "grade": "F",
        "ras": []
@@ -57727,14 +57727,14 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 30 | D | 235th of 282",
+       "label": "The fair multiple | 30 | D | 234th of 282",
        "question": "The fair multiple",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 52 | C | 170th of 282",
+       "label": "Total shareholder return | 52 | C | 169th of 282",
        "question": "Total shareholder return",
        "grade": "C",
        "ras": []
@@ -60137,21 +60137,21 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 57 | C- | 130th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 57 | C- | 131st of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T6",
-       "label": "Forecast financials | 62 | C | 165th of 282",
+       "label": "Forecast financials | 62 | C | 164th of 282",
        "question": "Forecast financials",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 42 | D | 149th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 42 | D | 147th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -60172,7 +60172,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 49 | D | 171st of 282",
+       "label": "Position in the lifecycle | 49 | D | 170th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
@@ -63349,7 +63349,7 @@
      "elements": [
       {
        "code": "T1",
-       "label": "Tailwinds in the operating environment | 66 | B | 52nd of 282",
+       "label": "Tailwinds in the operating environment | 66 | B | 53rd of 282",
        "question": "Tailwinds in the operating environment",
        "grade": "B",
        "ras": []
@@ -63377,21 +63377,21 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 58 | C- | 117th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 58 | C- | 118th of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T6",
-       "label": "Forecast financials | 63 | C | 160th of 282",
+       "label": "Forecast financials | 63 | C | 159th of 282",
        "question": "Forecast financials",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 42 | D | 149th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 42 | D | 147th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -65999,21 +65999,21 @@
      "elements": [
       {
        "code": "T1",
-       "label": "Tailwinds in the operating environment | 67 | B | 49th of 282",
+       "label": "Tailwinds in the operating environment | 67 | B | 50th of 282",
        "question": "Tailwinds in the operating environment",
        "grade": "B",
        "ras": []
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 62 | D | 145th of 282",
+       "label": "Internal change forces | 62 | D | 144th of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 76 | B+ | 31st of 282",
+       "label": "Value chain, structure, model, financials, management | 76 | B+ | 30th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "B",
        "ras": []
@@ -66027,7 +66027,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 60 | C | 99th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 60 | C | 100th of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
@@ -66041,7 +66041,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 35 | D | 198th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 35 | D | 197th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -66062,7 +66062,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 58 | C+ | 86th of 282",
+       "label": "Position in the lifecycle | 58 | C+ | 85th of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
@@ -66076,7 +66076,7 @@
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 51 | C | 173rd of 282",
+       "label": "Total shareholder return | 51 | C | 172nd of 282",
        "question": "Total shareholder return",
        "grade": "C",
        "ras": []
@@ -69861,7 +69861,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 68 | C+ | 71st of 282",
+       "label": "Value chain, structure, model, financials, management | 68 | C+ | 70th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "C",
        "ras": []
@@ -69903,21 +69903,21 @@
       },
       {
        "code": "T9",
-       "label": "Riskiness and simplicity of forecasts | 70 | A | 9th of 282",
+       "label": "Riskiness and simplicity of forecasts | 70 | A | 10th of 282",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "A",
        "ras": []
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 50 | D | 160th of 282",
+       "label": "Position in the lifecycle | 50 | D | 158th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 76 | B | 62nd of 282",
+       "label": "The fair multiple | 76 | B | 61st of 282",
        "question": "The fair multiple",
        "grade": "B",
        "ras": []
@@ -73294,14 +73294,14 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 56 | D | 163rd of 282",
+       "label": "Value chain, structure, model, financials, management | 56 | D | 162nd of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 47 | D | 184th of 282",
+       "label": "Conservatism of guidance and record of delivery | 47 | D | 183rd of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
@@ -73350,7 +73350,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 75 | B | 80th of 282",
+       "label": "The fair multiple | 75 | B | 79th of 282",
        "question": "The fair multiple",
        "grade": "B",
        "ras": []
@@ -77851,7 +77851,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 63 | C | 105th of 282",
+       "label": "Value chain, structure, model, financials, management | 63 | C | 104th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "C",
        "ras": []
@@ -77865,7 +77865,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 61 | C | 98th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 61 | C | 99th of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
@@ -77907,7 +77907,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 76 | B | 62nd of 282",
+       "label": "The fair multiple | 76 | B | 61st of 282",
        "question": "The fair multiple",
        "grade": "B",
        "ras": []
@@ -78954,7 +78954,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 68 | C+ | 71st of 282",
+       "label": "Value chain, structure, model, financials, management | 68 | C+ | 70th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "C",
        "ras": []
@@ -78968,7 +78968,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 56 | D | 144th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 56 | D | 145th of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "D",
        "ras": []
@@ -78982,7 +78982,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 36 | D | 190th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 36 | D | 189th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -78996,14 +78996,14 @@
       },
       {
        "code": "T9",
-       "label": "Riskiness and simplicity of forecasts | 72 | A | 7th of 282",
+       "label": "Riskiness and simplicity of forecasts | 72 | A | 8th of 282",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "A",
        "ras": []
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 55 | C- | 117th of 282",
+       "label": "Position in the lifecycle | 55 | C- | 116th of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
@@ -80474,7 +80474,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 62 | C- | 116th of 282",
+       "label": "Value chain, structure, model, financials, management | 62 | C- | 115th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "C",
        "ras": []
@@ -80502,14 +80502,14 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 40 | D | 170th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 40 | D | 169th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T8",
-       "label": "Current momentum | 66 | C | 183rd of 282",
+       "label": "Current momentum | 66 | C | 184th of 282",
        "question": "Current momentum",
        "grade": "C",
        "ras": []
@@ -81994,7 +81994,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 46 | C | 102nd of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 46 | C | 101st of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "C",
        "ras": []
@@ -82029,7 +82029,7 @@
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 59 | C | 133rd of 282",
+       "label": "Total shareholder return | 59 | C | 132nd of 282",
        "question": "Total shareholder return",
        "grade": "C",
        "ras": []
@@ -83062,14 +83062,14 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 62 | D | 145th of 282",
+       "label": "Internal change forces | 62 | D | 144th of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 68 | C+ | 71st of 282",
+       "label": "Value chain, structure, model, financials, management | 68 | C+ | 70th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "C",
        "ras": []
@@ -83118,14 +83118,14 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 54 | C- | 122nd of 282",
+       "label": "Position in the lifecycle | 54 | C- | 121st of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 64 | C | 94th of 282",
+       "label": "The fair multiple | 64 | C | 93rd of 282",
        "question": "The fair multiple",
        "grade": "C",
        "ras": []
@@ -84575,7 +84575,7 @@
      "elements": [
       {
        "code": "T1",
-       "label": "Tailwinds in the operating environment | 29 | F | 265th of 282",
+       "label": "Tailwinds in the operating environment | 29 | F | 264th of 282",
        "question": "Tailwinds in the operating environment",
        "grade": "F",
        "ras": []
@@ -84624,14 +84624,14 @@
       },
       {
        "code": "T8",
-       "label": "Current momentum | 60 | C | 198th of 282",
+       "label": "Current momentum | 60 | C | 199th of 282",
        "question": "Current momentum",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T9",
-       "label": "Riskiness and simplicity of forecasts | 23 | F | 258th of 282",
+       "label": "Riskiness and simplicity of forecasts | 23 | F | 257th of 282",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "F",
        "ras": []
@@ -90412,7 +90412,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 60 | C | 99th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 60 | C | 100th of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
@@ -90454,7 +90454,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 75 | B | 80th of 282",
+       "label": "The fair multiple | 75 | B | 79th of 282",
        "question": "The fair multiple",
        "grade": "B",
        "ras": []
@@ -94843,14 +94843,14 @@
      "elements": [
       {
        "code": "T1",
-       "label": "Tailwinds in the operating environment | 67 | B | 49th of 282",
+       "label": "Tailwinds in the operating environment | 67 | B | 50th of 282",
        "question": "Tailwinds in the operating environment",
        "grade": "B",
        "ras": []
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 53 | F | 252nd of 282",
+       "label": "Internal change forces | 53 | F | 253rd of 282",
        "question": "Internal change forces",
        "grade": "F",
        "ras": []
@@ -94892,7 +94892,7 @@
       },
       {
        "code": "T8",
-       "label": "Current momentum | 66 | C | 183rd of 282",
+       "label": "Current momentum | 66 | C | 184th of 282",
        "question": "Current momentum",
        "grade": "C",
        "ras": []
@@ -94906,7 +94906,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 47 | D | 190th of 282",
+       "label": "Position in the lifecycle | 47 | D | 189th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
@@ -94920,7 +94920,7 @@
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 40 | D | 199th of 282",
+       "label": "Total shareholder return | 40 | D | 198th of 282",
        "question": "Total shareholder return",
        "grade": "D",
        "ras": []
@@ -95960,7 +95960,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 70 | B | 65th of 282",
+       "label": "Value chain, structure, model, financials, management | 70 | B | 64th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "B",
        "ras": []
@@ -96009,14 +96009,14 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 55 | C- | 117th of 282",
+       "label": "Position in the lifecycle | 55 | C- | 116th of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 60 | C | 108th of 282",
+       "label": "The fair multiple | 60 | C | 107th of 282",
        "question": "The fair multiple",
        "grade": "C",
        "ras": []
@@ -97933,14 +97933,14 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 53 | F | 252nd of 282",
+       "label": "Internal change forces | 53 | F | 253rd of 282",
        "question": "Internal change forces",
        "grade": "F",
        "ras": []
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 63 | C | 105th of 282",
+       "label": "Value chain, structure, model, financials, management | 63 | C | 104th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "C",
        "ras": []
@@ -97961,14 +97961,14 @@
       },
       {
        "code": "T6",
-       "label": "Forecast financials | 67 | C | 147th of 282",
+       "label": "Forecast financials | 67 | C | 146th of 282",
        "question": "Forecast financials",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 46 | C | 102nd of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 46 | C | 101st of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "C",
        "ras": []
@@ -97989,7 +97989,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 59 | C+ | 82nd of 282",
+       "label": "Position in the lifecycle | 59 | C+ | 81st of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
@@ -99453,7 +99453,7 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 60 | D | 162nd of 282",
+       "label": "Internal change forces | 60 | D | 161st of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
@@ -99467,7 +99467,7 @@
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 52 | D | 160th of 282",
+       "label": "Conservatism of guidance and record of delivery | 52 | D | 159th of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
@@ -99481,14 +99481,14 @@
       },
       {
        "code": "T6",
-       "label": "Forecast financials | 55 | C | 195th of 282",
+       "label": "Forecast financials | 55 | C | 196th of 282",
        "question": "Forecast financials",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 40 | D | 170th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 40 | D | 169th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -99509,7 +99509,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 46 | D | 201st of 282",
+       "label": "Position in the lifecycle | 46 | D | 200th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
@@ -99523,7 +99523,7 @@
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 44 | D | 185th of 282",
+       "label": "Total shareholder return | 44 | D | 184th of 282",
        "question": "Total shareholder return",
        "grade": "D",
        "ras": []
@@ -102462,7 +102462,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 54 | D | 184th of 282",
+       "label": "Value chain, structure, model, financials, management | 54 | D | 183rd of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
@@ -102511,7 +102511,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 49 | D | 171st of 282",
+       "label": "Position in the lifecycle | 49 | D | 170th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
@@ -102525,7 +102525,7 @@
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 44 | D | 185th of 282",
+       "label": "Total shareholder return | 44 | D | 184th of 282",
        "question": "Total shareholder return",
        "grade": "D",
        "ras": []
@@ -107927,14 +107927,14 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 57 | F | 207th of 282",
+       "label": "Internal change forces | 57 | F | 206th of 282",
        "question": "Internal change forces",
        "grade": "F",
        "ras": []
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 52 | D | 187th of 282",
+       "label": "Value chain, structure, model, financials, management | 52 | D | 186th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
@@ -107990,7 +107990,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 17 | F | 266th of 282",
+       "label": "The fair multiple | 17 | F | 267th of 282",
        "question": "The fair multiple",
        "grade": "F",
        "ras": []
@@ -117357,14 +117357,14 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 57 | C- | 130th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 57 | C- | 131st of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T6",
-       "label": "Forecast financials | 62 | C | 165th of 282",
+       "label": "Forecast financials | 62 | C | 164th of 282",
        "question": "Forecast financials",
        "grade": "C",
        "ras": []
@@ -117378,7 +117378,7 @@
       },
       {
        "code": "T8",
-       "label": "Current momentum | 63 | C | 190th of 282",
+       "label": "Current momentum | 63 | C | 191st of 282",
        "question": "Current momentum",
        "grade": "C",
        "ras": []
@@ -117392,14 +117392,14 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 54 | C- | 122nd of 282",
+       "label": "Position in the lifecycle | 54 | C- | 121st of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 32 | D | 227th of 282",
+       "label": "The fair multiple | 32 | D | 226th of 282",
        "question": "The fair multiple",
        "grade": "D",
        "ras": []
@@ -119970,7 +119970,7 @@
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 47 | D | 184th of 282",
+       "label": "Conservatism of guidance and record of delivery | 47 | D | 183rd of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
@@ -120019,7 +120019,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 76 | B | 62nd of 282",
+       "label": "The fair multiple | 76 | B | 61st of 282",
        "question": "The fair multiple",
        "grade": "B",
        "ras": []
@@ -122594,7 +122594,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 63 | C | 105th of 282",
+       "label": "Value chain, structure, model, financials, management | 63 | C | 104th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "C",
        "ras": []
@@ -122622,28 +122622,28 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 40 | D | 170th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 40 | D | 169th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T8",
-       "label": "Current momentum | 80 | B | 67th of 282",
+       "label": "Current momentum | 80 | B | 68th of 282",
        "question": "Current momentum",
        "grade": "B",
        "ras": []
       },
       {
        "code": "T9",
-       "label": "Riskiness and simplicity of forecasts | 47 | C- | 119th of 282",
+       "label": "Riskiness and simplicity of forecasts | 47 | C- | 120th of 282",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 50 | D | 160th of 282",
+       "label": "Position in the lifecycle | 50 | D | 158th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
@@ -123697,7 +123697,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 55 | D | 178th of 282",
+       "label": "Value chain, structure, model, financials, management | 55 | D | 177th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
@@ -123718,7 +123718,7 @@
       },
       {
        "code": "T6",
-       "label": "Forecast financials | 72 | C | 131st of 282",
+       "label": "Forecast financials | 72 | C | 130th of 282",
        "question": "Forecast financials",
        "grade": "C",
        "ras": []
@@ -123732,7 +123732,7 @@
       },
       {
        "code": "T8",
-       "label": "Current momentum | 62 | C | 193rd of 282",
+       "label": "Current momentum | 62 | C | 194th of 282",
        "question": "Current momentum",
        "grade": "C",
        "ras": []
@@ -123746,14 +123746,14 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 48 | D | 181st of 282",
+       "label": "Position in the lifecycle | 48 | D | 180th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 25 | D | 251st of 282",
+       "label": "The fair multiple | 25 | D | 252nd of 282",
        "question": "The fair multiple",
        "grade": "D",
        "ras": []
@@ -125691,14 +125691,14 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 52 | D | 147th of 282",
+       "label": "Position in the lifecycle | 52 | D | 145th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 76 | C | 62nd of 282",
+       "label": "The fair multiple | 76 | C | 61st of 282",
        "question": "The fair multiple",
        "grade": "C",
        "ras": []
@@ -133118,14 +133118,14 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 58 | D | 186th of 282",
+       "label": "Internal change forces | 58 | D | 185th of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 76 | B+ | 31st of 282",
+       "label": "Value chain, structure, model, financials, management | 76 | B+ | 30th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "B",
        "ras": []
@@ -133139,7 +133139,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 62 | C+ | 85th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 62 | C+ | 86th of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
@@ -133153,7 +133153,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 42 | D | 149th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 42 | D | 147th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -133174,7 +133174,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 48 | D | 181st of 282",
+       "label": "Position in the lifecycle | 48 | D | 180th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
@@ -134235,14 +134235,14 @@
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 50 | D | 166th of 282",
+       "label": "Conservatism of guidance and record of delivery | 50 | D | 165th of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 58 | C- | 117th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 58 | C- | 118th of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
@@ -134256,7 +134256,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 45 | C- | 126th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 45 | C- | 124th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "C",
        "ras": []
@@ -134284,14 +134284,14 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 58 | C | 117th of 282",
+       "label": "The fair multiple | 58 | C | 116th of 282",
        "question": "The fair multiple",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 58 | C | 135th of 282",
+       "label": "Total shareholder return | 58 | C | 134th of 282",
        "question": "Total shareholder return",
        "grade": "C",
        "ras": []
@@ -135324,7 +135324,7 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 62 | D | 145th of 282",
+       "label": "Internal change forces | 62 | D | 144th of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
@@ -135359,14 +135359,14 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 42 | D | 149th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 42 | D | 147th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T8",
-       "label": "Current momentum | 78 | B | 89th of 282",
+       "label": "Current momentum | 78 | B | 90th of 282",
        "question": "Current momentum",
        "grade": "B",
        "ras": []
@@ -135380,14 +135380,14 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 51 | D | 158th of 282",
+       "label": "Position in the lifecycle | 51 | D | 156th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 64 | C | 94th of 282",
+       "label": "The fair multiple | 64 | C | 93rd of 282",
        "question": "The fair multiple",
        "grade": "C",
        "ras": []
@@ -137937,7 +137937,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 40 | F | 242nd of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 40 | F | 243rd of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "F",
        "ras": []
@@ -137951,21 +137951,21 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 45 | C- | 126th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 45 | C- | 124th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T8",
-       "label": "Current momentum | 60 | C | 198th of 282",
+       "label": "Current momentum | 60 | C | 199th of 282",
        "question": "Current momentum",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T9",
-       "label": "Riskiness and simplicity of forecasts | 47 | C- | 119th of 282",
+       "label": "Riskiness and simplicity of forecasts | 47 | C- | 120th of 282",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "C",
        "ras": []
@@ -137979,7 +137979,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 75 | B | 80th of 282",
+       "label": "The fair multiple | 75 | B | 79th of 282",
        "question": "The fair multiple",
        "grade": "B",
        "ras": []
@@ -139429,14 +139429,14 @@
      "elements": [
       {
        "code": "T1",
-       "label": "Tailwinds in the operating environment | 66 | B | 52nd of 282",
+       "label": "Tailwinds in the operating environment | 66 | B | 53rd of 282",
        "question": "Tailwinds in the operating environment",
        "grade": "B",
        "ras": []
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 60 | D | 162nd of 282",
+       "label": "Internal change forces | 60 | D | 161st of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
@@ -139457,7 +139457,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 38 | F | 252nd of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 38 | F | 253rd of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "F",
        "ras": []
@@ -139499,7 +139499,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 60 | C | 108th of 282",
+       "label": "The fair multiple | 60 | C | 107th of 282",
        "question": "The fair multiple",
        "grade": "C",
        "ras": []
@@ -140581,7 +140581,7 @@
       },
       {
        "code": "T8",
-       "label": "Current momentum | 78 | B | 89th of 282",
+       "label": "Current momentum | 78 | B | 90th of 282",
        "question": "Current momentum",
        "grade": "B",
        "ras": []
@@ -140595,14 +140595,14 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 48 | D | 181st of 282",
+       "label": "Position in the lifecycle | 48 | D | 180th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 21 | F | 256th of 282",
+       "label": "The fair multiple | 21 | F | 257th of 282",
        "question": "The fair multiple",
        "grade": "F",
        "ras": []
@@ -145144,7 +145144,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 62 | C- | 116th of 282",
+       "label": "Value chain, structure, model, financials, management | 62 | C- | 115th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "C",
        "ras": []
@@ -145158,14 +145158,14 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 56 | D | 144th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 56 | D | 145th of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T6",
-       "label": "Forecast financials | 64 | C | 156th of 282",
+       "label": "Forecast financials | 64 | C | 155th of 282",
        "question": "Forecast financials",
        "grade": "C",
        "ras": []
@@ -146577,28 +146577,28 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 62 | D | 145th of 282",
+       "label": "Internal change forces | 62 | D | 144th of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 68 | C+ | 71st of 282",
+       "label": "Value chain, structure, model, financials, management | 68 | C+ | 70th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 47 | D | 184th of 282",
+       "label": "Conservatism of guidance and record of delivery | 47 | D | 183rd of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 60 | C | 99th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 60 | C | 100th of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
@@ -146619,7 +146619,7 @@
       },
       {
        "code": "T8",
-       "label": "Current momentum | 80 | B | 67th of 282",
+       "label": "Current momentum | 80 | B | 68th of 282",
        "question": "Current momentum",
        "grade": "B",
        "ras": []
@@ -146640,7 +146640,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 62 | C | 100th of 282",
+       "label": "The fair multiple | 62 | C | 99th of 282",
        "question": "The fair multiple",
        "grade": "C",
        "ras": []
@@ -150683,7 +150683,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 30 | D | 235th of 282",
+       "label": "The fair multiple | 30 | D | 234th of 282",
        "question": "The fair multiple",
        "grade": "D",
        "ras": []
@@ -151758,7 +151758,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 24 | F | 255th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 24 | F | 254th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "F",
        "ras": []
@@ -156020,7 +156020,7 @@
      "elements": [
       {
        "code": "T1",
-       "label": "Tailwinds in the operating environment | 26 | F | 271st of 282",
+       "label": "Tailwinds in the operating environment | 26 | F | 270th of 282",
        "question": "Tailwinds in the operating environment",
        "grade": "F",
        "ras": []
@@ -156034,7 +156034,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 56 | D | 163rd of 282",
+       "label": "Value chain, structure, model, financials, management | 56 | D | 162nd of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
@@ -162878,7 +162878,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 24 | F | 255th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 24 | F | 254th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "F",
        "ras": []
@@ -162906,7 +162906,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 17 | F | 266th of 282",
+       "label": "The fair multiple | 17 | F | 267th of 282",
        "question": "The fair multiple",
        "grade": "F",
        "ras": []
@@ -163967,7 +163967,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 40 | F | 242nd of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 40 | F | 243rd of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "F",
        "ras": []
@@ -163981,7 +163981,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 45 | C- | 126th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 45 | C- | 124th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "C",
        "ras": []
@@ -164002,21 +164002,21 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 57 | C | 99th of 282",
+       "label": "Position in the lifecycle | 57 | C | 98th of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 58 | C | 117th of 282",
+       "label": "The fair multiple | 58 | C | 116th of 282",
        "question": "The fair multiple",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 54 | C | 160th of 282",
+       "label": "Total shareholder return | 54 | C | 159th of 282",
        "question": "Total shareholder return",
        "grade": "C",
        "ras": []
@@ -167118,7 +167118,7 @@
      "elements": [
       {
        "code": "T1",
-       "label": "Tailwinds in the operating environment | 66 | B | 52nd of 282",
+       "label": "Tailwinds in the operating environment | 66 | B | 53rd of 282",
        "question": "Tailwinds in the operating environment",
        "grade": "B",
        "ras": []
@@ -167132,7 +167132,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 76 | B+ | 31st of 282",
+       "label": "Value chain, structure, model, financials, management | 76 | B+ | 30th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "B",
        "ras": []
@@ -167167,7 +167167,7 @@
       },
       {
        "code": "T8",
-       "label": "Current momentum | 62 | C | 193rd of 282",
+       "label": "Current momentum | 62 | C | 194th of 282",
        "question": "Current momentum",
        "grade": "C",
        "ras": []
@@ -167181,14 +167181,14 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 53 | C- | 134th of 282",
+       "label": "Position in the lifecycle | 53 | C- | 132nd of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 56 | C | 130th of 282",
+       "label": "The fair multiple | 56 | C | 129th of 282",
        "question": "The fair multiple",
        "grade": "C",
        "ras": []
@@ -170072,7 +170072,7 @@
      "elements": [
       {
        "code": "T1",
-       "label": "Tailwinds in the operating environment | 48 | D | 188th of 282",
+       "label": "Tailwinds in the operating environment | 48 | D | 187th of 282",
        "question": "Tailwinds in the operating environment",
        "grade": "D",
        "ras": []
@@ -170086,14 +170086,14 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 62 | C- | 116th of 282",
+       "label": "Value chain, structure, model, financials, management | 62 | C- | 115th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 54 | D | 157th of 282",
+       "label": "Conservatism of guidance and record of delivery | 54 | D | 156th of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
@@ -170149,7 +170149,7 @@
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 52 | C | 170th of 282",
+       "label": "Total shareholder return | 52 | C | 169th of 282",
        "question": "Total shareholder return",
        "grade": "C",
        "ras": []
@@ -175974,7 +175974,7 @@
      "elements": [
       {
        "code": "T1",
-       "label": "Tailwinds in the operating environment | 66 | B | 52nd of 282",
+       "label": "Tailwinds in the operating environment | 66 | B | 53rd of 282",
        "question": "Tailwinds in the operating environment",
        "grade": "B",
        "ras": []
@@ -176002,7 +176002,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 57 | C- | 130th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 57 | C- | 131st of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
@@ -176016,7 +176016,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 40 | D | 170th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 40 | D | 169th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -179182,7 +179182,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 38 | F | 252nd of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 38 | F | 253rd of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "F",
        "ras": []
@@ -180257,7 +180257,7 @@
      "elements": [
       {
        "code": "T1",
-       "label": "Tailwinds in the operating environment | 68 | B+ | 44th of 282",
+       "label": "Tailwinds in the operating environment | 68 | B+ | 45th of 282",
        "question": "Tailwinds in the operating environment",
        "grade": "B",
        "ras": []
@@ -180278,35 +180278,35 @@
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 55 | D | 149th of 282",
+       "label": "Conservatism of guidance and record of delivery | 55 | D | 148th of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 60 | C | 99th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 60 | C | 100th of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T6",
-       "label": "Forecast financials | 72 | C | 131st of 282",
+       "label": "Forecast financials | 72 | C | 130th of 282",
        "question": "Forecast financials",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 37 | D | 188th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 37 | D | 187th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T8",
-       "label": "Current momentum | 80 | B | 67th of 282",
+       "label": "Current momentum | 80 | B | 68th of 282",
        "question": "Current momentum",
        "grade": "B",
        "ras": []
@@ -185069,7 +185069,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 54 | D | 184th of 282",
+       "label": "Value chain, structure, model, financials, management | 54 | D | 183rd of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
@@ -185097,7 +185097,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 42 | D | 149th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 42 | D | 147th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -186165,7 +186165,7 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 60 | D | 162nd of 282",
+       "label": "Internal change forces | 60 | D | 161st of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
@@ -186200,7 +186200,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 24 | F | 255th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 24 | F | 254th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "F",
        "ras": []
@@ -187261,21 +187261,21 @@
      "elements": [
       {
        "code": "T1",
-       "label": "Tailwinds in the operating environment | 66 | B | 52nd of 282",
+       "label": "Tailwinds in the operating environment | 66 | B | 53rd of 282",
        "question": "Tailwinds in the operating environment",
        "grade": "B",
        "ras": []
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 57 | F | 207th of 282",
+       "label": "Internal change forces | 57 | F | 206th of 282",
        "question": "Internal change forces",
        "grade": "F",
        "ras": []
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 63 | C | 105th of 282",
+       "label": "Value chain, structure, model, financials, management | 63 | C | 104th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "C",
        "ras": []
@@ -187303,7 +187303,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 41 | D | 165th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 41 | D | 164th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -187324,7 +187324,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 58 | C+ | 86th of 282",
+       "label": "Position in the lifecycle | 58 | C+ | 85th of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
@@ -190685,7 +190685,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 40 | F | 242nd of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 40 | F | 243rd of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "F",
        "ras": []
@@ -190720,14 +190720,14 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 54 | C- | 122nd of 282",
+       "label": "Position in the lifecycle | 54 | C- | 121st of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 66 | C | 90th of 282",
+       "label": "The fair multiple | 66 | C | 89th of 282",
        "question": "The fair multiple",
        "grade": "C",
        "ras": []
@@ -193291,7 +193291,7 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 62 | D | 145th of 282",
+       "label": "Internal change forces | 62 | D | 144th of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
@@ -193326,7 +193326,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 36 | D | 190th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 36 | D | 189th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -193347,14 +193347,14 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 52 | D | 147th of 282",
+       "label": "Position in the lifecycle | 52 | D | 145th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 62 | C | 100th of 282",
+       "label": "The fair multiple | 62 | C | 99th of 282",
        "question": "The fair multiple",
        "grade": "C",
        "ras": []
@@ -194394,7 +194394,7 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 59 | D | 180th of 282",
+       "label": "Internal change forces | 59 | D | 178th of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
@@ -194429,7 +194429,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 24 | F | 255th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 24 | F | 254th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "F",
        "ras": []
@@ -194450,21 +194450,21 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 46 | D | 201st of 282",
+       "label": "Position in the lifecycle | 46 | D | 200th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 75 | B | 80th of 282",
+       "label": "The fair multiple | 75 | B | 79th of 282",
        "question": "The fair multiple",
        "grade": "B",
        "ras": []
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 57 | C | 143rd of 282",
+       "label": "Total shareholder return | 57 | C | 142nd of 282",
        "question": "Total shareholder return",
        "grade": "C",
        "ras": []
@@ -197453,7 +197453,7 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 60 | D | 162nd of 282",
+       "label": "Internal change forces | 60 | D | 161st of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
@@ -197488,7 +197488,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 36 | D | 190th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 36 | D | 189th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -197509,7 +197509,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 52 | D | 147th of 282",
+       "label": "Position in the lifecycle | 52 | D | 145th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
@@ -200290,28 +200290,28 @@
      "elements": [
       {
        "code": "T1",
-       "label": "Tailwinds in the operating environment | 29 | F | 265th of 282",
+       "label": "Tailwinds in the operating environment | 29 | F | 264th of 282",
        "question": "Tailwinds in the operating environment",
        "grade": "F",
        "ras": []
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 60 | D | 162nd of 282",
+       "label": "Internal change forces | 60 | D | 161st of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 55 | D | 178th of 282",
+       "label": "Value chain, structure, model, financials, management | 55 | D | 177th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 50 | D | 166th of 282",
+       "label": "Conservatism of guidance and record of delivery | 50 | D | 165th of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
@@ -200332,7 +200332,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 35 | D | 198th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 35 | D | 197th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -200353,7 +200353,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 47 | D | 190th of 282",
+       "label": "Position in the lifecycle | 47 | D | 189th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
@@ -202269,7 +202269,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 35 | D | 198th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 35 | D | 197th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -202290,21 +202290,21 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 46 | D | 201st of 282",
+       "label": "Position in the lifecycle | 46 | D | 200th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 30 | D | 235th of 282",
+       "label": "The fair multiple | 30 | D | 234th of 282",
        "question": "The fair multiple",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 58 | C | 135th of 282",
+       "label": "Total shareholder return | 58 | C | 134th of 282",
        "question": "Total shareholder return",
        "grade": "C",
        "ras": []
@@ -203330,7 +203330,7 @@
      "elements": [
       {
        "code": "T1",
-       "label": "Tailwinds in the operating environment | 66 | B | 52nd of 282",
+       "label": "Tailwinds in the operating environment | 66 | B | 53rd of 282",
        "question": "Tailwinds in the operating environment",
        "grade": "B",
        "ras": []
@@ -203344,14 +203344,14 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 67 | C+ | 83rd of 282",
+       "label": "Value chain, structure, model, financials, management | 67 | C+ | 82nd of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 54 | D | 157th of 282",
+       "label": "Conservatism of guidance and record of delivery | 54 | D | 156th of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
@@ -203372,14 +203372,14 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 36 | D | 190th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 36 | D | 189th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T8",
-       "label": "Current momentum | 79 | B | 79th of 282",
+       "label": "Current momentum | 79 | B | 80th of 282",
        "question": "Current momentum",
        "grade": "B",
        "ras": []
@@ -203393,7 +203393,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 53 | C- | 134th of 282",
+       "label": "Position in the lifecycle | 53 | C- | 132nd of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
@@ -203407,7 +203407,7 @@
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 58 | C | 135th of 282",
+       "label": "Total shareholder return | 58 | C | 134th of 282",
        "question": "Total shareholder return",
        "grade": "C",
        "ras": []
@@ -206303,7 +206303,7 @@
      "elements": [
       {
        "code": "T1",
-       "label": "Tailwinds in the operating environment | 48 | D | 188th of 282",
+       "label": "Tailwinds in the operating environment | 48 | D | 187th of 282",
        "question": "Tailwinds in the operating environment",
        "grade": "D",
        "ras": []
@@ -206324,7 +206324,7 @@
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 50 | D | 166th of 282",
+       "label": "Conservatism of guidance and record of delivery | 50 | D | 165th of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
@@ -206345,7 +206345,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 50 | C+ | 76th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 50 | C+ | 77th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "C",
        "ras": []
@@ -206380,7 +206380,7 @@
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 56 | C | 150th of 282",
+       "label": "Total shareholder return | 56 | C | 149th of 282",
        "question": "Total shareholder return",
        "grade": "C",
        "ras": []
@@ -207829,14 +207829,14 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 56 | D | 163rd of 282",
+       "label": "Value chain, structure, model, financials, management | 56 | D | 162nd of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 46 | D | 194th of 282",
+       "label": "Conservatism of guidance and record of delivery | 46 | D | 193rd of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
@@ -207871,7 +207871,7 @@
       },
       {
        "code": "T9",
-       "label": "Riskiness and simplicity of forecasts | 47 | C- | 119th of 282",
+       "label": "Riskiness and simplicity of forecasts | 47 | C- | 120th of 282",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "C",
        "ras": []
@@ -207885,7 +207885,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 58 | C | 117th of 282",
+       "label": "The fair multiple | 58 | C | 116th of 282",
        "question": "The fair multiple",
        "grade": "C",
        "ras": []
@@ -209211,7 +209211,7 @@
       },
       {
        "code": "T8",
-       "label": "Current momentum | 82 | B | 57th of 282",
+       "label": "Current momentum | 82 | B | 58th of 282",
        "question": "Current momentum",
        "grade": "B",
        "ras": []
@@ -213302,7 +213302,7 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 62 | D | 145th of 282",
+       "label": "Internal change forces | 62 | D | 144th of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
@@ -213316,7 +213316,7 @@
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 47 | D | 184th of 282",
+       "label": "Conservatism of guidance and record of delivery | 47 | D | 183rd of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
@@ -213337,7 +213337,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 24 | F | 255th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 24 | F | 254th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "F",
        "ras": []
@@ -213365,7 +213365,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 28 | D | 245th of 282",
+       "label": "The fair multiple | 28 | D | 244th of 282",
        "question": "The fair multiple",
        "grade": "D",
        "ras": []
@@ -217985,14 +217985,14 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 45 | C- | 126th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 45 | C- | 124th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T8",
-       "label": "Current momentum | 62 | C | 193rd of 282",
+       "label": "Current momentum | 62 | C | 194th of 282",
        "question": "Current momentum",
        "grade": "C",
        "ras": []
@@ -219477,14 +219477,14 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 68 | C+ | 71st of 282",
+       "label": "Value chain, structure, model, financials, management | 68 | C+ | 70th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 51 | D | 165th of 282",
+       "label": "Conservatism of guidance and record of delivery | 51 | D | 164th of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
@@ -219505,7 +219505,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 45 | C- | 126th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 45 | C- | 124th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "C",
        "ras": []
@@ -219526,21 +219526,21 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 49 | D | 171st of 282",
+       "label": "Position in the lifecycle | 49 | D | 170th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 76 | B | 62nd of 282",
+       "label": "The fair multiple | 76 | B | 61st of 282",
        "question": "The fair multiple",
        "grade": "B",
        "ras": []
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 55 | C | 154th of 282",
+       "label": "Total shareholder return | 55 | C | 153rd of 282",
        "question": "Total shareholder return",
        "grade": "C",
        "ras": []
@@ -220594,21 +220594,21 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 57 | C- | 130th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 57 | C- | 131st of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T6",
-       "label": "Forecast financials | 65 | C | 153rd of 282",
+       "label": "Forecast financials | 65 | C | 152nd of 282",
        "question": "Forecast financials",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 42 | D | 149th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 42 | D | 147th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -220629,21 +220629,21 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 58 | C+ | 86th of 282",
+       "label": "Position in the lifecycle | 58 | C+ | 85th of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 32 | D | 227th of 282",
+       "label": "The fair multiple | 32 | D | 226th of 282",
        "question": "The fair multiple",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 53 | C | 163rd of 282",
+       "label": "Total shareholder return | 53 | C | 162nd of 282",
        "question": "Total shareholder return",
        "grade": "C",
        "ras": []
@@ -221683,14 +221683,14 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 52 | D | 187th of 282",
+       "label": "Value chain, structure, model, financials, management | 52 | D | 186th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 53 | D | 159th of 282",
+       "label": "Conservatism of guidance and record of delivery | 53 | D | 158th of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
@@ -221704,14 +221704,14 @@
       },
       {
        "code": "T6",
-       "label": "Forecast financials | 68 | C | 143rd of 282",
+       "label": "Forecast financials | 68 | C | 142nd of 282",
        "question": "Forecast financials",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 46 | C | 102nd of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 46 | C | 101st of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "C",
        "ras": []
@@ -221739,7 +221739,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 66 | C | 90th of 282",
+       "label": "The fair multiple | 66 | C | 89th of 282",
        "question": "The fair multiple",
        "grade": "C",
        "ras": []
@@ -223168,7 +223168,7 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 62 | D | 145th of 282",
+       "label": "Internal change forces | 62 | D | 144th of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
@@ -224271,14 +224271,14 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 60 | D | 162nd of 282",
+       "label": "Internal change forces | 60 | D | 161st of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 65 | C | 102nd of 282",
+       "label": "Value chain, structure, model, financials, management | 65 | C | 101st of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "C",
        "ras": []
@@ -225797,7 +225797,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 47 | D | 190th of 282",
+       "label": "Position in the lifecycle | 47 | D | 189th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
@@ -228806,7 +228806,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 63 | C | 105th of 282",
+       "label": "Value chain, structure, model, financials, management | 63 | C | 104th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "C",
        "ras": []
@@ -228834,14 +228834,14 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 51 | C+ | 71st of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 51 | C+ | 72nd of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T8",
-       "label": "Current momentum | 81 | B | 63rd of 282",
+       "label": "Current momentum | 81 | B | 64th of 282",
        "question": "Current momentum",
        "grade": "B",
        "ras": []
@@ -228862,7 +228862,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 76 | B | 62nd of 282",
+       "label": "The fair multiple | 76 | B | 61st of 282",
        "question": "The fair multiple",
        "grade": "B",
        "ras": []
@@ -233878,7 +233878,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 52 | D | 187th of 282",
+       "label": "Value chain, structure, model, financials, management | 52 | D | 186th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
@@ -233892,7 +233892,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 62 | C+ | 85th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 62 | C+ | 86th of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
@@ -233913,7 +233913,7 @@
       },
       {
        "code": "T8",
-       "label": "Current momentum | 60 | C | 198th of 282",
+       "label": "Current momentum | 60 | C | 199th of 282",
        "question": "Current momentum",
        "grade": "C",
        "ras": []
@@ -233941,7 +233941,7 @@
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 55 | C | 154th of 282",
+       "label": "Total shareholder return | 55 | C | 153rd of 282",
        "question": "Total shareholder return",
        "grade": "C",
        "ras": []
@@ -235405,14 +235405,14 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 62 | D | 145th of 282",
+       "label": "Internal change forces | 62 | D | 144th of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 52 | D | 187th of 282",
+       "label": "Value chain, structure, model, financials, management | 52 | D | 186th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
@@ -235433,7 +235433,7 @@
       },
       {
        "code": "T6",
-       "label": "Forecast financials | 62 | C | 165th of 282",
+       "label": "Forecast financials | 62 | C | 164th of 282",
        "question": "Forecast financials",
        "grade": "C",
        "ras": []
@@ -235461,7 +235461,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 59 | C+ | 82nd of 282",
+       "label": "Position in the lifecycle | 59 | C+ | 81st of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
@@ -237575,7 +237575,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 56 | D | 163rd of 282",
+       "label": "Value chain, structure, model, financials, management | 56 | D | 162nd of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
@@ -237610,14 +237610,14 @@
       },
       {
        "code": "T8",
-       "label": "Current momentum | 85 | B | 45th of 282",
+       "label": "Current momentum | 85 | B | 46th of 282",
        "question": "Current momentum",
        "grade": "B",
        "ras": []
       },
       {
        "code": "T9",
-       "label": "Riskiness and simplicity of forecasts | 46 | C- | 125th of 282",
+       "label": "Riskiness and simplicity of forecasts | 46 | C- | 126th of 282",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "C",
        "ras": []
@@ -237631,7 +237631,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 62 | C | 100th of 282",
+       "label": "The fair multiple | 62 | C | 99th of 282",
        "question": "The fair multiple",
        "grade": "C",
        "ras": []
@@ -240926,21 +240926,21 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 70 | B | 65th of 282",
+       "label": "Value chain, structure, model, financials, management | 70 | B | 64th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "B",
        "ras": []
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 50 | D | 166th of 282",
+       "label": "Conservatism of guidance and record of delivery | 50 | D | 165th of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 56 | D | 144th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 56 | D | 145th of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "D",
        "ras": []
@@ -240954,7 +240954,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 35 | D | 198th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 35 | D | 197th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -240975,7 +240975,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 58 | C+ | 86th of 282",
+       "label": "Position in the lifecycle | 58 | C+ | 85th of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
@@ -242022,14 +242022,14 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 60 | D | 162nd of 282",
+       "label": "Internal change forces | 60 | D | 161st of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 55 | D | 178th of 282",
+       "label": "Value chain, structure, model, financials, management | 55 | D | 177th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
@@ -242057,7 +242057,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 42 | D | 149th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 42 | D | 147th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -244398,7 +244398,7 @@
      "elements": [
       {
        "code": "T1",
-       "label": "Tailwinds in the operating environment | 68 | B+ | 44th of 282",
+       "label": "Tailwinds in the operating environment | 68 | B+ | 45th of 282",
        "question": "Tailwinds in the operating environment",
        "grade": "B",
        "ras": []
@@ -244419,7 +244419,7 @@
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 46 | D | 194th of 282",
+       "label": "Conservatism of guidance and record of delivery | 46 | D | 193rd of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
@@ -244461,7 +244461,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 53 | C- | 134th of 282",
+       "label": "Position in the lifecycle | 53 | C- | 132nd of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
@@ -245536,14 +245536,14 @@
       },
       {
        "code": "T6",
-       "label": "Forecast financials | 60 | C | 171st of 282",
+       "label": "Forecast financials | 60 | C | 170th of 282",
        "question": "Forecast financials",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 36 | D | 190th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 36 | D | 189th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -245564,7 +245564,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 50 | D | 160th of 282",
+       "label": "Position in the lifecycle | 50 | D | 158th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
@@ -245578,7 +245578,7 @@
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 42 | D | 194th of 282",
+       "label": "Total shareholder return | 42 | D | 193rd of 282",
        "question": "Total shareholder return",
        "grade": "D",
        "ras": []
@@ -246611,14 +246611,14 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 62 | D | 145th of 282",
+       "label": "Internal change forces | 62 | D | 144th of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 63 | C | 105th of 282",
+       "label": "Value chain, structure, model, financials, management | 63 | C | 104th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "C",
        "ras": []
@@ -246639,14 +246639,14 @@
       },
       {
        "code": "T6",
-       "label": "Forecast financials | 68 | C | 143rd of 282",
+       "label": "Forecast financials | 68 | C | 142nd of 282",
        "question": "Forecast financials",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 39 | D | 185th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 39 | D | 184th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "D",
        "ras": []
@@ -246667,21 +246667,21 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 52 | D | 147th of 282",
+       "label": "Position in the lifecycle | 52 | D | 145th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 57 | C | 124th of 282",
+       "label": "The fair multiple | 57 | C | 123rd of 282",
        "question": "The fair multiple",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 52 | C | 170th of 282",
+       "label": "Total shareholder return | 52 | C | 169th of 282",
        "question": "Total shareholder return",
        "grade": "C",
        "ras": []
@@ -248102,14 +248102,14 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 63 | C | 105th of 282",
+       "label": "Value chain, structure, model, financials, management | 63 | C | 104th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 50 | D | 166th of 282",
+       "label": "Conservatism of guidance and record of delivery | 50 | D | 165th of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
@@ -248130,7 +248130,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 45 | C- | 126th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 45 | C- | 124th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "C",
        "ras": []
@@ -251083,14 +251083,14 @@
      "elements": [
       {
        "code": "T1",
-       "label": "Tailwinds in the operating environment | 28 | F | 268th of 282",
+       "label": "Tailwinds in the operating environment | 28 | F | 267th of 282",
        "question": "Tailwinds in the operating environment",
        "grade": "F",
        "ras": []
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 60 | D | 162nd of 282",
+       "label": "Internal change forces | 60 | D | 161st of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
@@ -251111,7 +251111,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 40 | F | 242nd of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 40 | F | 243rd of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "F",
        "ras": []
@@ -251153,7 +251153,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 76 | B | 62nd of 282",
+       "label": "The fair multiple | 76 | B | 61st of 282",
        "question": "The fair multiple",
        "grade": "B",
        "ras": []
@@ -252200,7 +252200,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 76 | B+ | 31st of 282",
+       "label": "Value chain, structure, model, financials, management | 76 | B+ | 30th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "B",
        "ras": []
@@ -252214,21 +252214,21 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 60 | C | 99th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 60 | C | 100th of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T6",
-       "label": "Forecast financials | 69 | C | 142nd of 282",
+       "label": "Forecast financials | 69 | C | 141st of 282",
        "question": "Forecast financials",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 46 | C | 102nd of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 46 | C | 101st of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "C",
        "ras": []
@@ -252256,7 +252256,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 76 | B | 62nd of 282",
+       "label": "The fair multiple | 76 | B | 61st of 282",
        "question": "The fair multiple",
        "grade": "B",
        "ras": []
@@ -253317,7 +253317,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 40 | F | 242nd of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 40 | F | 243rd of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "F",
        "ras": []
@@ -253338,7 +253338,7 @@
       },
       {
        "code": "T8",
-       "label": "Current momentum | 63 | C | 190th of 282",
+       "label": "Current momentum | 63 | C | 191st of 282",
        "question": "Current momentum",
        "grade": "C",
        "ras": []
@@ -254434,7 +254434,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 46 | C | 102nd of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 46 | C | 101st of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "C",
        "ras": []
@@ -254455,7 +254455,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 57 | C | 99th of 282",
+       "label": "Position in the lifecycle | 57 | C | 98th of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
@@ -254469,7 +254469,7 @@
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 40 | D | 199th of 282",
+       "label": "Total shareholder return | 40 | D | 198th of 282",
        "question": "Total shareholder return",
        "grade": "D",
        "ras": []
@@ -258312,7 +258312,7 @@
      "elements": [
       {
        "code": "T1",
-       "label": "Tailwinds in the operating environment | 66 | B | 52nd of 282",
+       "label": "Tailwinds in the operating environment | 66 | B | 53rd of 282",
        "question": "Tailwinds in the operating environment",
        "grade": "B",
        "ras": []
@@ -258326,7 +258326,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 70 | B | 65th of 282",
+       "label": "Value chain, structure, model, financials, management | 70 | B | 64th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "B",
        "ras": []
@@ -258375,7 +258375,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 57 | C | 99th of 282",
+       "label": "Position in the lifecycle | 57 | C | 98th of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
@@ -259485,7 +259485,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 76 | B | 62nd of 282",
+       "label": "The fair multiple | 76 | B | 61st of 282",
        "question": "The fair multiple",
        "grade": "B",
        "ras": []
@@ -260698,7 +260698,7 @@
      "elements": [
       {
        "code": "T1",
-       "label": "Tailwinds in the operating environment | 48 | D | 188th of 282",
+       "label": "Tailwinds in the operating environment | 48 | D | 187th of 282",
        "question": "Tailwinds in the operating environment",
        "grade": "D",
        "ras": []
@@ -260719,14 +260719,14 @@
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 46 | D | 194th of 282",
+       "label": "Conservatism of guidance and record of delivery | 46 | D | 193rd of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 60 | C | 99th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 60 | C | 100th of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
@@ -260747,7 +260747,7 @@
       },
       {
        "code": "T8",
-       "label": "Current momentum | 58 | C | 207th of 282",
+       "label": "Current momentum | 58 | C | 208th of 282",
        "question": "Current momentum",
        "grade": "C",
        "ras": []
@@ -260768,7 +260768,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 76 | B | 62nd of 282",
+       "label": "The fair multiple | 76 | B | 61st of 282",
        "question": "The fair multiple",
        "grade": "B",
        "ras": []
@@ -262337,7 +262337,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 45 | C- | 126th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 45 | C- | 124th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "C",
        "ras": []
@@ -262358,21 +262358,21 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 57 | C | 99th of 282",
+       "label": "Position in the lifecycle | 57 | C | 98th of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 62 | C | 100th of 282",
+       "label": "The fair multiple | 62 | C | 99th of 282",
        "question": "The fair multiple",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 53 | C | 163rd of 282",
+       "label": "Total shareholder return | 53 | C | 162nd of 282",
        "question": "Total shareholder return",
        "grade": "C",
        "ras": []
@@ -265869,7 +265869,7 @@
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 47 | D | 184th of 282",
+       "label": "Conservatism of guidance and record of delivery | 47 | D | 183rd of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
@@ -265911,7 +265911,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 48 | D | 181st of 282",
+       "label": "Position in the lifecycle | 48 | D | 180th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
@@ -268480,7 +268480,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 38 | F | 252nd of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 38 | F | 253rd of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "F",
        "ras": []
@@ -268508,7 +268508,7 @@
       },
       {
        "code": "T9",
-       "label": "Riskiness and simplicity of forecasts | 19 | F | 271st of 282",
+       "label": "Riskiness and simplicity of forecasts | 19 | F | 270th of 282",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "F",
        "ras": []
@@ -268522,7 +268522,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 29 | D | 242nd of 282",
+       "label": "The fair multiple | 29 | D | 241st of 282",
        "question": "The fair multiple",
        "grade": "D",
        "ras": []
@@ -271035,7 +271035,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 57 | C- | 130th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 57 | C- | 131st of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
@@ -271063,7 +271063,7 @@
       },
       {
        "code": "T9",
-       "label": "Riskiness and simplicity of forecasts | 31 | F | 219th of 282",
+       "label": "Riskiness and simplicity of forecasts | 31 | F | 218th of 282",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "F",
        "ras": []
@@ -271077,7 +271077,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 62 | C | 100th of 282",
+       "label": "The fair multiple | 62 | C | 99th of 282",
        "question": "The fair multiple",
        "grade": "C",
        "ras": []
@@ -272131,14 +272131,14 @@
       },
       {
        "code": "T4",
-       "label": "Conservatism of guidance and record of delivery | 46 | D | 194th of 282",
+       "label": "Conservatism of guidance and record of delivery | 46 | D | 193rd of 282",
        "question": "Conservatism of guidance and record of delivery",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 57 | C- | 130th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 57 | C- | 131st of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
@@ -272152,7 +272152,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 46 | C | 102nd of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 46 | C | 101st of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "C",
        "ras": []
@@ -272173,14 +272173,14 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 57 | C | 99th of 282",
+       "label": "Position in the lifecycle | 57 | C | 98th of 282",
        "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 60 | C | 108th of 282",
+       "label": "The fair multiple | 60 | C | 107th of 282",
        "question": "The fair multiple",
        "grade": "C",
        "ras": []
@@ -273227,7 +273227,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 69 | B | 68th of 282",
+       "label": "Value chain, structure, model, financials, management | 69 | B | 67th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "B",
        "ras": []
@@ -273262,7 +273262,7 @@
       },
       {
        "code": "T8",
-       "label": "Current momentum | 63 | C | 190th of 282",
+       "label": "Current momentum | 63 | C | 191st of 282",
        "question": "Current momentum",
        "grade": "C",
        "ras": []
@@ -273290,7 +273290,7 @@
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 44 | D | 185th of 282",
+       "label": "Total shareholder return | 44 | D | 184th of 282",
        "question": "Total shareholder return",
        "grade": "D",
        "ras": []
@@ -275634,7 +275634,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 40 | F | 242nd of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 40 | F | 243rd of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "F",
        "ras": []
@@ -275648,21 +275648,21 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 24 | F | 255th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 24 | F | 254th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "F",
        "ras": []
       },
       {
        "code": "T8",
-       "label": "Current momentum | 80 | B | 67th of 282",
+       "label": "Current momentum | 80 | B | 68th of 282",
        "question": "Current momentum",
        "grade": "B",
        "ras": []
       },
       {
        "code": "T9",
-       "label": "Riskiness and simplicity of forecasts | 20 | F | 266th of 282",
+       "label": "Riskiness and simplicity of forecasts | 20 | F | 265th of 282",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "F",
        "ras": []
@@ -275676,7 +275676,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 28 | D | 245th of 282",
+       "label": "The fair multiple | 28 | D | 244th of 282",
        "question": "The fair multiple",
        "grade": "D",
        "ras": []
@@ -276751,14 +276751,14 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 46 | C | 102nd of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 46 | C | 101st of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T8",
-       "label": "Current momentum | 82 | B | 57th of 282",
+       "label": "Current momentum | 82 | B | 58th of 282",
        "question": "Current momentum",
        "grade": "B",
        "ras": []
@@ -276779,14 +276779,14 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 76 | B | 62nd of 282",
+       "label": "The fair multiple | 76 | B | 61st of 282",
        "question": "The fair multiple",
        "grade": "B",
        "ras": []
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 55 | C | 154th of 282",
+       "label": "Total shareholder return | 55 | C | 153rd of 282",
        "question": "Total shareholder return",
        "grade": "C",
        "ras": []
@@ -277826,7 +277826,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 62 | C- | 116th of 282",
+       "label": "Value chain, structure, model, financials, management | 62 | C- | 115th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "C",
        "ras": []
@@ -277840,7 +277840,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 58 | C- | 117th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 58 | C- | 118th of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
@@ -279317,7 +279317,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 52 | D | 187th of 282",
+       "label": "Value chain, structure, model, financials, management | 52 | D | 186th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
@@ -279331,7 +279331,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 38 | F | 252nd of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 38 | F | 253rd of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "F",
        "ras": []
@@ -279352,7 +279352,7 @@
       },
       {
        "code": "T8",
-       "label": "Current momentum | 80 | B | 67th of 282",
+       "label": "Current momentum | 80 | B | 68th of 282",
        "question": "Current momentum",
        "grade": "B",
        "ras": []
@@ -279366,7 +279366,7 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 46 | D | 201st of 282",
+       "label": "Position in the lifecycle | 46 | D | 200th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
@@ -279380,7 +279380,7 @@
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 50 | C | 176th of 282",
+       "label": "Total shareholder return | 50 | C | 175th of 282",
        "question": "Total shareholder return",
        "grade": "C",
        "ras": []
@@ -280413,7 +280413,7 @@
       },
       {
        "code": "T2",
-       "label": "Internal change forces | 62 | D | 145th of 282",
+       "label": "Internal change forces | 62 | D | 144th of 282",
        "question": "Internal change forces",
        "grade": "D",
        "ras": []
@@ -280441,14 +280441,14 @@
       },
       {
        "code": "T6",
-       "label": "Forecast financials | 72 | C | 131st of 282",
+       "label": "Forecast financials | 72 | C | 130th of 282",
        "question": "Forecast financials",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 24 | F | 255th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 24 | F | 254th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "F",
        "ras": []
@@ -280469,21 +280469,21 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 52 | D | 147th of 282",
+       "label": "Position in the lifecycle | 52 | D | 145th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 75 | B | 80th of 282",
+       "label": "The fair multiple | 75 | B | 79th of 282",
        "question": "The fair multiple",
        "grade": "B",
        "ras": []
       },
       {
        "code": "T12",
-       "label": "Total shareholder return | 57 | C | 143rd of 282",
+       "label": "Total shareholder return | 57 | C | 142nd of 282",
        "question": "Total shareholder return",
        "grade": "C",
        "ras": []
@@ -281963,7 +281963,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 56 | D | 163rd of 282",
+       "label": "Value chain, structure, model, financials, management | 56 | D | 162nd of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
@@ -281991,14 +281991,14 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 50 | C+ | 76th of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 50 | C+ | 77th of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "C",
        "ras": []
       },
       {
        "code": "T8",
-       "label": "Current momentum | 85 | B | 45th of 282",
+       "label": "Current momentum | 85 | B | 46th of 282",
        "question": "Current momentum",
        "grade": "B",
        "ras": []
@@ -282012,14 +282012,14 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 47 | D | 190th of 282",
+       "label": "Position in the lifecycle | 47 | D | 189th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 22 | F | 254th of 282",
+       "label": "The fair multiple | 22 | F | 255th of 282",
        "question": "The fair multiple",
        "grade": "F",
        "ras": []
@@ -284073,7 +284073,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 57 | C- | 130th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 57 | C- | 131st of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
@@ -284087,7 +284087,7 @@
       },
       {
        "code": "T7",
-       "label": "Scope for upgrades over 6 to 12 months | 46 | C | 102nd of 282",
+       "label": "Scope for upgrades over 6 to 12 months | 46 | C | 101st of 282",
        "question": "Scope for upgrades over 6 to 12 months",
        "grade": "C",
        "ras": []
@@ -286658,7 +286658,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 52 | D | 187th of 282",
+       "label": "Value chain, structure, model, financials, management | 52 | D | 186th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
@@ -286714,7 +286714,7 @@
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 22 | F | 254th of 282",
+       "label": "The fair multiple | 22 | F | 255th of 282",
        "question": "The fair multiple",
        "grade": "F",
        "ras": []
@@ -287991,7 +287991,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 52 | D | 187th of 282",
+       "label": "Value chain, structure, model, financials, management | 52 | D | 186th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
@@ -288005,7 +288005,7 @@
       },
       {
        "code": "T5",
-       "label": "Pricing power, leverage, cost control, feedback loops | 58 | C- | 117th of 282",
+       "label": "Pricing power, leverage, cost control, feedback loops | 58 | C- | 118th of 282",
        "question": "Pricing power, leverage, cost control, feedback loops",
        "grade": "C",
        "ras": []
@@ -288040,14 +288040,14 @@
       },
       {
        "code": "T10",
-       "label": "Position in the lifecycle | 52 | D | 147th of 282",
+       "label": "Position in the lifecycle | 52 | D | 145th of 282",
        "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
       },
       {
        "code": "T11",
-       "label": "The fair multiple | 76 | B | 62nd of 282",
+       "label": "The fair multiple | 76 | B | 61st of 282",
        "question": "The fair multiple",
        "grade": "B",
        "ras": []
@@ -289094,7 +289094,7 @@
       },
       {
        "code": "T3",
-       "label": "Value chain, structure, model, financials, management | 52 | D | 187th of 282",
+       "label": "Value chain, structure, model, financials, management | 52 | D | 186th of 282",
        "question": "Value chain, structure, model, financials, management",
        "grade": "D",
        "ras": []
@@ -289136,7 +289136,7 @@
       },
       {
        "code": "T9",
-       "label": "Riskiness and simplicity of forecasts | 23 | F | 258th of 282",
+       "label": "Riskiness and simplicity of forecasts | 23 | F | 257th of 282",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "F",
        "ras": []

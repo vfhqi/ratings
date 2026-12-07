@@ -1,6 +1,6 @@
 {
  "ticker": "BP-GB",
- "generated": "2026-12-07 21:00:07",
+ "generated": "2026-12-07 23:20:06",
  "builder": "build-canonical-ratings.py 1.8",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -3619,9 +3619,9 @@
    "score": 27.0,
    "grade": "F",
    "letter": "F",
-   "rank": 270,
+   "rank": 269,
    "n": 282,
-   "p": 0.0443,
+   "p": 0.0479,
    "provisional": false,
    "no_grade": false,
    "model": "the Rater (opus)",
@@ -3642,7 +3642,7 @@
    "layer": "the memo",
    "group": "the twelve topics",
    "item_mean": 55.0,
-   "item_sd": 14.9,
+   "item_sd": 15.0,
    "boundaries": {
     "A": 73.0,
     "B+": 68.0,
@@ -3681,7 +3681,7 @@
    "layer": "the memo",
    "group": "the twelve topics",
    "item_mean": 62.5,
-   "item_sd": 8.9,
+   "item_sd": 9.0,
    "boundaries": {
     "A": 74.0,
     "B+": 71.0,
@@ -3719,7 +3719,7 @@
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",
-   "item_mean": 58.3,
+   "item_mean": 58.2,
    "item_sd": 14.5,
    "boundaries": {
     "A": 77.0,
@@ -3736,9 +3736,9 @@
    "score": 47.0,
    "grade": "D",
    "letter": "D",
-   "rank": 184,
+   "rank": 183,
    "n": 282,
-   "p": 0.3333,
+   "p": 0.3369,
    "provisional": false,
    "no_grade": false,
    "model": "the Rater (opus)",
@@ -3758,7 +3758,7 @@
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",
-   "item_mean": 56.1,
+   "item_mean": 56.0,
    "item_sd": 16.1,
    "boundaries": {
     "A": 78.0,
@@ -3797,7 +3797,7 @@
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",
-   "item_mean": 55.0,
+   "item_mean": 55.1,
    "item_sd": 12.6,
    "boundaries": {
     "A": 72.0,
@@ -3914,7 +3914,7 @@
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",
-   "item_mean": 68.8,
+   "item_mean": 68.9,
    "item_sd": 18.4,
    "boundaries": {
     "A": 90.0,
@@ -3931,9 +3931,9 @@
    "score": 23.0,
    "grade": "F",
    "letter": "F",
-   "rank": 258,
+   "rank": 257,
    "n": 282,
-   "p": 0.0745,
+   "p": 0.078,
    "provisional": false,
    "no_grade": false,
    "model": "the Rater (opus)",
@@ -3954,7 +3954,7 @@
    "layer": "the memo",
    "group": "the twelve topics",
    "item_mean": 44.5,
-   "item_sd": 14.9,
+   "item_sd": 15.0,
    "boundaries": {
     "A": 64.0,
     "B+": 59.0,
@@ -3992,7 +3992,7 @@
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",
-   "item_mean": 51.7,
+   "item_mean": 51.6,
    "item_sd": 11.6,
    "boundaries": {
     "A": 66.0,
@@ -4032,7 +4032,7 @@
    "layer": "the memo",
    "group": "the twelve topics",
    "item_mean": 55.0,
-   "item_sd": 21.9,
+   "item_sd": 21.8,
    "boundaries": {
     "A": 90.0,
     "B+": 84.0,
@@ -4070,7 +4070,7 @@
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",
-   "item_mean": 54.5,
+   "item_mean": 54.4,
    "item_sd": 23.7,
    "boundaries": {
     "A": 90.0,
@@ -4110,7 +4110,7 @@
    "layer": "the memo",
    "group": "The Eight Master Ratings of Capital Deployment Worthiness, bottom-up four",
    "item_mean": 58.5,
-   "item_sd": 14.4,
+   "item_sd": 14.5,
    "boundaries": {
     "A": 76.0,
     "B+": 71.0,
@@ -4148,15 +4148,15 @@
    "kind": "memo bottom-up rating",
    "layer": "the memo",
    "group": "The Eight Master Ratings of Capital Deployment Worthiness, bottom-up four",
-   "item_mean": 59.8,
-   "item_sd": 15.6,
+   "item_mean": 59.7,
+   "item_sd": 15.5,
    "boundaries": {
     "A": 79.0,
     "B+": 76.0,
     "B": 73.0,
     "C+": 70.0,
-    "C": 66.0,
-    "C-": 63.0,
+    "C": 65.0,
+    "C-": 62.0,
     "D": 50.0,
     "F": 11.0
    }
@@ -4226,7 +4226,7 @@
    "kind": "memo bottom-up rating",
    "layer": "the memo",
    "group": "The Eight Master Ratings of Capital Deployment Worthiness, bottom-up four",
-   "item_mean": 45.0,
+   "item_mean": 44.9,
    "item_sd": 15.8,
    "boundaries": {
     "A": 66.0,
