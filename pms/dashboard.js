@@ -388,7 +388,7 @@
     var span = (D(d1) - D(d0)) || 1, x = function (s) { return L + (D(s) - D(d0)) / span * (X1 - L); };
     var inW = function (d) { return !!d && d >= d0 && d <= d1; };
     var R_ = {}; m.rows.forEach(function (r) { R_[r.id] = r; });
-    var r200 = row200(m), e0 = m.e, t1 = m.tranches.slice().sort(function (a, b) { return a.tranche_number - b.tranche_number; })[0];
+    var r200 = m.core ? null : row200(m), e0 = m.e,   /* AL-2026-12-07: the 200-day line rule is retired for a Core Investment (Part A rule 26): no row */ t1 = m.tranches.slice().sort(function (a, b) { return a.tranche_number - b.tranche_number; })[0];
     var ser = function (arr, k) { return arr.filter(function (q) { return q[k] != null && q.d >= dPre; }).map(function (q) { return { d: q.d, v: q[k] }; }); };
     var serP = function (a) { return (a || []).filter(function (q) { return q[0] >= dPre; }).map(function (q) { return { d: q[0], v: q[1] }; }); };
     var rsW = m.rs.filter(function (q) { return q.k !== 'o'; });
