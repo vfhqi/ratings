@@ -933,7 +933,8 @@ select.kind-select { width: 128px !important; font-size: 10px !important; paddin
   <div class="tab-pane" id="pane-overview">
     <!-- D-PMS-73 to D-PMS-77: PORTFOLIO section (one row per live investment) -->
     <div class="portfolio-section pf-fullscreen" id="portfolioSection"></div>
-    <section class="endnotes" id="notes-overview">
+    <!-- AL-2026-12-07 (Richard 7-Dec 05:43, R12: "Remove attached from it"): the notes panel is hidden, its text kept here -->
+    <section class="endnotes" id="notes-overview" style="display:none">
       <h2>Notes on the Portfolio overview</h2>
       <dl>
         <div class="note"><dt>Type of investment</dt><dd>The bar at the left of each ticker shows the holding's category under the Investment System for Uptrending Markets (signed 4-Dec-2026): <span class="note-swatch" style="background:var(--k-core)"></span>Core Investment (sold only by Sell Criteria 1, 2 and 3, the whole holding, every tranche in it included) or <span class="note-swatch" style="background:var(--k-spec)"></span>Speculative Bet (each tranche keeps its stop-loss line).</dd></div>
