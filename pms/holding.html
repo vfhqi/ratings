@@ -358,7 +358,7 @@ body.so-open .so-pan{display:block} body.so-open{padding-right:250px;box-sizing:
       if (/^(INPUT|SELECT|TEXTAREA)$/.test((e.target || {}).tagName || '')) return; var it = items().map(function (x) { return x.t; }), j = it.indexOf(T) + (e.key === 'ArrowDown' ? 1 : -1);
       if (j < 0 || j >= it.length) return; e.preventDefault(); go(it[j]); });
     var o0 = false; try { o0 = localStorage.getItem(KEYO) === '1'; } catch (e) { /* none kept */ }
-    var byUrl = !!qT || !!q.get('list'), phone = !!(window.matchMedia && window.matchMedia('(max-width:600px)').matches); set((o0 || byUrl) && !phone, byUrl);   /* on a phone it opens only when tapped */   /* opened by a link: stays open as you move through the list */
+    var byUrl = !!qT || !!q.get('list'), phone = !!(window.matchMedia && window.matchMedia('(max-width:600px)').matches); set((o0 || byUrl) && !phone, byUrl && !phone);   /* on a phone it opens only when tapped */   /* opened by a link: stays open as you move through the list */
   }
 
   /* any stock in the universe: type a name or ticker, pick it, and the page opens on it */
