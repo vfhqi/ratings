@@ -203,8 +203,10 @@
     var z = document.getElementById('os-zooms'), s = document.getElementById('os-scales');
     buttons(z, ['1M', '3M', '6M', '12M', '2Y', '3Y', '5Y'].map(function (k) { return [k, k]; }), chartZoom, function (k) { chartZoom = k; drawSP(); });
     buttons(s, [['lin', 'LIN'], ['log', 'LOG']], chartScaleMode, function (k) { chartScaleMode = k; drawSP(); });
-    var bd = document.getElementById('os-bands'); if (bd && typeof chartBand !== 'undefined') buttons(bd, [['off','Off'],['0.04','4%'],['0.05','5%'],['0.06','6%'],['retest','Retest band']], chartBand, function (k) { chartBand = k; drawSP(); });   /* MD-MA-BAND-2026-11-23 */
-    var bo = document.getElementById('os-bon'); if (bo && typeof chartBandOn !== 'undefined') buttons(bo, [['ma','MAs'],['sc','Sell Criteria']], chartBandOn, function (k) { chartBandOn = k; if (k === 'sc' && chartBand === 'off') chartBand = '0.05'; drawSP(); });   /* PMS-DASH 27 (Richard, 8-Dec-2026, request #1): the band under the MAs or under the three Sell Criteria levels */
+    /* AP-2026-12-08 (Richard 10:53: "remove the "4%, 5%, 6%" buttons ... Just have off, the MAs' Retest Bands and the Sell criteria options"): one Band group */
+    if (typeof chartBandOn !== 'undefined' && chartBandOn !== 'sc' && chartBand !== 'off' && chartBand !== 'retest') chartBand = 'retest';
+    var bd = document.getElementById('os-bands'); if (bd && typeof chartBand !== 'undefined') buttons(bd, [['off','Off'],['retest','Retest band'],['sc','Sell Criteria']], chartBandOn === 'sc' ? 'sc' : chartBand, function (k) { if (k === 'sc') chartBandOn = 'sc'; else { chartBandOn = 'ma'; chartBand = k; } drawSP(); });
+    var bo = document.getElementById('os-bon'); if (bo) bo.innerHTML = '';
     var bs = document.getElementById('os-bsides'); if (bs && typeof chartBandSide !== 'undefined') buttons(bs, [['below','Below only'],['both','Above and below']], chartBandSide, function (k) { chartBandSide = k; drawSP(); });   /* MD-MA-BAND-SIDE-2026-11-24 */
     /* the Layers buttons, on item 1's title line (Richard, 6-Nov 14:02): the same MAs and colours as the live Layers row, written once as "MAs" then each period; click to show or hide */
     var MAS = [['ma5', '5D', '#8b0000'], ['ma10', '10D', '#e88a9a'], ['ma20', '20D', '#e74c3c'], ['ma50', '50D', '#ff8c00'], ['ma100', '100D', '#2ca02c'], ['ma150', '150D', '#1a5276'], ['ma200', '200D (absolute)', '#4a3d9e']];

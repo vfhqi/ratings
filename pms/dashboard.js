@@ -1672,7 +1672,7 @@
     var pts = m.rs.filter(function (q) { return q.k === 'fr' || q.k === 'me' || q.k === 'o'; });
     var idxOf = function (d) { var k = -1; for (var j = 0; j < n; j++) { if (layout.dates[j] <= d) k = j; else break; } return k; };
     var P = pts.map(function (q) { return { i: idxOf(q.d), q: q }; }).filter(function (o) { return o.i >= 0 && o.q.d >= layout.dates[0]; });
-    var h = 230, LBL = 30, top = LBL, Htot = top + h + 40;
+    var h = layout.rsH || 230, LBL = 30, top = LBL, Htot = top + h + 40;   /* AP-2026-12-08 (Richard 10:53: "have that pane ... fill a whole screen"): rsH from holding.html */
     var svg = el('svg', { width: W, height: Htot, viewBox: '0 0 ' + W + ' ' + Htot, style: 'display:block;max-width:100%;font-family:Segoe UI,system-ui,sans-serif' }, host);
     var y = function (v) { return top + h - v / 99 * h; };
     tdGrid(svg, F, top, h);
@@ -2382,7 +2382,7 @@
   var QZ = [[80, 99, '#5fbf6f', 0.34], [60, 80, '#a8dba0', 0.36], [40, 60, '#fbf1b8', 0.42], [20, 40, '#f7cf9a', 0.40], [0, 20, '#f2a4a4', 0.38]];
   function rslButtons(host, redraw, cls) {
     if (!host) return; var b = function (k, on, t) { return '<button type="button" class="' + cls + (on ? ' active on' : '') + '" data-rsl="' + k + '">' + t + '</button>'; };
-    host.innerHTML = b('mv', RSL.mv, 'Moves vs market') + b('qb', RSL.qb, 'Quintiles') + '<span class="rsl-l">Base case</span>' + b('h0', RSL.hz === 0, 'Off') + b('h63', RSL.hz === 63, '3M') + b('h126', RSL.hz === 126, '6M');
+    host.innerHTML = b('mv', RSL.mv, 'Moves vs market') + b('qb', RSL.qb, 'Quintiles') + '<span class="rsl-l">Extrapolation</span>' + b('h0', RSL.hz === 0, 'Off') + b('h63', RSL.hz === 63, '3M') + b('h126', RSL.hz === 126, '6M');
     host.onclick = function (e) { var t = e.target.closest('button'); if (!t) return; var k = t.dataset.rsl; if (k === 'mv') RSL.mv = !RSL.mv; else if (k === 'qb') RSL.qb = !RSL.qb; else RSL.hz = +k.slice(1);
       try { localStorage.setItem('pmsRsLayers', JSON.stringify(RSL)); } catch (er) { /* not kept */ } redraw(); };
   }
@@ -2406,8 +2406,8 @@
   /* the base case from the last real point (index n0) forward; x1: the plot's right edge */
   function rslProj(svg, rsx, P, n0, xi, y, top, h, x1) {
     if (!RSL.hz || !rsx || !rsx.proj) return; var offs = rsx.proj_offsets || [], xs = xi(n0);
-    el('rect', { x: xs, y: top, width: Math.max(0, x1 - xs), height: h, fill: 'rgba(31,35,40,0.035)' }, svg);
-    txt(svg, xs + 4, top + h - 5, 'base case: every price flat', { 'font-size': 9.5, fill: '#6e7781', halo: true });
+    el('rect', { x: xs, y: top, width: Math.max(0, x1 - xs), height: h, fill: 'rgba(255,255,255,0.45)' }, svg);   /* AP-2026-12-08 (Richard 10:53): the future lighter, quintiles included */
+    txt(svg, xs + 4, top + h - 5, 'extrapolation: every price flat', { 'font-size': 9.5, fill: '#6e7781', halo: true });
     var last = null; for (var k = P.length - 1; k >= 0; k--) if (P[k].q.k === 'o' || k === P.length - 1) { last = P[k]; break; }
     var ser = [['s', 'stock', C.stock], ['sec', 'sector', C.sector], ['ind', 'industry', C.industry]], ends = [];
     ser.forEach(function (s) { var v0 = last ? last.q[s[0]] : null; if (v0 == null) return; var d = 'M' + xs.toFixed(1) + ',' + y(v0).toFixed(1), lv = null, lx = null;

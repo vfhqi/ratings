@@ -489,11 +489,11 @@ body.so-open .so-pan{display:block} body.so-open{padding-right:250px;box-sizing:
     Array.prototype.forEach.call(document.querySelectorAll('.zshared'), function (g) { g.innerHTML = z.innerHTML; g.onclick = z.onclick; });
     s.onclick = function (e) { var b = e.target.closest('button'); if (!b) return; chartScaleMode = b.dataset.s; keep(); drawChart(); };
     /* MD-MA-BAND-2026-11-23 (Richard, 23-Nov-2026): the band around the moving averages, the Master Dashboard's own drawing (chartBand) */
-    var bd = document.getElementById('bands'); if (bd) { bd.innerHTML = [['off','Off'],['0.04','4%'],['0.05','5%'],['0.06','6%'],['retest','Retest band']].map(function (k) { return '<button class="chart-width-btn ' + (k[0] === chartBand ? 'active' : '') + '" data-b="' + k[0] + '">' + k[1] + '</button>'; }).join('');
-      bd.onclick = function (e) { var b = e.target.closest('button'); if (!b) return; chartBand = b.dataset.b; keep(); drawChart(); }; }
-    /* MD-MA-BAND-SIDE-2026-11-24 (Richard, 24-Nov-2026): the band below the line only, or above and below it */
-    var bo = document.getElementById('bon'); if (bo && typeof chartBandOn !== 'undefined') { bo.innerHTML = [['ma','MAs'],['sc','Sell Criteria']].map(function (k) { return '<button class="chart-width-btn ' + (k[0] === chartBandOn ? 'active' : '') + '" data-o="' + k[0] + '">' + k[1] + '</button>'; }).join('');   /* PMS-DASH 27 (Richard, 8-Dec-2026, request #1) */
-      bo.onclick = function (e) { var b = e.target.closest('button'); if (!b) return; chartBandOn = b.dataset.o; if (chartBandOn === 'sc' && chartBand === 'off') chartBand = '0.05'; keep(); drawChart(); }; }
+    /* AP-2026-12-08 (Richard 10:53): one Band group, Off, Retest band (the MAs) or Sell Criteria (the cushion) */
+    if (chartBandOn !== 'sc' && chartBand !== 'off' && chartBand !== 'retest') chartBand = 'retest';
+    var bd = document.getElementById('bands'); if (bd) { var bcur = chartBandOn === 'sc' ? 'sc' : chartBand; bd.innerHTML = [['off','Off'],['retest','Retest band'],['sc','Sell Criteria']].map(function (k) { return '<button class="chart-width-btn ' + (k[0] === bcur ? 'active' : '') + '" data-b="' + k[0] + '">' + k[1] + '</button>'; }).join('');
+      bd.onclick = function (e) { var b = e.target.closest('button'); if (!b) return; if (b.dataset.b === 'sc') chartBandOn = 'sc'; else { chartBandOn = 'ma'; chartBand = b.dataset.b; } keep(); drawChart(); }; }
+    var bo = document.getElementById('bon'); if (bo) bo.innerHTML = '';
     var bs = document.getElementById('bsides'); if (bs && typeof chartBandSide !== 'undefined') { bs.innerHTML = [['below','Below only'],['both','Above and below']].map(function (k) { return '<button class="chart-width-btn ' + (k[0] === chartBandSide ? 'active' : '') + '" data-s="' + k[0] + '">' + k[1] + '</button>'; }).join('');
       bs.onclick = function (e) { var b = e.target.closest('button'); if (!b) return; chartBandSide = b.dataset.s; keep(); drawChart(); }; }
     document.getElementById('legend').innerHTML = chartLegendHTML();
@@ -532,7 +532,8 @@ body.so-open .so-pan{display:block} body.so-open{padding-right:250px;box-sizing:
     var ds = getChartSlice(rows.filter(function (r) { return r.d <= m.asof; }), z).map(function (r) { return r.d; }), realN = ds.length;
     DASH.rslButtons(document.getElementById('rsl'), function () { drawRSFull(rows, lay); }, 'chart-width-btn');   /* AP-2026-12-08: the RS layers */
     if (DASH.RSL.hz && ds.length) ds = ds.concat(DASH.rslFuture(ds[ds.length - 1], DASH.RSL.hz));
-    DASH.drawRS(host, m, { W: lay.W, H: lay.H, pad: lay.pad, n: ds.length, barW: ds.length ? (lay.W - lay.pad.l - lay.pad.r) / ds.length : 0, dates: ds, realN: realN });
+    var sec = document.getElementById('s2rs'), above = sec ? host.getBoundingClientRect().top - sec.getBoundingClientRect().top : 120, rsH = Math.max(230, Math.round(window.innerHeight - above - 90));   /* AP-2026-12-08: item 3 fills a screen */
+    DASH.drawRS(host, m, { W: lay.W, H: lay.H, pad: lay.pad, n: ds.length, barW: ds.length ? (lay.W - lay.pad.l - lay.pad.r) / ds.length : 0, dates: ds, realN: realN, rsH: rsH });
   }
   function drawPeers() {
     var px = document.getElementById('peerx'), py = document.getElementById('peery'), fy = (m.H.ss2 || {}).fy ? ' FY' + m.H.ss2.fy : '';
