@@ -172,7 +172,7 @@
       if (pl.sell_criterion_3_level) bits.push(scn(3) + ' at <b>' + pl.sell_criterion_3_level + '</b> (' + pl.pct_fall_to_sell_criterion_3_level + '% below)');
       if (bits.length) document.getElementById('os-hsub').innerHTML += ' &middot; Sell Criteria: ' + bits.join(' &middot; ');
     } else
-    if (rdT != null) document.getElementById('os-hsub').innerHTML += ' &middot; <span class="os-rdh" title="Sell Criterion 5: relative price more than 25% below its 52W high at a month-end" style="color:' + (rdT <= -0.25 ? C.red : 'inherit') + '">relative price <b>' + par(rdT) + '</b> its 52W high' +
+    if (rdT != null && !m.partA) document.getElementById('os-hsub').innerHTML +=   /* AP-2026-12-08: the 52-week-high sell line is Part B's (Speculative Bets); a stock not held is read under Part A */ ' &middot; <span class="os-rdh" title="Sell Criterion 5: relative price more than 25% below its 52W high at a month-end" style="color:' + (rdT <= -0.25 ? C.red : 'inherit') + '">relative price <b>' + par(rdT) + '</b> its 52W high' +
       (c5 && c5.value != null && c5.reading_day ? ' (' + fmtD(c5.reading_day) + ': ' + (c5.value >= 0 ? 'at it' : '(' + Math.round(-c5.value * 100) + '%)') + '; sell line (25%) at a month-end)' : '; sell line (25%) at a month-end') + '</span>';
     if (window.PMS_LIST_WORDS && m.H && window.PMS_LIST_WORDS(m.H.system)) document.getElementById('os-hsub').innerHTML += ' &middot; <b style="color:#1d4f3a">' + window.PMS_LIST_WORDS(m.H.system) + '</b>';   /* AL-2026-12-07 R5 */
     document.getElementById('os-asof').textContent = 'readings as at ' + fmtDY(m.asof) + ' (Fridays read ' + fmtD(m.lastFriday) + '; month-end read ' + fmtD(m.lastME) + ')';
