@@ -157,3 +157,6 @@ table.tbl td.pos.lg { background:rgba(26,127,55,.08); } table.tbl td.neg.lg { ba
 .ctxblock + .ctxblock { margin-top:10px; }
 .ctxblock p { margin:4px 0; }
 @media (max-width:1100px) { .cols { grid-template-columns:1fr; } }
+
+/* AP-2026-12-08: the RS layers buttons (DASH.rslButtons) */
+.rsl-l { font-size:12px; color:#57606a; margin:0 4px 0 10px; }

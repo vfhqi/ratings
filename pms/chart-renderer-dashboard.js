@@ -1,11 +1,11 @@
 /* chart-renderer-dashboard.js: the PMS Per-stock Dashboard's copy of the Master Dashboard's share price chart.
- * Built by scripts/pms_dashboard_renderer_build.py v1.12 on 2026-12-08T09:14:03 from master-dashboard/index.html (md5 fd291110bfd0dc0237116cac6de7ac1d),
- * lines between 'var chartVis={' and 'window.openChart=function(t){', with the changes marked PMS-DASH 1 to 27. DO NOT EDIT BY HAND: rebuild.
+ * Built by scripts/pms_dashboard_renderer_build.py v1.13 on 2026-12-08T09:56:04 from master-dashboard/index.html (md5 fd291110bfd0dc0237116cac6de7ac1d),
+ * lines between 'var chartVis={' and 'window.openChart=function(t){', with the changes marked PMS-DASH 1 to 28. DO NOT EDIT BY HAND: rebuild.
  */
 var CHART_REGISTRY=window.CHART_REGISTRY||{};window.CHART_REGISTRY=CHART_REGISTRY;
 var chartZoom=window.chartZoom||'6M',chartScaleMode=window.chartScaleMode||'lin',chartWidth=50,chartTicker=null,currentTab='pms_dashboard',D=window.D||{universe:[]};
 var chartBandOn=window.chartBandOn||'ma'; /* PMS-DASH 27: 'ma' or 'sc' */
-var chartVis={ma5:false,ma10:false,ma20:true,ma50:true,ma100:true,ma150:true,ma200:true,obv:true,vol:true,vol20:true,vol50:true,volx:true}; /* PMS-DASH 23 */
+var chartVis={ma5:false,ma10:false,ma20:true,ma50:true,ma100:true,ma150:true,ma200:true,obv:true,vol:true,vol20:true,vol50:true,volx:true,rsma:true,rshi:true}; /* PMS-DASH 23, 28 */
 // MD-MA-BAND-2026-11-23 (Richard, 23-Nov-2026: "Add a visual band around the moving averages with a toggle for 4% 5% 6% for all price/MA
 // charts"; his approval of a fourth choice, "Retest band": 4% around the 20-day and 50-day, 5% around the 100, 150 and 200-day, the band his
 // Retest rule counts in). 'off', '0.04', '0.05', '0.06' or 'retest'. Drawn around each moving average shown, in its colour.
@@ -565,6 +565,27 @@ function drawMasterChart(ticker,_sspo){
       var _ty=_up?priceY(chart[j].h)-5:priceY(chart[j].l)+(_zNow==="1M"?13:11);var _tx=xPos(j),_t=_vm.toFixed(1);
       ctx.lineWidth=3;ctx.strokeStyle=bgCol;ctx.strokeText(_t,_tx,_ty);ctx.fillStyle=_volSig(_up,_vm);ctx.fillText(_t,_tx,_ty);}
     ctx.restore();}
+  /* PMS-DASH 28 (8-Dec-2026, Richard 09:32: "add "RS" as prefix, e.g. RS 50, RS 85 ... I want the existing "real" chart but just with this addition ... conditional format these
+     red grey green, but with a subtle overlay of the line colour"; and up to the high: "add the listing currency ... put RS before the RS in the label"): Stock RS at each MA shown,
+     at each month-end, just above the line (rounded to 5), red below 50, grey 50 to 69, green 70 or more, on a pill of the MA's colour; and dotted lines at the 52-week high and two
+     levels between, each with the Stock RS that price would give today. Data: opts.overlay.rsx (scripts/rs_projection.py 1.1). Layers: chartVis.rsma, chartVis.rshi */
+  if(_pov&&_pov.rsx){(function(R){var _ix={},q;for(q=0;q<chart.length;q++)_ix[chart[q].d]=q;
+    var rcol=function(v){return v>=70?'#1a7f37':v>=50?'#57606a':'#cf222e'},r5=function(v){return Math.round(v/5)*5};
+    var cpx=function(v){var c=R.ccy||'';return c==='p'?_fpx(v)+'p':(c==='€'||c==='$'||c==='C$')?c+_fpx(v):c+' '+_fpx(v)};
+    var pill=function(t,x,y,c,tc){ctx.font='bold 10px sans-serif';var w=ctx.measureText(t).width+6,hh=14;ctx.globalAlpha=0.15;ctx.fillStyle=c;ctx.fillRect(x-w/2,y-hh+3,w,hh);ctx.globalAlpha=0.55;ctx.strokeStyle=c;ctx.lineWidth=0.8;ctx.strokeRect(x-w/2+0.4,y-hh+3.4,w-0.8,hh-0.8);ctx.globalAlpha=1;ctx.fillStyle=tc;ctx.textAlign='center';ctx.fillText(t,x,y)};
+    if(vis.rsma!==false&&R.days&&R.ma){ctx.save();ctx.beginPath();ctx.rect(pad.l,pad.t,plotW,plotH);ctx.clip();
+      var _in=[];R.days.forEach(function(d,k){if(d>=chart[0].d&&d<=chart[chart.length-1].d)_in.push(k)});var _sp=plotW/Math.max(1,_in.length),_st=_sp<34?3:_sp<64?2:1;   /* a narrow chart labels every second or third month-end, the latest always */
+      var _lastX=1e9;R.days.slice().reverse().forEach(function(d,kr){var k=R.days.length-1-kr;if(d<chart[0].d||d>chart[chart.length-1].d)return;var _p=_in.indexOf(k);if((_in.length-1-_p)%_st)return;var j=_ix[d];if(j==null){for(q=chart.length-1;q>=0;q--){if(chart[q].d<=d){j=q;break}}}if(j==null)return;if(xPos(j)>_lastX-36)return;_lastX=xPos(j);   /* newest first: a month-end within 36 pixels of a newer stack is left out */
+        var L=[];[20,50,100,150,200].forEach(function(p){if(!vis['ma'+p])return;var v=(R.ma[k]||{})[String(p)],mv=chart[j]['ma'+p];if(v==null||!mv)return;L.push({y:priceY(mv)-5,t:'RS '+r5(v),c:maColors[p],tc:rcol(v)})});
+        L.sort(function(a,b){return a.y-b.y});for(var i=1;i<L.length;i++)if(L[i].y<L[i-1].y+14)L[i].y=L[i-1].y+14;
+        L.forEach(function(o){pill(o.t,Math.min(xPos(j),pad.l+plotW-18),o.y,o.c,o.tc)})});ctx.restore()}
+    if(vis.rshi!==false&&R.hi&&R.hi.length){var cx=pad.l+plotW*0.58,ys=[];
+      var _nar=plotW<420;R.hi.forEach(function(L){if(_nar&&!L.high)return;var y=priceY(L.px),up=false;if(y<pad.t+2){if(!L.high)return;y=pad.t+2;up=true}if(y>pad.t+plotH)return;if(ys.some(function(z){return Math.abs(z-y)<14}))return;ys.push(y);
+        ctx.strokeStyle='#6e7781';ctx.lineWidth=L.high?1.3:1;ctx.globalAlpha=L.high?0.85:0.6;ctx.setLineDash([2,3]);ctx.beginPath();ctx.moveTo(cx,y);ctx.lineTo(pad.l+plotW,y);ctx.stroke();ctx.setLineDash([]);ctx.globalAlpha=1;
+        var t=(up?'▲ ':'')+'RS '+r5(L.rs)+' at '+(L.high?'the 52W high, ':'')+cpx(L.px)+' (+'+Math.round(L.pct*100)+'%)';
+        ctx.font='bold 10.5px sans-serif';var w=ctx.measureText(t).width;if(w>cx-pad.l-8){t=(up?'\u25B2 ':'')+'RS '+r5(L.rs)+' at '+cpx(L.px);w=ctx.measureText(t).width}   /* a narrow chart: the short form, kept inside the plot */
+        var tx=w>cx-pad.l-8?pad.l+w+4:cx-6;ctx.textAlign='right';ctx.fillStyle='rgba(255,255,255,0.88)';ctx.fillRect(tx-2-w,y-9,w+4,13);ctx.fillStyle=rcol(L.rs);ctx.fillText(t,tx,y+2)})}
+  })(_pov.rsx)}
   // Current price label (bold, RHS)
   if(chart.length>0){var lastC=chart[chart.length-1].c;var lcy2=priceY(lastC);ctx.fillStyle=textColBright;ctx.font="bold 13px monospace";ctx.textAlign="left";_mal.push({y:lcy2,c:textColBright,t:_fpx(lastC),f:'bold 13px monospace',p:1})}_drawMal(); /* PMS-DASH 15, 16 */
 
@@ -621,7 +642,8 @@ function chartLegendHTML(){
     {key:"ma200",label:"MA-200D (absolute)",color:"#4a3d9e"} /* PMS-DASH 18 (30-Oct-2026, Richard: "Make sure any reference to the 200D MAs is called either relative or absolute") */,{key:"obv",label:"OBV",color:"#bc8cff"},
     {key:"vol",label:"Volume",color:"rgba(204,180,0,0.6)"},{key:"vol50",label:"Vol 50D MA",color:"#9a6700"},
     {key:"vol20",label:"Vol 20D MA",color:"#0969da"},
-    {key:"volx",label:"Vol \u00f7 50D avg (1M, 3M zooms)",color:"#1a7f37"} /* PMS-DASH 23 */
+    {key:"volx",label:"Vol \u00f7 50D avg (1M, 3M zooms)",color:"#1a7f37"} /* PMS-DASH 23 */,
+    {key:"rsma",label:"RS at MAs",color:"#57606a"},{key:"rshi",label:"RS to the high",color:"#57606a"} /* PMS-DASH 28 */
   ];
   var h="";
   for(var j=0;j<items.length;j++){

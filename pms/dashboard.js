@@ -1013,11 +1013,19 @@
       /* SC12-EST-2026-12-07 (Richard, 7-Dec-2026 05:10 UK: "Estimate where the line would be ... I want this estimated level displayed in stop loss / exit section"):
          the estimated share price at which Stock RS would read below 70 (Sell Criterion 1) and below 50 (Sell Criterion 2), every other stock at today's close;
          solid when the criterion's other half is met today, faint when not; read at month-end */
-      (H.exit_est || []).forEach(function (e) { if (!e.level) return; var by = {}; H.daily.slice(-90).forEach(function (q) { by[q.d] = e.level; });
-        var on = !!e.other_half_met_today, col = e.n === 1 ? '#d4700a' : '#8250df', nm = SC_N[e.n] + ' (estimated)';
-        var why = 'Stock RS below ' + e.stock_rs_below + ' (today ' + e.stock_rs_now + ') at about ' + fp(e.level) + ', ' + e.pct_fall + '% below the last close; with ' + e.other_half + (on ? ': met today' : ': not met today') + '. Estimated at today\'s close of every other stock; read at month-end';
-        lines.push({ label: short ? nm + ' ' + fp(e.level) : fp(e.level) + ': ' + nm + ', ' + why, num: fp(e.level), key: nm + ': ' + why, skey: nm,
-          color: on ? col : lighten(col, 0.55), ink: col, dash: on ? [8, 3] : [2, 4], width: on ? 1.7 : 1.2, byDate: by, labelDy: e.n === 1 ? -5 : 14, sc: true }); });
+      /* AP-2026-12-08 (Richard, 8-Dec-2026 09:32: "is there a way to have the line not be "constant" flat over time, but be calculated each day backwards"): for a stock
+         under Part A, the Weakening stock, weak sector level (the price at which Stock RS reads 70) and the Weak stock, Sell-side downgrades level (Stock RS 50),
+         worked out for every day of the last 13 months from that day's closes of every stock (H.rsx.lv70, lv50, scripts/rs_projection.py 1.1); solid when the
+         criterion's other half is met today. Without H.rsx, the flat estimate of today as before. */
+      var RXL = H.rsx, eBy = {}; (H.exit_est || []).forEach(function (e) { eBy[e.n] = e; });
+      [1, 2].forEach(function (nn) { var e = eBy[nn], ser = RXL && m.partA ? RXL[nn === 1 ? 'lv70' : 'lv50'] : null, by = {}, lvl = null, need = nn === 1 ? 70 : 50;
+        if (ser && RXL.ddays) { RXL.ddays.forEach(function (d, i) { if (ser[i] != null) { by[d] = ser[i]; lvl = ser[i]; } }); }
+        else { if (!e || !e.level) return; H.daily.slice(-90).forEach(function (q) { by[q.d] = e.level; }); lvl = e.level; }
+        if (lvl == null) return;
+        var on = !!(e && e.other_half_met_today), col = nn === 1 ? '#d4700a' : '#8250df', nm = SC_N[nn] + (ser ? ', each day' : ' (estimated)');
+        var why = 'the price at which Stock RS reads ' + need + (e && e.stock_rs_now != null ? ' (today ' + e.stock_rs_now + ')' : '') + ', about ' + fp(lvl) + ' today' + (e && e.other_half ? '; with ' + e.other_half + (on ? ': met today' : ': not met today') : '') + '. Each day from that day\'s closes of every stock; read at month-end';
+        lines.push({ label: short ? nm + ' ' + fp(lvl) : fp(lvl) + ': ' + nm + ', ' + why, num: fp(lvl), key: nm + ': ' + why, skey: nm,
+          color: on ? col : lighten(col, 0.55), ink: col, dash: on ? [8, 3] : [2, 4], width: on ? 1.7 : 1.2, byDate: by, labelDy: nn === 1 ? -5 : 14, sc: true }); });
       var bt = {}; H.daily.forEach(function (q) { if (q.trig) bt[q.d] = q.trig; });
       var lastT = H.daily[H.daily.length - 1].trig;
       if (!(H.system && H.system.category === 'Core Investment'))   /* SC12-EST-2026-12-07: old Sell Criterion 5 (52-week high) is removed for a Core Investment (Part A rule 26) */
@@ -1078,7 +1086,8 @@
         : (/to Speculative Bet/.test(e.label) ? 'to Speculative Bet ' : 'to Core ') + fmtD(e.d); };
     var marks = (H.events && H.events.length) ? evGroup(H.events).map(function (e) { return { d: e.d, label: short ? evShort(e) : e.label, color: (e.kind === 'entry' || e.kind === 'add') ? trCol(e.tranche) : EVC[e.kind] || '#8250df', kind: e.kind }; })
       : m.tranches.map(function (tr, i) { return { d: tr.entry_date, label: 'tranche ' + tr.tranche_number + ', ' + fmtD(tr.entry_date), color: trCol(tr.tranche_number), row: i }; });
-    return { lines: lines, marks: marks, keys: keys };
+    var RXo = H.rsx;   /* AP-2026-12-08: Stock RS at each MA each month-end and up to the 52-week high (PMS-DASH 28 draws them) */
+    return { lines: lines, marks: marks, keys: keys, rsx: RXo ? { days: RXo.days, ma: RXo.ma_rs, hi: RXo.hi, ccy: RXo.ccy } : null };
   }
   /* PMSD-KEY-2026-11-18 (Richard, 17-Nov-2026: "Move the "9.70 below the..." onto the y-axis and expand the charts to take up the white space on RHS"): each
      level's number sits on the price scale in its line's colour (chart-renderer-dashboard.js PMS-DASH 24) and its words here, under the chart, highest
@@ -1667,8 +1676,10 @@
     var svg = el('svg', { width: W, height: Htot, viewBox: '0 0 ' + W + ' ' + Htot, style: 'display:block;max-width:100%;font-family:Segoe UI,system-ui,sans-serif' }, host);
     var y = function (v) { return top + h - v / 99 * h; };
     tdGrid(svg, F, top, h);
-    if (!m.partA) el('rect', { x: pad.l, y: y(30), width: W - pad.l - pad.r, height: top + h - y(30), fill: 'rgba(207,34,46,0.06)' }, svg);
-    [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 99].forEach(function (v) { el('line', { x1: pad.l, x2: W - pad.r, y1: y(v), y2: y(v), stroke: C.grid }, svg); var lc = v === 70 ? C.stock : v === 50 ? C.sector : v === 30 ? C.industry : C.ink3; txt(svg, pad.l - 6, y(v) + 4, String(v), { 'text-anchor': 'end', 'font-size': 10.5, fill: lc, 'font-weight': lc === C.ink3 ? 400 : 700 }); });
+    var RX = (m.H && m.H.rsx) || null, n0 = layout.realN != null ? layout.realN - 1 : n - 1;   /* AP-2026-12-08: the RS layers */
+    rslBands(svg, pad.l, W - pad.r, y);
+    if (!m.partA && !RSL.qb) el('rect', { x: pad.l, y: y(30), width: W - pad.l - pad.r, height: top + h - y(30), fill: 'rgba(207,34,46,0.06)' }, svg);
+    [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 99].forEach(function (v) { el('line', { x1: pad.l, x2: W - pad.r, y1: y(v), y2: y(v), stroke: C.grid }, svg); var lc = v === 70 ? C.stock : v === 50 ? C.sector : v === 30 ? C.industry : C.ink3; txt(svg, pad.l - 6, y(v) + 4, String(v), { 'text-anchor': 'end', 'font-size': 10.5, fill: lc, 'font-weight': lc === C.ink3 ? 400 : 700 }); if (F.wide || RSL.hz) txt(svg, W - pad.r + 6, y(v) + 4, String(v), { 'font-size': 10.5, fill: lc, 'font-weight': lc === C.ink3 ? 400 : 700 }); });   /* AP-2026-12-08: the same numbers on the right */
     [[70, C.stock], [50, C.sector]].concat(m.partA ? [] : [[30, C.industry]]).forEach(function (a) { el('line', { x1: pad.l, x2: W - pad.r, y1: y(a[0]), y2: y(a[0]), stroke: a[1], 'stroke-width': 1.1, 'stroke-dasharray': '5 3', opacity: 0.8 }, svg); });
     var ser = [['s', C.stock, 'Stock RS'], ['sec', C.sector, 'Sector RS'], ['ind', C.industry, 'Industry RS']], ends = [];
     ser.forEach(function (s) {
@@ -1678,8 +1689,9 @@
       var L = null; for (var k = P.length - 1; k >= 0; k--) if (P[k].q[s[0]] != null) { L = P[k]; break; }
       if (L) ends.push({ y: y(L.q[s[0]]) + 4, t: s[2] + ' ' + L.q[s[0]] + ' (' + fmtD(L.q.d) + ')', n: String(L.q[s[0]]), c: s[1] });
     });
+    rslMoves(svg, RX, P, xi, y, top, 9.5); rslProj(svg, RX, P, n0, xi, y, top, h, W - pad.r);   /* AP-2026-12-08 */
     el('line', { x1: pad.l, x2: W - pad.r, y1: top + h, y2: top + h, stroke: C.border }, svg);
-    tdEnds(svg, F, ends, top, h);
+    if (!RSL.hz) tdEnds(svg, F, ends, top, h);
     tdTranches(svg, F, m, top, top + h, 22);
     tdLabels(svg, F, top + h + 14);
     if (!P.length) txt(svg, (pad.l + W - pad.r) / 2, top + h / 2, 'No RS readings are stored for these dates.', { 'text-anchor': 'middle', fill: C.ink3, 'font-size': 12 });
@@ -2360,7 +2372,52 @@
     stack(cell, { d0: ds[0], d1: ds[ds.length - 1], width: W, left: 52, right: 290, markers: [], panels: [{ h: Hh, labelEdge: true, labelGap: 11.5, labelSize: 9.5, series: series, yDomain: [lo - pd, hi + pd], yFmt: function (v) { return Math.round(v); } }] });
   }
 
-  window.DASH = { C: C, marketRender: marketRender, snakeRender: snakeRender, ratingsRender: ratingsRender, nubRender: nubRender, ssRender: ssRender, pressureSentence: pressureSentence, niceTicks: niceTicks, stack: stack, ladder: ladder, slCharts: slCharts, slKey: slKey, model: model, oneLine: oneLine, stateWords: stateWords, renderHeader: renderHeader, renderFund: renderFund, overlayFor: overlayFor, overlayKey: overlayKey, trCol: trCol, monthPts: monthPts, mvLabels: mvLabels, drawVolume: drawVolume, rangePane: rangePane, udPane: udPane, VAW: VAW, VAVIS: VAVIS, vaToggle: vaToggle, drawRS: drawRS, drawRelMA: drawRelMA, lookAhead: lookAhead, aheadWords: aheadWords, aheadPill: aheadPill, aheadAddWords: aheadAddWords, orderLine: orderLine, writtenBefore: writtenBefore, setMech: setMech, volumeKey: volumeKey, rsKey: rsKey,
+  /* AP-2026-12-08 (Richard, 8-Dec-2026 09:32 UK; requests #3 and #4 of 08:19, mock-up approved "Implement it"): three toggle-able layers on item 3, on both views.
+     (1) Moves vs market: above each month-end dot, that month's price move against the index (the stock's; the sector's middle company's; the industry's
+     average), red, grey or green by the move, on a pill of the line's own colour. (2) Quintiles: five bands, 80-100 to 0-20, in the valuation chart's
+     colours a little fainter. (3) Base case 3M or 6M: the three lines with every price in the universe and the index held flat, as old months leave the
+     12-month window. Data: H.rsx (scripts/rs_projection.py 1.1, attached by pms_dashboard_extract.py). Settings kept in this browser. */
+  var RSL = { mv: true, qb: true, hz: 0 };
+  try { var _rsl = JSON.parse(localStorage.getItem('pmsRsLayers') || 'null'); if (_rsl) { if (typeof _rsl.mv === 'boolean') RSL.mv = _rsl.mv; if (typeof _rsl.qb === 'boolean') RSL.qb = _rsl.qb; if ([0, 63, 126].indexOf(_rsl.hz) >= 0) RSL.hz = _rsl.hz; } } catch (e) { /* defaults */ }
+  var QZ = [[80, 99, '#5fbf6f', 0.34], [60, 80, '#a8dba0', 0.36], [40, 60, '#fbf1b8', 0.42], [20, 40, '#f7cf9a', 0.40], [0, 20, '#f2a4a4', 0.38]];
+  function rslButtons(host, redraw, cls) {
+    if (!host) return; var b = function (k, on, t) { return '<button type="button" class="' + cls + (on ? ' active on' : '') + '" data-rsl="' + k + '">' + t + '</button>'; };
+    host.innerHTML = b('mv', RSL.mv, 'Moves vs market') + b('qb', RSL.qb, 'Quintiles') + '<span class="rsl-l">Base case</span>' + b('h0', RSL.hz === 0, 'Off') + b('h63', RSL.hz === 63, '3M') + b('h126', RSL.hz === 126, '6M');
+    host.onclick = function (e) { var t = e.target.closest('button'); if (!t) return; var k = t.dataset.rsl; if (k === 'mv') RSL.mv = !RSL.mv; else if (k === 'qb') RSL.qb = !RSL.qb; else RSL.hz = +k.slice(1);
+      try { localStorage.setItem('pmsRsLayers', JSON.stringify(RSL)); } catch (er) { /* not kept */ } redraw(); };
+  }
+  function rslFuture(last, n) { var out = [], d = D(last); while (out.length < n) { d = new Date(d.getTime() + 864e5); var g = d.getUTCDay(); if (g > 0 && g < 6) out.push(d.toISOString().slice(0, 10)); } return out; }
+  function rslBands(svg, x0, x1, y) { if (!RSL.qb) return; QZ.forEach(function (q) { el('rect', { x: x0, y: y(q[1]), width: Math.max(0, x1 - x0), height: Math.max(0, y(q[0]) - y(q[1])), fill: q[2], 'fill-opacity': q[3] }, svg); }); }
+  function rslMoveCol(v) { var a = Math.min(1, Math.abs(v) / 0.08); if (Math.abs(v) < 0.015) return '#6e7781'; return v > 0 ? (a > 0.5 ? '#116329' : '#1a7f37') : (a > 0.5 ? '#a40e26' : '#cf222e'); }
+  function rslPct(v) { var r = Math.round(v * 100); return r > 0 ? '+' + r + '%' : r < 0 ? '(' + (-r) + '%)' : '0%'; }
+  /* P: the chart's points [{i, q}], q.k 'me' for a month-end; xi, y: the pane's scales; top: the pane's top edge */
+  function rslMoves(svg, rsx, P, xi, y, top, fs) {
+    if (!RSL.mv || !rsx || !rsx.moves) return; fs = fs || 9; var days = rsx.days || [], idx = {};
+    days.slice(0, -1).forEach(function (d, i) { idx[d.slice(0, 7)] = i; });
+    var ser = [['s', 'stock', C.stock], ['sec', 'sector', C.sector], ['ind', 'industry', C.industry]];
+    P.forEach(function (o) { if (o.q.k !== 'me') return; var i = idx[o.q.d.slice(0, 7)]; if (i == null) return; var L = [];
+      ser.forEach(function (s) { var v = (rsx.moves[s[1]] || [])[i], r = o.q[s[0]]; if (v == null || r == null) return; L.push({ y: y(r) - 7, v: v, c: s[2] }); });
+      L.sort(function (a, b) { return a.y - b.y; }); for (var j = L.length - 2; j >= 0; j--) if (L[j].y > L[j + 1].y - (fs + 4)) L[j].y = L[j + 1].y - (fs + 4);
+      var sh = 0; if (L.length && L[0].y - fs < top) sh = top - (L[0].y - fs); L.forEach(function (q) { q.y += sh; });
+      L.forEach(function (q) { var t = rslPct(q.v), w = t.length * fs * 0.56 + 6, x = xi(o.i);
+        el('rect', { x: x - w / 2, y: q.y - fs + 0.5, width: w, height: fs + 3, rx: 3, fill: q.c, 'fill-opacity': 0.13, stroke: q.c, 'stroke-opacity': 0.45, 'stroke-width': 0.8 }, svg);
+        txt(svg, x, q.y + 1, t, { 'text-anchor': 'middle', 'font-size': fs, 'font-weight': 700, fill: rslMoveCol(q.v) }); }); });
+  }
+  /* the base case from the last real point (index n0) forward; x1: the plot's right edge */
+  function rslProj(svg, rsx, P, n0, xi, y, top, h, x1) {
+    if (!RSL.hz || !rsx || !rsx.proj) return; var offs = rsx.proj_offsets || [], xs = xi(n0);
+    el('rect', { x: xs, y: top, width: Math.max(0, x1 - xs), height: h, fill: 'rgba(31,35,40,0.035)' }, svg);
+    txt(svg, xs + 4, top + h - 5, 'base case: every price flat', { 'font-size': 9.5, fill: '#6e7781', halo: true });
+    var last = null; for (var k = P.length - 1; k >= 0; k--) if (P[k].q.k === 'o' || k === P.length - 1) { last = P[k]; break; }
+    var ser = [['s', 'stock', C.stock], ['sec', 'sector', C.sector], ['ind', 'industry', C.industry]], ends = [];
+    ser.forEach(function (s) { var v0 = last ? last.q[s[0]] : null; if (v0 == null) return; var d = 'M' + xs.toFixed(1) + ',' + y(v0).toFixed(1), lv = null, lx = null;
+      offs.forEach(function (f, i) { var v = (rsx.proj[s[1]] || [])[i]; if (f > RSL.hz || v == null) return; lx = xi(n0 + f); lv = v; d += 'L' + lx.toFixed(1) + ',' + y(v).toFixed(1); });
+      el('path', { d: d, fill: 'none', stroke: s[2], 'stroke-width': 1.6, 'stroke-dasharray': '5 4', opacity: 0.9 }, svg);
+      if (lv != null) { el('circle', { cx: lx, cy: y(lv), r: 2.6, fill: s[2] }, svg); ends.push({ x: lx, y: y(lv), t: String(lv), c: s[2] }); } });
+    ends.sort(function (a, b) { return a.y - b.y; }); for (var e = 1; e < ends.length; e++) if (ends[e].y - ends[e - 1].y < 11) ends[e].y = ends[e - 1].y + 11;
+    ends.forEach(function (q) { txt(svg, q.x - 5, q.y + 3.5, q.t, { 'text-anchor': 'end', 'font-size': 10, 'font-weight': 700, fill: q.c, halo: true }); });
+  }
+  window.DASH = { RSL: RSL, rslButtons: rslButtons, rslFuture: rslFuture, rslBands: rslBands, rslMoves: rslMoves, rslProj: rslProj, C: C, marketRender: marketRender, snakeRender: snakeRender, ratingsRender: ratingsRender, nubRender: nubRender, ssRender: ssRender, pressureSentence: pressureSentence, niceTicks: niceTicks, stack: stack, ladder: ladder, slCharts: slCharts, slKey: slKey, model: model, oneLine: oneLine, stateWords: stateWords, renderHeader: renderHeader, renderFund: renderFund, overlayFor: overlayFor, overlayKey: overlayKey, trCol: trCol, monthPts: monthPts, mvLabels: mvLabels, drawVolume: drawVolume, rangePane: rangePane, udPane: udPane, VAW: VAW, VAVIS: VAVIS, vaToggle: vaToggle, drawRS: drawRS, drawRelMA: drawRelMA, lookAhead: lookAhead, aheadWords: aheadWords, aheadPill: aheadPill, aheadAddWords: aheadAddWords, orderLine: orderLine, writtenBefore: writtenBefore, setMech: setMech, volumeKey: volumeKey, rsKey: rsKey,
     rsPanel: rsPanel, relPanel: relPanel, statusPanel: statusPanel, ssPanels: ssPanels, ssLegend: ssLegend, ssTable: ssTable, valChart: valChart, valLine: valLine, pctNow: pctNow, peersPicture: peersPicture, peersTable: peersTable, peersKey: peersKey, ladderKey: ladderKey, insightsRender: insightsRender, addsRender: addsRender,
     renderRatings: renderRatings, renderContext: renderContext, renderJudgement: renderJudgement, renderPlaceholders: renderPlaceholders, renderExperiment: renderExperiment, overlay: overlay, CRIT_WORDS: CRIT_WORDS, addDays: addDays, ordinal: ordinal };
 })();

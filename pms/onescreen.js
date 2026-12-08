@@ -136,7 +136,7 @@
   var KEY = 'pmsOneScreenSettings';
   function restore() { try { var o = JSON.parse(localStorage.getItem(KEY) || 'null'); if (!o) return; for (var k in st) if (k !== 'estL' && typeof o[k] === 'string') st[k] = o[k];   /* the estimates layout is fixed: three stacked (Richard, 6-Nov 15:41) */
     if (typeof o.spz === 'string') chartZoom = o.spz; if (o.scale === 'lin' || o.scale === 'log') chartScaleMode = o.scale; if (typeof o.band === 'string' && typeof chartBand !== 'undefined') chartBand = o.band; if ((o.bandOn === 'ma' || o.bandOn === 'sc') && typeof chartBandOn !== 'undefined') chartBandOn = o.bandOn; if ((o.bandSide === 'both' || o.bandSide === 'below') && typeof chartBandSide !== 'undefined') chartBandSide = o.bandSide; if (o.mas) for (var mk in o.mas) chartVis[mk] = !!o.mas[mk]; } catch (e) { /* none kept */ } }   /* run at start: holding.html sets its own defaults after this file loads */
-  function save() { try { var o = {}; for (var k in st) o[k] = st[k]; o.spz = chartZoom; o.scale = chartScaleMode; if (typeof chartBand !== 'undefined') o.band = chartBand; if (typeof chartBandOn !== 'undefined') o.bandOn = chartBandOn; if (typeof chartBandSide !== 'undefined') o.bandSide = chartBandSide; o.mas = {}; ['ma5', 'ma10', 'ma20', 'ma50', 'ma100', 'ma150', 'ma200', 'volx'].forEach(function (k) { o.mas[k] = !!chartVis[k]; });   /* VOLX-ONESCREEN-2026-11-15: + volx */ localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) { /* not kept: fine */ } }
+  function save() { try { var o = {}; for (var k in st) o[k] = st[k]; o.spz = chartZoom; o.scale = chartScaleMode; if (typeof chartBand !== 'undefined') o.band = chartBand; if (typeof chartBandOn !== 'undefined') o.bandOn = chartBandOn; if (typeof chartBandSide !== 'undefined') o.bandSide = chartBandSide; o.mas = {}; ['ma5', 'ma10', 'ma20', 'ma50', 'ma100', 'ma150', 'ma200', 'volx', 'rsma', 'rshi'].forEach(function (k) { o.mas[k] = (k === 'rsma' || k === 'rshi') ? chartVis[k] !== false : !!chartVis[k]; });   /* VOLX-ONESCREEN-2026-11-15: + volx */ localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) { /* not kept: fine */ } }
   /* PMSD-WINDOWS-2026-11-18 (Richard, 18-Nov-2026: "Add a 1M, 3M, 6M and 12M toggle option for 2. Volume, volatility and closes in the day's range and 5. SS upgrade breadth:
      EPS, revenue, PT, Buys and 4. SS estimate upgrades: EPS, revenue, PT"): the same four buttons on all three panels, in that order, named as he wrote them. Panels 4
      and 5 keep every weekday from 1-May-2026 and the month-ends before it, so 12M shows month-end readings until May and daily readings after */
@@ -213,6 +213,7 @@
       /* VOLX-ONESCREEN-2026-11-15 (Richard, 13-Nov-2026 Message 1: "Add a toggle that shows ... volume vs. 20D average ... to 1DP"; his Question 5 answer: "Only for
          1M and 3M zooms"; the 50-day average, clearly labelled, 13-Nov 16:44): the same switch as the Full page view's Layers row, on this view too */
       + '<span class="lb">Volume</span><button class="ma' + (chartVis.volx !== false ? ' on' : '') + '" data-k="volx" title="Each day\'s volume divided by its 50-day average, written above an up day and below a down day, at the 1M and 3M zooms; green is positive (an up day on high volume, or a down day on low volume), red negative (an up day on low volume, or a down day on high volume), grey near the average" style="color:#1a7f37;border-color:' + (chartVis.volx !== false ? '#1a7f37' : 'transparent') + '">Vol \u00f7 50D avg</button>';
+    document.getElementById('os-legend').innerHTML += '<span class="lb">RS</span>' + [['rsma', 'at MAs'], ['rshi', 'to high']].map(function (a) { var on = chartVis[a[0]] !== false; return '<button class="ma' + (on ? ' on' : '') + '" data-k="' + a[0] + '" style="color:#57606a;border-color:' + (on ? '#57606a' : 'transparent') + '">' + a[1] + '</button>'; }).join('');   /* AP-2026-12-08: PMS-DASH 28's two layers */
     document.getElementById('os-legend').onclick = function (e) { var b = e.target.closest('button'); if (!b) return; chartVis[b.dataset.k] = !chartVis[b.dataset.k]; drawSP(); };
     window.toggleChartLayer = function (layer) { chartVis[layer] = !chartVis[layer]; drawSP(); };
     chartTicker = m.t;
@@ -238,6 +239,10 @@
     var host = document.getElementById('os-rsc'); host.innerHTML = '';
     if (!chartRows || !chartRows.length) return;
     var lay = { dates: getChartSlice(chartRows.filter(function (r) { return r.d <= m.asof; }), st.rsz).map(function (r) { return r.d; }) }; if (!lay.dates.length) return;
+    /* AP-2026-12-08 (Richard 8-Dec 09:32): the RS layers (DASH.RSL): buttons on their own row; the base case extends the time axis */
+    DASH.rslButtons(document.getElementById('os-rsl'), drawRS, ''); var RX = (m.H && m.H.rsx) || null, n0 = lay.dates.length - 1;
+    if (DASH.RSL.hz) lay.dates = lay.dates.concat(DASH.rslFuture(lay.dates[n0], DASH.RSL.hz));
+    var k30 = document.querySelector('#os .rskey1 span:last-child'); if (k30) k30.style.display = m.partA ? 'none' : '';
     var sz = sizeOf(host), W = sz.w, Hh = sz.h, pad = { l: 26, r: 24 }, n = lay.dates.length, bw = (W - pad.l - pad.r) / n;
     var xi = function (i) { return pad.l + i * bw + bw / 2; };
     var pts = m.rs.filter(function (q) { return q.k === 'fr' || q.k === 'me' || q.k === 'o'; });
@@ -250,9 +255,10 @@
     var ds = lay.dates.map(D), wkI = 0, ws = 0, monF = function (i) { if (!i) return true; return ds[i].getUTCDay() < ds[i - 1].getUTCDay() || (ds[i] - ds[i - 1]) / 864e5 >= 7; }, msF = function (i) { return i > 0 && ds[i].getUTCMonth() !== ds[i - 1].getUTCMonth(); };
     for (var i = 0; i <= n; i++) { if (i === n || (i > 0 && monF(i))) { if (wkI % 2 === 1) el('rect', { x: pad.l + ws * bw, y: top, width: (i - ws) * bw, height: h, fill: 'rgba(31,35,40,0.035)' }, svg); wkI++; ws = i; } }
     for (var j = 1; j < n; j++) { if (!msF(j)) continue; var mo = ds[j].getUTCMonth(); el('line', { x1: pad.l + j * bw, x2: pad.l + j * bw, y1: top, y2: top + h, stroke: mo === 0 ? 'rgba(31,35,40,0.55)' : mo % 3 === 0 ? 'rgba(31,35,40,0.36)' : 'rgba(31,35,40,0.22)', 'stroke-width': mo === 0 ? 1.8 : mo % 3 === 0 ? 1.4 : 1 }, svg); }
-    el('rect', { x: pad.l, y: y(30), width: W - pad.l - pad.r, height: top + h - y(30), fill: 'rgba(207,34,46,0.06)' }, svg);
-    [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 99].forEach(function (v) { if (h < 200 && [10, 20, 40, 60, 80].indexOf(v) >= 0) return; el('line', { x1: pad.l, x2: W - pad.r, y1: y(v), y2: y(v), stroke: C.grid }, svg); var lc = v === 70 ? C.stock : v === 50 ? C.sector : v === 30 ? C.industry : C.ink3; txt(svg, pad.l - 4, y(v) + 3.5, String(v), { 'text-anchor': 'end', 'font-size': 9.5, fill: lc, 'font-weight': [70, 50, 30].indexOf(v) >= 0 ? 700 : 400 }); txt(svg, W - pad.r + 4, y(v) + 3.5, String(v), { 'font-size': 9.5, fill: lc, 'font-weight': [70, 50, 30].indexOf(v) >= 0 ? 700 : 400 }); });
-    [[70, C.stock], [50, C.sector], [30, C.industry]].forEach(function (a) { el('line', { x1: pad.l, x2: W - pad.r, y1: y(a[0]), y2: y(a[0]), stroke: a[1], 'stroke-width': 1.1, 'stroke-dasharray': '5 3', opacity: 0.8 }, svg); });
+    DASH.rslBands(svg, pad.l, W - pad.r, y);
+    if (!m.partA && !DASH.RSL.qb) el('rect', { x: pad.l, y: y(30), width: W - pad.l - pad.r, height: top + h - y(30), fill: 'rgba(207,34,46,0.06)' }, svg);   /* AP-2026-12-08: the Industry RS 30 zone is Part B's (Speculative Bets) */
+    [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 99].forEach(function (v) { if (h < 110 && [10, 30, 60, 80].indexOf(v) >= 0) return;   /* AP-2026-12-08: every decile, both sides, unless the pane is very short */ el('line', { x1: pad.l, x2: W - pad.r, y1: y(v), y2: y(v), stroke: C.grid }, svg); var lc = v === 70 ? C.stock : v === 50 ? C.sector : v === 30 ? C.industry : C.ink3; txt(svg, pad.l - 4, y(v) + 3.5, String(v), { 'text-anchor': 'end', 'font-size': 9.5, fill: lc, 'font-weight': [70, 50, 30].indexOf(v) >= 0 ? 700 : 400 }); txt(svg, W - pad.r + 4, y(v) + 3.5, String(v), { 'font-size': 9.5, fill: lc, 'font-weight': [70, 50, 30].indexOf(v) >= 0 ? 700 : 400 }); });
+    [[70, C.stock], [50, C.sector]].concat(m.partA ? [] : [[30, C.industry]]).forEach(function (a) { el('line', { x1: pad.l, x2: W - pad.r, y1: y(a[0]), y2: y(a[0]), stroke: a[1], 'stroke-width': 1.1, 'stroke-dasharray': '5 3', opacity: 0.8 }, svg); });
     var ends = [];
     [['s', C.stock, 'Stock RS'], ['sec', C.sector, 'Sector RS'], ['ind', C.industry, 'Industry RS']].forEach(function (s) {
       var dp = ''; P.forEach(function (o) { var v = o.q[s[0]]; if (v == null) return; dp += (dp ? 'L' : 'M') + xi(o.i).toFixed(1) + ',' + y(v).toFixed(1); });
@@ -261,6 +267,7 @@
       var Lq = null; for (var k = P.length - 1; k >= 0; k--) if (P[k].q[s[0]] != null) { Lq = P[k]; break; }
       if (Lq) ends.push({ y: y(Lq.q[s[0]]) - 5, x: xi(Lq.i), t: s[2] + ' ' + Lq.q[s[0]], c: s[1] });
     });
+    DASH.rslMoves(svg, RX, P, xi, y, top, W < 460 ? 8 : 9); DASH.rslProj(svg, RX, P, n0, xi, y, top, h, W - pad.r);   /* AP-2026-12-08 */
     ends.sort(function (a, b) { return a.y - b.y; }); for (var e = 1; e < ends.length; e++) if (ends[e].y - ends[e - 1].y < 12) ends[e].y = ends[e - 1].y + 12;
     ends.forEach(function (q) { txt(svg, q.x - 4, Math.max(top + 9, q.y), q.t, { fill: q.c, 'font-size': 10, 'font-weight': 700, 'text-anchor': 'end', halo: true }); });
     el('line', { x1: pad.l, x2: W - pad.r, y1: top + h, y2: top + h, stroke: C.border }, svg);

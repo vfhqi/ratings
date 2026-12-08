@@ -101,7 +101,7 @@ body.so-open .so-pan{display:block} body.so-open{padding-right:250px;box-sizing:
     <div class="pnl" id="os-p3">
       <div class="ph"><b>3. RS: Stock RS, Sector RS and Industry RS</b><span class="sp"></span><span class="tg" id="os-tg3"></span></div>
       <div class="pb" style="display:flex;flex-direction:column">
-        <div class="rskey1"><span><i style="border-color:#0969da"></i>Stock RS</span><span><i style="border-color:#bf3989"></i>Sector RS</span><span><i style="border-color:#1a7f37"></i>Industry RS</span><span><i class="d" style="border-color:#0969da"></i>70</span><span><i class="d" style="border-color:#bf3989"></i>50</span><span><i class="d" style="border-color:#1a7f37"></i>30, shaded below</span><span style="color:#8b949e">the lines the Sell Criteria read</span></div>
+        <div class="rskey1"><span><i style="border-color:#0969da"></i>Stock RS</span><span><i style="border-color:#bf3989"></i>Sector RS</span><span><i style="border-color:#1a7f37"></i>Industry RS</span><span><i class="d" style="border-color:#0969da"></i>70</span><span><i class="d" style="border-color:#bf3989"></i>50</span><span><i class="d" style="border-color:#1a7f37"></i>30, shaded below</span></div><div class="tg rslrow" id="os-rsl"><span style="color:#8b949e">the lines the Sell Criteria read</span></div>
         <div style="flex:1 1 auto;min-height:0;position:relative" id="os-rsc"></div>
       </div>
     </div>
@@ -158,7 +158,7 @@ body.so-open .so-pan{display:block} body.so-open{padding-right:250px;box-sizing:
 
   <div class="sec" id="s2rs">
     <h2><span>3. RS: Stock RS, Sector RS and Industry RS</span><span class="mut">each Friday and the latest day; dots at the month-ends; its own timeframe</span></h2>
-    <div class="ctrl"><span class="mut">Zoom, its own (not linked to item 1)</span><span class="grp" id="rszooms"></span></div>
+    <div class="ctrl"><span class="mut">Zoom, its own (not linked to item 1)</span><span class="grp" id="rszooms"></span><span class="mut">Layers</span><span class="grp" id="rsl"></span></div>
     <div class="ladkey vkey" id="rskey"></div>
     <div class="xs"><div id="rsc"></div></div>
   </div>
@@ -529,8 +529,10 @@ body.so-open .so-pan{display:block} body.so-open{padding-right:250px;box-sizing:
     g.onclick = function (e) { var b = e.target.closest('button'); if (!b) return; if (OS && OS.rsz) OS.rsz(b.dataset.z); drawRSFull(rows, lay); };
     var host = document.getElementById('rsc');
     if (!lay || !rows || !rows.length) { host.innerHTML = ''; return; }
-    var ds = getChartSlice(rows.filter(function (r) { return r.d <= m.asof; }), z).map(function (r) { return r.d; });
-    DASH.drawRS(host, m, { W: lay.W, H: lay.H, pad: lay.pad, n: ds.length, barW: ds.length ? (lay.W - lay.pad.l - lay.pad.r) / ds.length : 0, dates: ds });
+    var ds = getChartSlice(rows.filter(function (r) { return r.d <= m.asof; }), z).map(function (r) { return r.d; }), realN = ds.length;
+    DASH.rslButtons(document.getElementById('rsl'), function () { drawRSFull(rows, lay); }, 'chart-width-btn');   /* AP-2026-12-08: the RS layers */
+    if (DASH.RSL.hz && ds.length) ds = ds.concat(DASH.rslFuture(ds[ds.length - 1], DASH.RSL.hz));
+    DASH.drawRS(host, m, { W: lay.W, H: lay.H, pad: lay.pad, n: ds.length, barW: ds.length ? (lay.W - lay.pad.l - lay.pad.r) / ds.length : 0, dates: ds, realN: realN });
   }
   function drawPeers() {
     var px = document.getElementById('peerx'), py = document.getElementById('peery'), fy = (m.H.ss2 || {}).fy ? ' FY' + m.H.ss2.fy : '';

@@ -194,3 +194,7 @@
   #os #phbar .ph-panel { flex:0 1 220px; order:0; }
   #os #phbar button { height:32px; }
 }
+
+/* AP-2026-12-08: the RS layers row under item 3's key (DASH.rslButtons) */
+#os .rslrow { display:flex; flex-wrap:wrap; align-items:center; gap:3px; padding:1px 6px 2px; }
+#os .rslrow .rsl-l { font-size:10px; color:#57606a; margin:0 1px 0 6px; }
