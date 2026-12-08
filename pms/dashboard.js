@@ -1028,7 +1028,7 @@
         /* AP-KEY-2026-12-08 (Richard, 8-Dec-2026 13:00: "just write the name of the criteria (in bold ...) + reword ... Remove the "above XXX today""): the name in bold, then what the line means and the other half, in plain words */
         var oh = nn === 1 ? 'Sector RS under 50' : 'negative Sales or Price Target Sell-side Upgrade Breadth', ohOn = e ? on : null;
         if (!e && nn === 1 && m.rs && m.rs.length) { var lsr = null; m.rs.forEach(function (q) { if (q.sec != null) lsr = q.sec; }); if (lsr != null) ohOn = lsr < 50; }   /* a stock not held: Sector RS from its own RS readings */
-        var why = 'below this line, Stock RS is under ' + need + '. Also needs ' + oh + (ohOn == null ? '' : ohOn ? ': met today' : ': not met today') + '. Checked at month-end';
+        var why = 'Stock RS under ' + need + '. Also needs ' + oh + (ohOn ? ': met today' : '') + '. Checked at month-end';   /* AP-KEY-2026-12-08 16:33 (Richard: remove "below this line" and "not met today") */
         lines.push({ label: short ? nm + ' ' + fp(lvl) : fp(lvl) + ': ' + nm + ', ' + why, num: fp(lvl), key: why, nm: nm, ord: nn, skey: nm,
           color: on ? col : lighten(col, 0.55), ink: col, dash: on ? [8, 3] : [2, 4], width: on ? 1.7 : 1.2, byDate: by, labelDy: nn === 1 ? -5 : 14, sc: true }); });
       var bt = {}; H.daily.forEach(function (q) { if (q.trig) bt[q.d] = q.trig; });

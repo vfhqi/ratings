@@ -13,12 +13,12 @@
   },
   "CVSG-GB": {
    "file": "CVSG-GB.json",
-   "bytes": 632142,
+   "bytes": 632150,
    "warnings": []
   },
   "FEVR-GB": {
    "file": "FEVR-GB.json",
-   "bytes": 631140,
+   "bytes": 631118,
    "warnings": []
   },
   "HTWS-GB": {
@@ -50,7 +50,7 @@
   },
   "SDIP.B-SE": {
    "file": "SDIP_B-SE.json",
-   "bytes": 568654,
+   "bytes": 568653,
    "warnings": []
   },
   "DIE-BE": {
@@ -82,5 +82,5 @@
   "EKTA.B-SE: sell-side eps: not joined: the daily file's value a month earlier (4.3327) differs from the 2026-08-31 month-end (4.4044) by -1.6%, so the two are on different bases",
   "EKTA.B-SE: sell-side tp: not joined: the daily file's value a month earlier (57.6063) differs from the 2026-08-31 month-end (58.5133) by -1.6%, so the two are on different bases"
  ],
- "seconds": 127.8
+ "seconds": 350.0
 }
