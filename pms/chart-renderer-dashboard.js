@@ -1,5 +1,5 @@
 /* chart-renderer-dashboard.js: the PMS Per-stock Dashboard's copy of the Master Dashboard's share price chart.
- * Built by scripts/pms_dashboard_renderer_build.py v1.15 on 2026-12-08T12:06:08 from master-dashboard/index.html (md5 fd291110bfd0dc0237116cac6de7ac1d),
+ * Built by scripts/pms_dashboard_renderer_build.py v1.16 on 2026-12-08T12:26:04 from master-dashboard/index.html (md5 fd291110bfd0dc0237116cac6de7ac1d),
  * lines between 'var chartVis={' and 'window.openChart=function(t){', with the changes marked PMS-DASH 1 to 28. DO NOT EDIT BY HAND: rebuild.
  */
 var CHART_REGISTRY=window.CHART_REGISTRY||{};window.CHART_REGISTRY=CHART_REGISTRY;
@@ -457,13 +457,13 @@ function drawMasterChart(ticker,_sspo){
      12:02 "make each sell criteria a different colour ... between the SP line and the line for the sell criteria, that space to be semi-transparently coloured ... Keep the
      coloured line indicating the Sell Criteria level, as is ... When two sell criteria overlap, do what you did for the MAs"): with chartBandOn 'sc' the area between the
      close and each Sell Criteria level the overlay marks (L.sc) is filled in that level's own colour, fainter the more levels are drawn (as the MA bands), a little
-     stronger where the close is below the level; nothing is filled where the level is off the price scale; no band around the moving averages then */
+     stronger where the close is below the level; a level off the price scale fills to the chart's edge (Richard 12:24, "B"); no band around the moving averages then */
   var _scB=(typeof chartBandOn!=='undefined'&&chartBandOn==='sc');
   if(_scB&&_pov){ctx.save();ctx.beginPath();ctx.rect(pad.l,pad.t,plotW,plotH);ctx.clip();
-    var _scL=(_pov.lines||[]).filter(function(L){if(!L.sc)return false;for(var q=0;q<chart.length;q++){var v=L.byDate[chart[q].d];if(v!=null){var yy=priceY(v);if(yy>=pad.t&&yy<=pad.t+plotH)return true}}return false});
+    var _scL=(_pov.lines||[]).filter(function(L){if(!L.sc)return false;for(var q=0;q<chart.length;q++){if(L.byDate[chart[q].d]!=null)return true}return false});
     var _sa=_scL.length<=1?0.16:(_scL.length===2?0.12:0.09);
     _scL.forEach(function(L){var pv=null,col=L.ink||L.color||'#cf222e';ctx.fillStyle=col;
-      for(var q=0;q<chart.length;q++){var v=L.byDate[chart[q].d],c=chart[q].c;if(v==null||!c){pv=null;continue}var x=xPos(q),yc=priceY(c),yv=priceY(v),on=yv>=pad.t&&yv<=pad.t+plotH;
+      for(var q=0;q<chart.length;q++){var v=L.byDate[chart[q].d],c=chart[q].c;if(v==null||!c){pv=null;continue}var x=xPos(q),yc=priceY(c),yv=Math.max(pad.t-2,Math.min(pad.t+plotH+2,priceY(v))),on=true;
         if(pv&&on&&pv[5]){ctx.beginPath();ctx.moveTo(pv[0],pv[1]);ctx.lineTo(x,yc);ctx.lineTo(x,yv);ctx.lineTo(pv[0],pv[2]);ctx.closePath();ctx.globalAlpha=((pv[3]+c)/2<(pv[4]+v)/2)?Math.min(0.3,_sa*1.6):_sa;ctx.fill();}
         pv=[x,yc,yv,c,v,on];}
       ctx.globalAlpha=1;});
