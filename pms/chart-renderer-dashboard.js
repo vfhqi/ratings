@@ -1,5 +1,5 @@
 /* chart-renderer-dashboard.js: the PMS Per-stock Dashboard's copy of the Master Dashboard's share price chart.
- * Built by scripts/pms_dashboard_renderer_build.py v1.16 on 2026-12-08T16:42:04 from master-dashboard/index.html (md5 fd291110bfd0dc0237116cac6de7ac1d),
+ * Built by scripts/pms_dashboard_renderer_build.py v1.16 on 2026-12-08T17:56:05 from master-dashboard/index.html (md5 5ca2af932f41d2bc0a055c6e7ebc597c),
  * lines between 'var chartVis={' and 'window.openChart=function(t){', with the changes marked PMS-DASH 1 to 28. DO NOT EDIT BY HAND: rebuild.
  */
 var CHART_REGISTRY=window.CHART_REGISTRY||{};window.CHART_REGISTRY=CHART_REGISTRY;
@@ -474,7 +474,7 @@ function drawMasterChart(ticker,_sspo){
     for(var bp=0;bp<maPeriods.length;bp++){var bper=maPeriods[bp];if(!vis['ma'+bper])continue;
       var bf=chartBand==='retest'?((bper===20||bper===50)?0.04:(bper>=100?0.05:0)):parseFloat(chartBand);if(!bf||!isFinite(bf))continue;
       var bk='ma'+bper,bup=[],bdn=[];
-      var _bBoth=(typeof chartBandSide!=='undefined'&&chartBandSide==='both');   // MD-MA-BAND-SIDE-2026-11-24: 'below' fills from the line down only
+      var _bBoth=true;   // AP-2026-12-08 16:33: above and below each MA, as Part A's Retest count reads the band (was MD-MA-BAND-SIDE-2026-11-24)
       for(var bj=0;bj<chart.length;bj++){var bv=chart[bj][bk];if(bv){bup.push([xPos(bj),priceY(_bBoth?bv*(1+bf):bv)]);bdn.push([xPos(bj),priceY(bv*(1-bf))]);}}
       if(bup.length<2)continue;
       ctx.beginPath();ctx.moveTo(bup[0][0],bup[0][1]);for(var bq=1;bq<bup.length;bq++)ctx.lineTo(bup[bq][0],bup[bq][1]);
