@@ -1008,8 +1008,10 @@
       H.levels.forEach(function (lv) { var k = lv.level.toFixed(4); (groups[k] = groups[k] || []).push(lv); });
       Object.keys(groups).forEach(function (k) { var g = groups[k], by = {}; g[0].pts.forEach(function (q) { by[q[0]] = q[1]; });
         var trs = g.map(function (x) { return x.tranche; }).sort(function (a, b) { return a - b; }), cs = cols(trs), was = trs.length > 1 ? ' were' : ' was';
-        lines.push({ label: short ? '30% level ' + fp(g[0].level) : fp(g[0].level) + ': 30% below the highest close since ' + trw(trs) + was + ' bought', num: fp(g[0].level),
-          key: '30% below the highest close since ' + trw(trs) + was + ' bought', skey: '30% level, ' + trw(trs), color: cs[0], colors: cs, ink: cs[0], dash: [3, 3], width: 1.8, byDate: by, labelDy: 14, sc: true }); });   /* sc: PMS-DASH 27, a Sell Criteria level (its band on the Sell Criteria band toggle) */
+        var k30 = m.partA ? { nm: SC_N[3] + ' (' + trw(trs) + ')', t: '30% below the highest close since ' + (trs.length > 1 ? 'they were' : 'it was') + ' bought; a close below it with Stock RS under 70 triggers it. Checked daily' }   /* AP-KEY-2026-12-08 (Richard, 13:00) */
+          : { nm: null, t: '30% below the highest close since ' + trw(trs) + was + ' bought' };
+        lines.push({ label: short ? (m.partA ? SC_N[3] + ' ' : '30% level ') + fp(g[0].level) : fp(g[0].level) + ': 30% below the highest close since ' + trw(trs) + was + ' bought', num: fp(g[0].level),
+          key: k30.t, nm: k30.nm, ord: 3, skey: '30% level, ' + trw(trs), color: cs[0], colors: cs, ink: cs[0], dash: [3, 3], width: 1.8, byDate: by, labelDy: 14, sc: true }); });   /* sc: PMS-DASH 27, a Sell Criteria level (its band on the Sell Criteria band toggle) */
       /* SC12-EST-2026-12-07 (Richard, 7-Dec-2026 05:10 UK: "Estimate where the line would be ... I want this estimated level displayed in stop loss / exit section"):
          the estimated share price at which Stock RS would read below 70 (Sell Criterion 1) and below 50 (Sell Criterion 2), every other stock at today's close;
          solid when the criterion's other half is met today, faint when not; read at month-end */
@@ -1022,25 +1024,28 @@
         if (ser && RXL.ddays) { RXL.ddays.forEach(function (d, i) { if (ser[i] != null) { by[d] = ser[i]; lvl = ser[i]; } }); }
         else { if (!e || !e.level) return; H.daily.slice(-90).forEach(function (q) { by[q.d] = e.level; }); lvl = e.level; }
         if (lvl == null) return;
-        var on = !!(e && e.other_half_met_today), col = nn === 1 ? '#d4700a' : '#8250df', nm = SC_N[nn] + (ser ? ', each day' : ' (estimated)');
-        var why = 'the price at which Stock RS reads ' + need + (e && e.stock_rs_now != null ? ' (today ' + e.stock_rs_now + ')' : '') + ', about ' + fp(lvl) + ' today' + (e && e.other_half ? '; with ' + e.other_half + (on ? ': met today' : ': not met today') : '') + '. Each day from that day\'s closes of every stock; read at month-end';
-        lines.push({ label: short ? nm + ' ' + fp(lvl) : fp(lvl) + ': ' + nm + ', ' + why, num: fp(lvl), key: nm + ': ' + why, skey: nm,
+        var on = !!(e && e.other_half_met_today), col = nn === 1 ? '#d4700a' : '#8250df', nm = SC_N[nn];
+        /* AP-KEY-2026-12-08 (Richard, 8-Dec-2026 13:00: "just write the name of the criteria (in bold ...) + reword ... Remove the "above XXX today""): the name in bold, then what the line means and the other half, in plain words */
+        var oh = nn === 1 ? 'Sector RS under 50' : 'negative Sales or Price Target Sell-side Upgrade Breadth', ohOn = e ? on : null;
+        if (!e && nn === 1 && m.rs && m.rs.length) { var lsr = null; m.rs.forEach(function (q) { if (q.sec != null) lsr = q.sec; }); if (lsr != null) ohOn = lsr < 50; }   /* a stock not held: Sector RS from its own RS readings */
+        var why = 'below this line, Stock RS is under ' + need + '. Also needs ' + oh + (ohOn == null ? '' : ohOn ? ': met today' : ': not met today') + '. Checked at month-end';
+        lines.push({ label: short ? nm + ' ' + fp(lvl) : fp(lvl) + ': ' + nm + ', ' + why, num: fp(lvl), key: why, nm: nm, ord: nn, skey: nm,
           color: on ? col : lighten(col, 0.55), ink: col, dash: on ? [8, 3] : [2, 4], width: on ? 1.7 : 1.2, byDate: by, labelDy: nn === 1 ? -5 : 14, sc: true }); });
       var bt = {}; H.daily.forEach(function (q) { if (q.trig) bt[q.d] = q.trig; });
       var lastT = H.daily[H.daily.length - 1].trig;
-      if (!(H.system && H.system.category === 'Core Investment'))   /* SC12-EST-2026-12-07: old Sell Criterion 5 (52-week high) is removed for a Core Investment (Part A rule 26) */
+      if (!m.partA)   /* SC12-EST-2026-12-07: old Sell Criterion 5 (52-week high) is removed for a Core Investment (Part A rule 26); AP-KEY-2026-12-08 (Richard, 13:00: "I didnt think that was relevant to any sell criteria anymore?"): and for a stock not held, which Part A governs */
       lines.push({ label: short ? '52-week-high line ' + (lastT ? fp(lastT) : '') : (lastT ? fp(lastT) + ': ' : '') + 'below this price, relative price is more than 25% under its 52-week high', num: lastT ? fp(lastT) : null,
-        key: 'below this price, relative price is more than 25% under its 52-week high', skey: '52-week-high line (relative price 25% under its high below it)', color: '#bf3989', dash: [6, 3], width: 1.4, byDate: bt, labelDy: -5 });
+        key: 'below this price, relative price is more than 25% under its 52-week high', ord: 5, skey: '52-week-high line (relative price 25% under its high below it)', color: '#bf3989', dash: [6, 3], width: 1.4, byDate: bt, labelDy: -5 });
     }
     /* PMS-CORE200-2026-11-13: the 200-day line rule's stop-loss (the absolute 200D MA less 6%), light and dashed, on every stock (SHOW_200D_ALL; information on a class it does not sell) */
     var C2 = H.core200;
-    if (C2 && C2.pts && (C2.rule_for_this_holding || SHOW_200D_ALL) && !(H.system && H.system.category === 'Core Investment')) {   /* AJ-2026-12-07: the 200-day line rule is retired for a Core Investment (Part A rule 26) */
+    if (C2 && C2.pts && C2.rule_for_this_holding && !m.partA) {   /* AP-KEY-2026-12-08 (Richard, 13:00, "clean up this bit under the chart"; Q = A): drawn only on a holding whose selling rule it is; never as information */   /* AJ-2026-12-07: the 200-day line rule is retired for a Core Investment (Part A rule 26) */
       var b2 = {}; C2.pts.forEach(function (q) { b2[q[0]] = q[1]; });
       var s2 = C2.pts.length ? fpx(C2.pts[C2.pts.length - 1][1]) : null, inf2 = C2.rule_for_this_holding ? '' : ' (information: not this class\'s selling rule)';
       lines.push({ label: (s2 ? s2 + ': ' : '') + 'the 200-day line rule\'s stop-loss, the absolute 200D MA less ' + bufWords(C2.buffer_pct) + inf2, num: s2,
-        key: 'the 200-day line rule\'s stop-loss, the absolute 200D MA less ' + bufWords(C2.buffer_pct) + inf2, skey: 'the 200-day line rule\'s stop-loss' + (C2.rule_for_this_holding ? '' : ' (information)'),
+        key: 'the 200-day line rule\'s stop-loss, the absolute 200D MA less ' + bufWords(C2.buffer_pct) + inf2, ord: 6, skey: 'the 200-day line rule\'s stop-loss' + (C2.rule_for_this_holding ? '' : ' (information)'),
         color: lighten(MA_COL[200], 0.7), ink: MA_COL[200], dash: [6, 4], width: 1.5, byDate: b2, labelDy: 14 });
-      if (layerOn(200) && C2.ma_pts && C2.ma_pts.length) keys.push({ num: fpx(C2.ma_pts[C2.ma_pts.length - 1][1]), c: MA_COL[200], t: 'the absolute 200D MA' + (C2.rule_for_this_holding ? ', the line the 200-day line rule reads' : ''), st: 'the absolute 200D MA' });
+      if (false && layerOn(200) && C2.ma_pts && C2.ma_pts.length) keys.push({ num: fpx(C2.ma_pts[C2.ma_pts.length - 1][1]), c: MA_COL[200], t: 'the absolute 200D MA' + (C2.rule_for_this_holding ? ', the line the 200-day line rule reads' : ''), st: 'the absolute 200D MA' });
     }
     if (m.betLines) { /* D-PMS-V4-132: a Probing or Speculative tranche's stop-loss under the 10-day stop-loss rule, the MA chosen for it less its buffer; tranches on the same MA and stop-loss share one line */
       var sg = {};
@@ -1049,12 +1054,12 @@
         (lg.line_pts || lg.pts || []).forEach(function (q) { by[q[0]] = q[1]; });
         var trs = g.map(function (s) { var tr = m.tranches.filter(function (x) { return x.slot_label === s.type; })[0] || m.tranches.filter(function (x) { return x.entry_date === s.entry_date; })[0]; return tr ? tr.tranche_number : '?'; }).sort(function (a, b) { return a - b; });
         var trj = trw(trs), bw = bufWords(g[0].buffer_pct) || 'its buffer', per = parseInt(g[0].stop_ma, 10), cs = cols(trs), lv = g[0].stop_level ? fpx(g[0].stop_level) : null;
-        lines.push({ label: (lv ? lv + ': ' : '') + 'the stop-loss, the ' + maName(g[0].stop_ma) + ' less ' + bw + (short ? '' : ', for ' + trj), num: lv,
+        lines.push({ label: (lv ? lv + ': ' : '') + 'the stop-loss, the ' + maName(g[0].stop_ma) + ' less ' + bw + (short ? '' : ', for ' + trj), num: lv, ord: 4,
           key: 'the stop-loss of ' + trj + ': the ' + maName(g[0].stop_ma) + ' less ' + bw, skey: 'stop-loss, ' + trj, color: cs[0], colors: cs, ink: cs[0], dash: [6, 4], width: 1.6, byDate: by, labelDy: 14 });
-        if (layerOn(per) && g[0].ma_level != null) keys.push({ num: fpx(g[0].ma_level), c: MA_COL[per] || C.ink2, t: 'the ' + maName(g[0].stop_ma) + ', the line the stop-loss of ' + trj + ' follows', st: 'the ' + maName(g[0].stop_ma) + ': ' + trj + ' follow it' });
+        if (false && layerOn(per) && g[0].ma_level != null) keys.push({ num: fpx(g[0].ma_level), c: MA_COL[per] || C.ink2, t: 'the ' + maName(g[0].stop_ma) + ', the line the stop-loss of ' + trj + ' follows', st: 'the ' + maName(g[0].stop_ma) + ': ' + trj + ' follow it' });
         /* QC 18-Nov-2026: an MA length with no Layers button (any length other than 5, 10, 20, 50, 100, 150 and 200 days) is drawn here, grey and solid, so the line the stop-loss follows is always on the chart */
         if (!MA_COL[per]) { var bm = {}; (lg.line_ma_pts || lg.ma_pts || []).forEach(function (q) { bm[q[0]] = q[1]; }); var mv = g[0].ma_level != null ? fpx(g[0].ma_level) : null;
-          lines.push({ label: (mv ? mv + ': ' : '') + 'the ' + maName(g[0].stop_ma), num: mv, key: 'the ' + maName(g[0].stop_ma) + ', the line the stop-loss of ' + trj + ' follows', skey: 'the ' + maName(g[0].stop_ma) + ': ' + trj + ' follow it', color: C.ink2, ink: C.ink2, dash: [], width: 1.6, byDate: bm, labelDy: -5 }); }
+          lines.push({ label: (mv ? mv + ': ' : '') + 'the ' + maName(g[0].stop_ma), num: mv, ord: 4, key: 'the ' + maName(g[0].stop_ma) + ', the line the stop-loss of ' + trj + ' follows', skey: 'the ' + maName(g[0].stop_ma) + ': ' + trj + ' follow it', color: C.ink2, ink: C.ink2, dash: [], width: 1.6, byDate: bm, labelDy: -5 }); }
       });
     }
     /* PMS-EVENTS-2026-11-13 (Richard, 13-Nov-2026: "show all Tranch Entries, Adds, Promotes, Exits"): one dated mark per event in the PMS book; a purchase
@@ -1099,13 +1104,16 @@
       cs.forEach(function (c, i) { s += '<line x1="1" x2="25" y1="5" y2="5" stroke="' + c + '" stroke-width="2.4" stroke-dasharray="' + (cs.length > 1 ? a + ' ' + (cy * cs.length - a) : a + ' ' + (d[1] || 3)) + '" stroke-dashoffset="' + (-i * cy) + '"/>'; });
       return s + '</svg>'; };
     var it = [];
-    (ov.lines || []).forEach(function (L) { if (!L.key) return; it.push({ v: parseFloat(String(L.num || '').replace(/,/g, '')), h: '<span class="ok-i">' + sw(L.colors && L.colors.length > 1 ? L.colors : [L.ink || L.color], L.dash || [], !!(L.dash && !L.dash.length)) + (L.num ? '<b style="color:' + (L.ink || L.color) + '">' + esc(L.num) + '</b> ' : '') + esc(o.compact ? (L.skey || L.key) : L.key) + '</span>' }); });
+    (ov.lines || []).forEach(function (L) { if (!L.key) return; it.push({ o: L.ord || 9, v: parseFloat(String(L.num || '').replace(/,/g, '')), h: '<span class="ok-i">' + sw(L.colors && L.colors.length > 1 ? L.colors : [L.ink || L.color], L.dash || [], !!(L.dash && !L.dash.length)) + (L.num ? '<b style="color:' + (L.ink || L.color) + '">' + esc(L.num) + '</b> ' : '') + (L.nm ? '<span><b>' + esc(L.nm) + '</b>' + (o.compact ? '' : ': ' + esc(L.key)) + '</span>' : esc(o.compact ? (L.skey || L.key) : L.key)) + '</span>' }); });
     (ov.keys || []).forEach(function (K) { it.push({ v: parseFloat(String(K.num || '').replace(/,/g, '')), h: '<span class="ok-i">' + sw([K.c], [], true) + '<b style="color:' + K.c + '">' + esc(K.num) + '</b> ' + esc(o.compact ? (K.st || K.t) : K.t) + '</span>' }); });
-    it.sort(function (a, b) { return (isNaN(b.v) ? -1e15 : b.v) - (isNaN(a.v) ? -1e15 : a.v); });
+    it.sort(function (a, b) { return ((a.o || 9) - (b.o || 9)) || ((isNaN(b.v) ? -1e15 : b.v) - (isNaN(a.v) ? -1e15 : a.v)); });   /* AP-KEY-2026-12-08: the three Sell Criteria first, in Part A's order; then the rest, highest price first */
     var h = it.map(function (x) { return x.h; });
+    if (o.vol) h.push('<span class="ok-vb" role="button" tabindex="0" onclick="DASH.volKey(this)">' + (VKEY ? 'Volume labels &#9662;' : 'Volume labels &#9656;') + '</span>');   /* AP-KEY-2026-12-08 (Richard, 13:00: "Hide ... via a toggle"): off unless asked for, remembered in this browser */
     if (o.vol) h.push('<span class="ok-i ok-vol"><b>Volume labels</b>' + (o.compact ? ': volume &divide; 50D average; ' : ' (1M and 3M zooms): each day\'s volume as a multiple of its 50-day average, above an up day and below a down day; ') + '<b style="color:#1a7f37">green</b> positive (an up day on high volume, or a down day on low volume), <b style="color:#cf222e">red</b> negative (an up day on low volume, or a down day on high volume), <b style="color:#6e7781">grey</b> near the average' + (o.compact ? '' : '; full colour at 1.5 times the average or more and at 0.5 times or less') + '</span>');
-    return h.length ? '<div class="ovkey' + (o.compact ? ' cp' : '') + '">' + h.join('') + '</div>' : '';
+    return h.length ? '<div class="ovkey' + (o.compact ? ' cp' : '') + (VKEY ? ' vk-on' : '') + '">' + h.join('') + '</div>' : '';
   }
+  var VKEY = (function () { try { return localStorage.getItem('pmsVolKey') === '1'; } catch (e) { return false; } })();
+  function volKey(b) { VKEY = !VKEY; try { localStorage.setItem('pmsVolKey', VKEY ? '1' : '0'); } catch (e) {} var k = b.closest('.ovkey'); if (k) k.classList.toggle('vk-on', VKEY); b.innerHTML = VKEY ? 'Volume labels &#9662;' : 'Volume labels &#9656;'; }
 
   /* round 2 (17-Oct-2026, Richard's images 2, 3 and 5): under the price chart, on its trading days, two panes:
      "Buying and selling pressure" (volume bars, with each distribution day marked on its own bar; the up/down ratio and the
@@ -2417,7 +2425,7 @@
     ends.sort(function (a, b) { return a.y - b.y; }); for (var e = 1; e < ends.length; e++) if (ends[e].y - ends[e - 1].y < 11) ends[e].y = ends[e - 1].y + 11;
     ends.forEach(function (q) { txt(svg, q.x - 5, q.y + 3.5, q.t, { 'text-anchor': 'end', 'font-size': 10, 'font-weight': 700, fill: q.c, halo: true }); });
   }
-  window.DASH = { RSL: RSL, rslButtons: rslButtons, rslFuture: rslFuture, rslBands: rslBands, rslMoves: rslMoves, rslProj: rslProj, C: C, marketRender: marketRender, snakeRender: snakeRender, ratingsRender: ratingsRender, nubRender: nubRender, ssRender: ssRender, pressureSentence: pressureSentence, niceTicks: niceTicks, stack: stack, ladder: ladder, slCharts: slCharts, slKey: slKey, model: model, oneLine: oneLine, stateWords: stateWords, renderHeader: renderHeader, renderFund: renderFund, overlayFor: overlayFor, overlayKey: overlayKey, trCol: trCol, monthPts: monthPts, mvLabels: mvLabels, drawVolume: drawVolume, rangePane: rangePane, udPane: udPane, VAW: VAW, VAVIS: VAVIS, vaToggle: vaToggle, drawRS: drawRS, drawRelMA: drawRelMA, lookAhead: lookAhead, aheadWords: aheadWords, aheadPill: aheadPill, aheadAddWords: aheadAddWords, orderLine: orderLine, writtenBefore: writtenBefore, setMech: setMech, volumeKey: volumeKey, rsKey: rsKey,
+  window.DASH = { volKey: volKey, RSL: RSL, rslButtons: rslButtons, rslFuture: rslFuture, rslBands: rslBands, rslMoves: rslMoves, rslProj: rslProj, C: C, marketRender: marketRender, snakeRender: snakeRender, ratingsRender: ratingsRender, nubRender: nubRender, ssRender: ssRender, pressureSentence: pressureSentence, niceTicks: niceTicks, stack: stack, ladder: ladder, slCharts: slCharts, slKey: slKey, model: model, oneLine: oneLine, stateWords: stateWords, renderHeader: renderHeader, renderFund: renderFund, overlayFor: overlayFor, overlayKey: overlayKey, trCol: trCol, monthPts: monthPts, mvLabels: mvLabels, drawVolume: drawVolume, rangePane: rangePane, udPane: udPane, VAW: VAW, VAVIS: VAVIS, vaToggle: vaToggle, drawRS: drawRS, drawRelMA: drawRelMA, lookAhead: lookAhead, aheadWords: aheadWords, aheadPill: aheadPill, aheadAddWords: aheadAddWords, orderLine: orderLine, writtenBefore: writtenBefore, setMech: setMech, volumeKey: volumeKey, rsKey: rsKey,
     rsPanel: rsPanel, relPanel: relPanel, statusPanel: statusPanel, ssPanels: ssPanels, ssLegend: ssLegend, ssTable: ssTable, valChart: valChart, valLine: valLine, pctNow: pctNow, peersPicture: peersPicture, peersTable: peersTable, peersKey: peersKey, ladderKey: ladderKey, insightsRender: insightsRender, addsRender: addsRender,
     renderRatings: renderRatings, renderContext: renderContext, renderJudgement: renderJudgement, renderPlaceholders: renderPlaceholders, renderExperiment: renderExperiment, overlay: overlay, CRIT_WORDS: CRIT_WORDS, addDays: addDays, ordinal: ordinal };
 })();
