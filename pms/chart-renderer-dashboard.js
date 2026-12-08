@@ -1,9 +1,10 @@
 /* chart-renderer-dashboard.js: the PMS Per-stock Dashboard's copy of the Master Dashboard's share price chart.
- * Built by scripts/pms_dashboard_renderer_build.py v1.11 on 2026-12-07T22:46:03 from master-dashboard/index.html (md5 fd291110bfd0dc0237116cac6de7ac1d),
- * lines between 'var chartVis={' and 'window.openChart=function(t){', with the changes marked PMS-DASH 1 to 26. DO NOT EDIT BY HAND: rebuild.
+ * Built by scripts/pms_dashboard_renderer_build.py v1.12 on 2026-12-08T09:14:03 from master-dashboard/index.html (md5 fd291110bfd0dc0237116cac6de7ac1d),
+ * lines between 'var chartVis={' and 'window.openChart=function(t){', with the changes marked PMS-DASH 1 to 27. DO NOT EDIT BY HAND: rebuild.
  */
 var CHART_REGISTRY=window.CHART_REGISTRY||{};window.CHART_REGISTRY=CHART_REGISTRY;
 var chartZoom=window.chartZoom||'6M',chartScaleMode=window.chartScaleMode||'lin',chartWidth=50,chartTicker=null,currentTab='pms_dashboard',D=window.D||{universe:[]};
+var chartBandOn=window.chartBandOn||'ma'; /* PMS-DASH 27: 'ma' or 'sc' */
 var chartVis={ma5:false,ma10:false,ma20:true,ma50:true,ma100:true,ma150:true,ma200:true,obv:true,vol:true,vol20:true,vol50:true,volx:true}; /* PMS-DASH 23 */
 // MD-MA-BAND-2026-11-23 (Richard, 23-Nov-2026: "Add a visual band around the moving averages with a toggle for 4% 5% 6% for all price/MA
 // charts"; his approval of a fourth choice, "Retest band": 4% around the 20-day and 50-day, 5% around the 100, 150 and 200-day, the band his
@@ -452,7 +453,17 @@ function drawMasterChart(ticker,_sspo){
     for(j=0;j<obv.length;j++){var ox=xPos(j),oy=obvY(obv[j]);if(j===0)ctx.moveTo(ox,oy);else ctx.lineTo(ox,oy)}ctx.stroke()}
 
   // MD-MA-BAND-2026-11-23: the band around each moving average shown (behind the candles), clipped to the price area
-  if(typeof chartBand!=='undefined'&&chartBand&&chartBand!=='off'){
+  /* PMS-DASH 27 (8-Dec-2026, Richard: "add a toggle that alternatives between displaying (i) the coloured bands visualisation approach below the MAs, as currently is the case, and (ii) this visual approach for the 3x Sell Criteria (which is currently a dotted coloured line)"):
+     with chartBandOn 'sc' the band (the same width and side buttons) is drawn under each Sell Criteria level the overlay marks (L.sc), in the level's colour, and not around the moving averages */
+  var _scB=(typeof chartBandOn!=='undefined'&&chartBandOn==='sc');
+  if(_scB&&_pov&&typeof chartBand!=='undefined'&&chartBand&&chartBand!=='off'){ctx.save();ctx.beginPath();ctx.rect(pad.l,pad.t,plotW,plotH);ctx.clip();
+    var _sf=chartBand==='retest'?0.05:parseFloat(chartBand),_sb=(typeof chartBandSide!=='undefined'&&chartBandSide==='both');
+    (_pov.lines||[]).forEach(function(L){if(!L.sc||!(_sf>0))return;var up=[],dn=[];
+      for(var q=0;q<chart.length;q++){var v=L.byDate[chart[q].d];if(v==null)continue;up.push([xPos(q),priceY(_sb?v*(1+_sf):v)]);dn.push([xPos(q),priceY(v*(1-_sf))]);}
+      if(up.length<2)return;ctx.beginPath();ctx.moveTo(up[0][0],up[0][1]);for(var a=1;a<up.length;a++)ctx.lineTo(up[a][0],up[a][1]);for(a=dn.length-1;a>=0;a--)ctx.lineTo(dn[a][0],dn[a][1]);ctx.closePath();
+      ctx.globalAlpha=0.16;ctx.fillStyle=L.color||'#cf222e';ctx.fill();ctx.globalAlpha=1;});
+    ctx.restore();}
+  if(typeof chartBand!=='undefined'&&chartBand&&chartBand!=='off'&&!_scB){
     ctx.save();ctx.beginPath();ctx.rect(pad.l,pad.t,plotW,plotH);ctx.clip();
     var _bN=0;for(var _bi=0;_bi<maPeriods.length;_bi++)if(vis['ma'+maPeriods[_bi]])_bN++;var _bAlpha=_bN<=1?0.14:(_bN===2?0.10:(_bN===3?0.07:0.05));   // fainter when bands overlap
     for(var bp=0;bp<maPeriods.length;bp++){var bper=maPeriods[bp];if(!vis['ma'+bper])continue;
@@ -511,7 +522,7 @@ function drawMasterChart(ticker,_sspo){
        opts.keyOut each line's number goes on the price scale in its colour (L.num, else the last value) and its words in the page's key */
     (_pov.lines||[]).forEach(function(L){var _pp=[],lastV=null;
       for(j=0;j<chart.length;j++){var v=L.byDate[chart[j].d];if(v==null)continue;_pp.push([xPos(j),priceY(v)]);lastV=v}
-      var _cs=(L.colors&&L.colors.length>1)?L.colors:[L.color||'#cf222e'],_dd=L.dash||[4,3],_cy=(_dd[0]||4)+(_dd[1]||3);
+      var _cs=(L.colors&&L.colors.length>1)?L.colors:[L.color||'#cf222e'],_dd=(_scB&&L.sc&&chartBand&&chartBand!=='off')?[]:(L.dash||[4,3]) /* PMS-DASH 27 */,_cy=(_dd[0]||4)+(_dd[1]||3);
       _cs.forEach(function(cc,ci){ctx.strokeStyle=cc;ctx.lineWidth=L.width||1.6;ctx.setLineDash(_cs.length>1?[_dd[0]||4,_cy*_cs.length-(_dd[0]||4)]:_dd);ctx.lineDashOffset=_cs.length>1?-ci*_cy:0;ctx.beginPath();
         _pp.forEach(function(p,pi){if(!pi)ctx.moveTo(p[0],p[1]);else ctx.lineTo(p[0],p[1])});ctx.stroke()});ctx.setLineDash([]);ctx.lineDashOffset=0;
       if(lastV!=null&&_sspo&&_sspo.keyOut){var _ky=priceY(lastV),_ko=_ky<pad.t?-1:_ky>pad.t+plotH?1:0;_mal.push({y:Math.max(pad.t+8,Math.min(pad.t+plotH-2,_ky))+(_ko?-lastV*1e-7:0),c:L.ink||_cs[0],t:(_ko<0?'\u25B2':_ko>0?'\u25BC':'')+(L.num!=null?L.num:_fpx(lastV)),f:'bold 12px monospace'});return}
