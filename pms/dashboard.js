@@ -359,7 +359,7 @@
       lo: -0.2, hi: 0.3, trigger: 0, triggerSide: 'below', fmt: pct0, nfmt: pct0, state: st, todayState: st, ruleIsToday: true, m1d: m.trendFrom, dist: now == null ? 9 : now / 0.5,
       marks: [{ v: t1 ? dAbove(t1.entry_date) : null, kind: 'entry' }, { v: dAbove(m.me3), kind: 'm3' }, { v: dAbove(m.me1), kind: 'm1' }, { v: dAbove(m.me0), kind: 'm0' }, { v: dAbove(m.trendFrom), kind: 'tf' }, { v: now, kind: 'latest' }],
       text: text, text2: rule ? 'The 200D MA is ' + (maNow != null ? fpx(maNow) : 'n/a') + ' and the stop-loss ' + (stNow != null ? fpx(stNow) : 'n/a') + (aboveMa != null ? '; the price is ' + Math.round(Math.abs(aboveMa) * 100) + '% ' + (aboveMa > 0 ? 'above' : 'at or below') + ' the MA.' : '.')
-        : 'Information only: the 200-day line rule is not a selling rule for this holding' + (m.core ? ' (a Core Investment is sold only by Sell Criteria 1, 2 and 3)' : '') + '. Its stop-loss is ' + (stNow != null ? fpx(stNow) : 'n/a') + ', the 200D MA ' + (maNow != null ? fpx(maNow) : 'n/a') + '.' };
+        : 'Information only: the 200-day line rule is not a selling rule for this holding' + (m.core ? ' (a Core Investment is sold only by the three Sell Criteria: Weakening stock, weak sector; Weak stock, Sell-side downgrades; 30% from in-peak)' : '') + '. Its stop-loss is ' + (stNow != null ? fpx(stNow) : 'n/a') + ', the 200D MA ' + (maNow != null ? fpx(maNow) : 'n/a') + '.' };
   }
   var SL_ORDER = { fires: 0, near: 1, clear: 2, info: 3 };
   function slWrap(s, n) { var out = [], cur = ''; String(s || '').split(' ').forEach(function (w) { if ((cur + ' ' + w).trim().length > n && cur) { out.push(cur); cur = w; } else cur = (cur + ' ' + w).trim(); }); if (cur) out.push(cur); return out; }
@@ -402,7 +402,7 @@
     /* the date of each row's reading that decides (the ring): a Friday or a month-end, as the rule reads it */
     var readDay = { C1: c1.reading_day, C2: c2.reading_day, C3s: c3.reading_day, C34: c3.reading_day, C4b: c4.reading_day, C5: c5.reading_day };
     var P = [];
-    P.push({ k: 'rs', title: 'Relative strength', sub: m.partA ? 'Sector RS and Stock RS at the month-end (Sell Criteria 1 and 2); Industry RS for information' : 'Industry RS read each Friday; Sector RS and Stock RS at the month-end; each sells the whole holding', rows: ['C1', 'C3s', 'C34'], h: 146,
+    P.push({ k: 'rs', title: 'Relative strength', sub: m.partA ? 'Sector RS and Stock RS at the month-end (Weakening stock, weak sector; Weak stock, Sell-side downgrades); Industry RS for information' : 'Industry RS read each Friday; Sector RS and Stock RS at the month-end; each sells the whole holding', rows: ['C1', 'C3s', 'C34'], h: 146,
       series: [{ pts: ser(rsW, 'ind'), color: C.industry, label: 'Industry RS', fmt: String }, { pts: ser(rsW, 'sec'), color: C.sector, label: 'Sector RS', fmt: String }, { pts: ser(rsW, 's'), color: C.stock, label: 'Stock RS', fmt: String }],
       rowColor: { C1: C.industry, C3s: C.sector, C34: C.stock }, dom: [0, 100], ticks: [0, 30, 50, 70, 100], yFmt: String, zone: m.partA ? null : { v: 30 },
       lines: [{ v: 70, color: C.stock, label: 'Stock RS 70: sells with Sector RS below 50' }, { v: 50, color: C.sector, label: 'Sector RS 50: sells with Stock RS below 70; Stock RS 50: sells with SS Breadth below zero' }].concat(m.partA ? [] : [{ v: 30, color: C.industry, label: 'Industry RS 30: sells' }]) });
@@ -648,8 +648,9 @@
   }
 
   /* ------------------------------------------------------------------ the model: the data file turned into what the panels draw */
-  var PA_WORDS = { C3: 'Sell Criterion 1, Sector RS below 50 and Stock RS below 70', C4: 'Sell Criterion 2, SS Sales or SS PT Net Upgrade Breadth below zero and Stock RS below 50', C6: 'Sell Criterion 3, the close 30% or more below the highest close since the New Investment, with Stock RS below 70' };
-  function SIXN(m) { return m.partA ? 'Sell Criteria 1, 2 and 3' : 'the six Sell Criteria'; }
+  var PA_WORDS = { C3: 'Weakening stock, weak sector: Stock RS <70 and Sector RS <50', C4: 'Weak stock, Sell-side downgrades: Stock RS <50 and either negative Sales Sell-side Upgrade Breadth or Price Target Sell-side Upgrade Breadth', C6: '30% from in-peak: SP >(30)% below in-ownership SP high, with Stock RS <70' };   /* AP-2026-12-08: Richard's names (request #2) */
+  var SC_N = { 1: 'Weakening stock, weak sector', 2: 'Weak stock, Sell-side downgrades', 3: '30% from in-peak', C3: 'Weakening stock, weak sector', C4: 'Weak stock, Sell-side downgrades', C6: '30% from in-peak' };
+  function SIXN(m) { return m.partA ? 'the three Sell Criteria' : 'the six Sell Criteria'; }
   var CRIT_WORDS = { C1: 'Industry RS below 30', C2: 'The relative 200D MA falling over the month', C3: 'Sector RS below 50 and Stock RS below 70', C4: 'SS Sales or SS PT Net Upgrade Breadth below zero AND Stock RS below 50', C5: 'Relative price more than 25% below its 52-week high', C6: 'A tranche 30% below its highest close since purchase, with Stock RS below 70' };
   /* 28-Oct-2026: a universe file (scripts/pms_dashboard_universe.py, extract --compact) writes daily and volume as columns and rows */
   function expandCols(Hd) { ['daily', 'volume'].forEach(function (k) { var x = Hd[k]; if (x && !Array.isArray(x) && x.cols && x.rows) Hd[k] = x.rows.map(function (r) { var o = {}; x.cols.forEach(function (c, i) { o[c] = r[i]; }); return o; }); });
@@ -783,7 +784,7 @@
       var lv = (Hd.levels.filter(function (x) { return x.tranche === tr.tranche_number; })[0] || { pts: [] }).pts;
       var fallAt = function (d) { if (!d) return null; var q = null; for (var i = 0; i < lv.length; i++) { if (lv[i][0] <= d) q = lv[i]; else break; } var c = dailyAt(d); return (q && c && c.c) ? (c.c - q[1]) / c.c : null; };
       var lt = tr.distance_to_level_pct / 100;
-      m.rows.push({ id: 'C6', label: coreA ? 'Sell Criterion 3: the share price against its level, 30% below the highest close since the New Investment' : 'The 30% level: the share price against the nearest tranche\'s level, 30% below its highest close since it was bought', sub: coreA ? 'a close below it, with Stock RS below 70, sells the whole holding (read daily)' : 'a close below it, with Stock RS below 70, sells that tranche', lo: -0.1, hi: 0.35, trigger: 0, triggerSide: 'below', fmt: function (v) { return pct0(v); }, state: info ? 'info' : tr.state !== 'no trigger' ? 'fires' : lt <= 0.10 ? 'near' : 'clear',
+      m.rows.push({ id: 'C6', label: coreA ? '30% from in-peak: the share price against its level, 30% below the highest close since the New Investment' : 'The 30% level: the share price against the nearest tranche\'s level, 30% below its highest close since it was bought', sub: coreA ? 'a close below it, with Stock RS below 70, sells the whole holding (read daily)' : 'a close below it, with Stock RS below 70, sells that tranche', lo: -0.1, hi: 0.35, trigger: 0, triggerSide: 'below', fmt: function (v) { return pct0(v); }, state: info ? 'info' : tr.state !== 'no trigger' ? 'fires' : lt <= 0.10 ? 'near' : 'clear',
         marks: [{ v: 0.30, kind: 'entry', label: 'bought' }, { v: fallAt(m.me3), kind: 'm3' }, { v: fallAt(m.me1), kind: 'm1' }, { v: fallAt(m.me0), kind: 'm0' }, { v: fallAt(m.trendFrom), kind: 'tf' }, { v: lt, kind: 'latest' }],
         text: (function () { if (tr.state === 'no trigger') return 'The share price can fall a further ' + Math.round(tr.distance_to_level_pct) + '% before it reaches tranche ' + tr.tranche_number + '\'s 30% level' + ((Hd.levels.filter(function (x) { return x.tranche === tr.tranche_number; })[0] || {}).level != null ? ', ' + fpx(Hd.levels.filter(function (x) { return x.tranche === tr.tranche_number; })[0].level) : '') + '.'; var rel = /close >= ([0-9.]+)/.exec(tr.state), td = tr.trigger && tr.trigger.day; if (info) return 'Tranche ' + tr.tranche_number + ' fell below its 30% level' + (td ? ' on ' + fmtD(td) : '') + '; for a Speculative Bet this is information only.'; return 'Triggered' + (td ? ' on ' + fmtD(td) : '') + ': tranche ' + tr.tranche_number + ' is in its release window, sold after a close at or above ' + (rel ? (+rel[1]).toFixed(2) : 'its release price') + ' or on the 63rd trading day.'; })(),
         text2: (tr.state !== 'no trigger' ? 'The price is ' + Math.round(tr.distance_to_level_pct) + '% above the 30% level; ' : '') + 'Stock RS today is ' + tr.stock_rs_today + '.' });
@@ -857,7 +858,7 @@
   function stateWords(m) {
     if (m.core) { var po = (m.plan && m.plan.order_state) || '';
       if (/^SELL/.test(po)) return po;
-      return m.ahead && m.ahead.length ? 'No sell signal yet at the last readings of Sell Criteria 1, 2 and 3. ' + m.earlyText : 'No sell signal from Sell Criteria 1, 2 and 3 of the Investment Approach, Signed Off Dec-26.'; }
+      return m.ahead && m.ahead.length ? 'No sell signal yet at the last readings of the three Sell Criteria. ' + m.earlyText : 'No sell signal from the three Sell Criteria of the Investment Approach, Signed Off Dec-26.'; }
     if (m.probing) return m.status + ': the 10-day stop-loss rule decides the sale. ' + maWords(m) + ' The six Sell Criteria are shown for information.';
     var ma = (m.betLines && !m.probing && maWords(m)) ? ' Its Speculative Bet tranches, each also on its own line under the 10-day stop-loss rule: ' + maWords(m).replace(/^./, function (c) { return c.toLowerCase(); }) : '';   /* 2-Nov-2026: MA SLs are retired for a full Core tranche; BET-IN-CORE-2026-11-19: a Bet tranche inside a Core Investment keeps its own line */
     var o = m.R.order_state_criteria != null ? m.R.order_state_criteria : m.order;
@@ -919,7 +920,7 @@
   /* round 3 (17-Oct-2026): the holding page said "yes" to an add for a Speculative Bet whose stop exit is confirmed (IMCD, D'Ieteren);
      the front page was fixed in round 2, this fixes the holding page. The data's add rule does not yet know about stop exits. */
   function coreLoseWords(m) { var p = m.plan || {}, f = p.pct_fall_to_sell_criterion_3_level, z = m.R.size_pct;
-    return (f != null && z != null) ? 'What we could lose: ' + (z * f / 100).toFixed(2) + '% of AUM if the price falls to the Sell Criterion 3 level (' + fpx(p.sell_criterion_3_level) + ', ' + f.toFixed(1) + '% below the last close).' : 'What we could lose: n/a.'; }
+    return (f != null && z != null) ? 'What we could lose: ' + (z * f / 100).toFixed(2) + '% of AUM if the price falls to the 30% from in-peak level (' + fpx(p.sell_criterion_3_level) + ', ' + f.toFixed(1) + '% below the last close).' : 'What we could lose: n/a.'; }
   function roomWords(m, add) {
     if (m.core) { var pl = m.plan || {};   /* Part A rule 20: about 2.5% of AUM, 10% or more above the New Investment, a new Trade Setup inside its purchase window, a Filter passed today, at most two adds, never above 15% */
       if (pl.add_allowed === true) return '<b>Yes today:</b> an add of about 2.5% of AUM is allowed (Part A rule 20); the decision is yours.';
@@ -1008,15 +1009,15 @@
       Object.keys(groups).forEach(function (k) { var g = groups[k], by = {}; g[0].pts.forEach(function (q) { by[q[0]] = q[1]; });
         var trs = g.map(function (x) { return x.tranche; }).sort(function (a, b) { return a - b; }), cs = cols(trs), was = trs.length > 1 ? ' were' : ' was';
         lines.push({ label: short ? '30% level ' + fp(g[0].level) : fp(g[0].level) + ': 30% below the highest close since ' + trw(trs) + was + ' bought', num: fp(g[0].level),
-          key: '30% below the highest close since ' + trw(trs) + was + ' bought', skey: '30% level, ' + trw(trs), color: cs[0], colors: cs, ink: cs[0], dash: [3, 3], width: 1.8, byDate: by, labelDy: 14 }); });
+          key: '30% below the highest close since ' + trw(trs) + was + ' bought', skey: '30% level, ' + trw(trs), color: cs[0], colors: cs, ink: cs[0], dash: [3, 3], width: 1.8, byDate: by, labelDy: 14, sc: true }); });   /* sc: PMS-DASH 27, a Sell Criteria level (its band on the Sell Criteria band toggle) */
       /* SC12-EST-2026-12-07 (Richard, 7-Dec-2026 05:10 UK: "Estimate where the line would be ... I want this estimated level displayed in stop loss / exit section"):
          the estimated share price at which Stock RS would read below 70 (Sell Criterion 1) and below 50 (Sell Criterion 2), every other stock at today's close;
          solid when the criterion's other half is met today, faint when not; read at month-end */
       (H.exit_est || []).forEach(function (e) { if (!e.level) return; var by = {}; H.daily.slice(-90).forEach(function (q) { by[q.d] = e.level; });
-        var on = !!e.other_half_met_today, col = e.n === 1 ? '#d4700a' : '#8250df', nm = 'Sell Criterion ' + e.n + ' (estimated)';
+        var on = !!e.other_half_met_today, col = e.n === 1 ? '#d4700a' : '#8250df', nm = SC_N[e.n] + ' (estimated)';
         var why = 'Stock RS below ' + e.stock_rs_below + ' (today ' + e.stock_rs_now + ') at about ' + fp(e.level) + ', ' + e.pct_fall + '% below the last close; with ' + e.other_half + (on ? ': met today' : ': not met today') + '. Estimated at today\'s close of every other stock; read at month-end';
         lines.push({ label: short ? nm + ' ' + fp(e.level) : fp(e.level) + ': ' + nm + ', ' + why, num: fp(e.level), key: nm + ': ' + why, skey: nm,
-          color: on ? col : lighten(col, 0.55), ink: col, dash: on ? [8, 3] : [2, 4], width: on ? 1.7 : 1.2, byDate: by, labelDy: e.n === 1 ? -5 : 14 }); });
+          color: on ? col : lighten(col, 0.55), ink: col, dash: on ? [8, 3] : [2, 4], width: on ? 1.7 : 1.2, byDate: by, labelDy: e.n === 1 ? -5 : 14, sc: true }); });
       var bt = {}; H.daily.forEach(function (q) { if (q.trig) bt[q.d] = q.trig; });
       var lastT = H.daily[H.daily.length - 1].trig;
       if (!(H.system && H.system.category === 'Core Investment'))   /* SC12-EST-2026-12-07: old Sell Criterion 5 (52-week high) is removed for a Core Investment (Part A rule 26) */
@@ -1215,7 +1216,7 @@
     var sw = function (svg, t) { return '<span class="lk">' + svg + '<span>' + t + '</span></span>'; };
     return [sw('<svg width="22" height="14"><line x1="1" x2="21" y1="7" y2="7" stroke="' + C.stock + '" stroke-width="2"/></svg>', 'Stock RS'), sw('<svg width="22" height="14"><line x1="1" x2="21" y1="7" y2="7" stroke="' + C.sector + '" stroke-width="2"/></svg>', 'Sector RS'), sw('<svg width="22" height="14"><line x1="1" x2="21" y1="7" y2="7" stroke="' + C.industry + '" stroke-width="2"/></svg>', 'Industry RS'),
       sw('<svg width="12" height="14"><circle cx="6" cy="7" r="3.4" fill="#57606a"/></svg>', 'a month-end reading'),
-      sw(ln(C.stock), m.partA ? '<b>70</b>: Stock RS below it, with Sector RS below 50, at the month-end: Sell Criterion 1' : '<b>70</b>: Stock RS below it sells, with Sector RS below 50'), sw(ln(C.sector), m.partA ? '<b>50</b>: Sector RS below it, with Stock RS below 70: Sell Criterion 1; Stock RS below it, with SS Sales or SS PT Net Upgrade Breadth below zero: Sell Criterion 2' : '<b>50</b>: Sector RS below it sells, with Stock RS below 70; SS Sales or SS PT Net Upgrade Breadth below zero AND Stock RS below it sells'), sw(ln(C.industry), m.partA ? '<b>30</b>: Industry RS, information (the old test is retired)' : '<b>30</b>: Industry RS below it sells (shaded)')].join('');
+      sw(ln(C.stock), m.partA ? '<b>70</b>: Stock RS below it, with Sector RS below 50, at the month-end: Weakening stock, weak sector' : '<b>70</b>: Stock RS below it sells, with Sector RS below 50'), sw(ln(C.sector), m.partA ? '<b>50</b>: Sector RS below it, with Stock RS below 70: Weakening stock, weak sector; Stock RS below it, with negative Sales or Price Target Sell-side Upgrade Breadth: Weak stock, Sell-side downgrades' : '<b>50</b>: Sector RS below it sells, with Stock RS below 70; SS Sales or SS PT Net Upgrade Breadth below zero AND Stock RS below it sells'), sw(ln(C.industry), m.partA ? '<b>30</b>: Industry RS, information (the old test is retired)' : '<b>30</b>: Industry RS below it sells (shaded)')].join('');
   }
   function volumeKey() {
     var sw = function (svg, t) { return '<span class="lk">' + svg + '<span>' + t + '</span></span>'; };
