@@ -1,6 +1,6 @@
 {
  "ticker": "RAND-NL",
- "generated": "2026-12-08 11:10:06",
+ "generated": "2026-12-08 17:50:34",
  "builder": "build-canonical-ratings.py 1.8",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -53,7 +53,7 @@
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",
-   "item_mean": 55.0,
+   "item_mean": 54.9,
    "item_sd": 15.0,
    "boundaries": {
     "A": 74.0,
@@ -70,9 +70,9 @@
    "score": 58.0,
    "grade": "D",
    "letter": "D",
-   "rank": 189,
+   "rank": 188,
    "n": 297,
-   "p": 0.3283,
+   "p": 0.3316,
    "provisional": false,
    "no_grade": false,
    "model": "the Rater (opus)",
@@ -109,9 +109,9 @@
    "score": 42.0,
    "grade": "F",
    "letter": "F",
-   "rank": 237,
+   "rank": 236,
    "n": 297,
-   "p": 0.1902,
+   "p": 0.1936,
    "provisional": false,
    "no_grade": false,
    "model": "the Rater (opus)",
@@ -131,7 +131,7 @@
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",
-   "item_mean": 58.0,
+   "item_mean": 57.9,
    "item_sd": 14.6,
    "boundaries": {
     "A": 77.0,
@@ -178,7 +178,7 @@
     "B": 72.0,
     "C+": 65.0,
     "C": 61.0,
-    "C-": 57.0,
+    "C-": 56.0,
     "D": 45.0,
     "F": 9.0
    }
@@ -209,8 +209,8 @@
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",
-   "item_mean": 54.7,
-   "item_sd": 12.6,
+   "item_mean": 54.5,
+   "item_sd": 12.8,
    "boundaries": {
     "A": 72.0,
     "B+": 67.0,
@@ -248,8 +248,8 @@
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",
-   "item_mean": 63.1,
-   "item_sd": 23.0,
+   "item_mean": 62.9,
+   "item_sd": 23.2,
    "boundaries": {
     "A": 90.0,
     "B+": 86.0,
@@ -287,8 +287,8 @@
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",
-   "item_mean": 41.8,
-   "item_sd": 12.0,
+   "item_mean": 41.7,
+   "item_sd": 12.1,
    "boundaries": {
     "A": 57.0,
     "B+": 55.0,
@@ -345,7 +345,7 @@
    "letter": "D",
    "rank": 170,
    "n": 297,
-   "p": 0.399,
+   "p": 0.3973,
    "provisional": false,
    "no_grade": false,
    "model": "the Rater (opus)",
@@ -366,7 +366,7 @@
    "layer": "the memo",
    "group": "the twelve topics",
    "item_mean": 44.5,
-   "item_sd": 15.1,
+   "item_sd": 15.0,
    "boundaries": {
     "A": 64.0,
     "B+": 60.0,
@@ -421,9 +421,9 @@
    "score": 33.0,
    "grade": "D",
    "letter": "D",
-   "rank": 231,
+   "rank": 232,
    "n": 297,
-   "p": 0.2155,
+   "p": 0.2121,
    "provisional": false,
    "no_grade": false,
    "model": "the Rater (opus)",
@@ -443,8 +443,8 @@
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",
-   "item_mean": 54.4,
-   "item_sd": 21.8,
+   "item_mean": 54.5,
+   "item_sd": 21.7,
    "boundaries": {
     "A": 90.0,
     "B+": 84.0,
@@ -483,7 +483,7 @@
    "layer": "the memo",
    "group": "the twelve topics",
    "item_mean": 53.7,
-   "item_sd": 23.6,
+   "item_sd": 23.7,
    "boundaries": {
     "A": 90.0,
     "B+": 83.0,
@@ -499,9 +499,9 @@
    "score": 62.0,
    "grade": "C-",
    "letter": "C",
-   "rank": 125,
+   "rank": 124,
    "n": 297,
-   "p": 0.564,
+   "p": 0.5673,
    "provisional": false,
    "no_grade": false,
    "model": "the Rater (opus)",
@@ -521,7 +521,7 @@
    "kind": "memo bottom-up rating",
    "layer": "the memo",
    "group": "The Eight Master Ratings of Capital Deployment Worthiness, bottom-up four",
-   "item_mean": 58.3,
+   "item_mean": 58.2,
    "item_sd": 14.4,
    "boundaries": {
     "A": 76.0,
@@ -560,7 +560,7 @@
    "kind": "memo bottom-up rating",
    "layer": "the memo",
    "group": "The Eight Master Ratings of Capital Deployment Worthiness, bottom-up four",
-   "item_mean": 59.6,
+   "item_mean": 59.5,
    "item_sd": 15.7,
    "boundaries": {
     "A": 79.0,
@@ -569,7 +569,7 @@
     "C+": 70.0,
     "C": 66.0,
     "C-": 62.0,
-    "D": 48.0,
+    "D": 47.0,
     "F": 11.0
    }
   },
@@ -599,8 +599,8 @@
    "kind": "memo bottom-up rating",
    "layer": "the memo",
    "group": "The Eight Master Ratings of Capital Deployment Worthiness, bottom-up four",
-   "item_mean": 55.9,
-   "item_sd": 18.3,
+   "item_mean": 55.8,
+   "item_sd": 18.4,
    "boundaries": {
     "A": 75.0,
     "B+": 72.0,
@@ -618,7 +618,7 @@
    "letter": "D",
    "rank": 174,
    "n": 297,
-   "p": 0.3956,
+   "p": 0.3939,
    "provisional": false,
    "no_grade": false,
    "model": "the Rater (opus)",
@@ -638,7 +638,7 @@
    "kind": "memo bottom-up rating",
    "layer": "the memo",
    "group": "The Eight Master Ratings of Capital Deployment Worthiness, bottom-up four",
-   "item_mean": 44.9,
+   "item_mean": 45.0,
    "item_sd": 15.9,
    "boundaries": {
     "A": 66.0,
@@ -647,7 +647,7 @@
     "C+": 55.0,
     "C": 50.0,
     "C-": 46.0,
-    "D": 32.0,
+    "D": 33.0,
     "F": 3.0
    }
   }
