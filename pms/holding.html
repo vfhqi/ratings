@@ -459,7 +459,7 @@ body.so-open .so-pan{display:block} body.so-open{padding-right:250px;box-sizing:
     drawPeers();
     DASH.insightsRender(document.getElementById('insights'), document.getElementById('ins-say'), m);
     DASH.addsRender(document.getElementById('adds'), document.getElementById('add-say'), m);
-    document.getElementById('vkey').innerHTML = DASH.volumeKey(); document.getElementById('rskey').innerHTML = DASH.rsKey();
+    document.getElementById('vkey').innerHTML = DASH.volumeKey(); document.getElementById('rskey').innerHTML = DASH.rsKey(m);
   }
   /* 28-Oct-2026 (Richard: "The text on the SP/MA chart should not run over the lines in the chart"): on a wide screen the exit levels
      are named in a right-hand margin beside the price scale and the tranche dates above the plot, so no text sits on the chart */

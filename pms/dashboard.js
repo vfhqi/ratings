@@ -1209,7 +1209,8 @@
     ends.forEach(function (e) { el('line', { x1: F.W - F.pad.r + 58, x2: F.W - F.pad.r + 72, y1: e.y - 4, y2: e.y - 4, stroke: e.c, 'stroke-width': 2, 'stroke-dasharray': e.dash || '' }, svg); txt(svg, F.W - F.pad.r + 76, e.y, e.t, { fill: e.c, 'font-size': 10.5, 'font-weight': 600 }); });
   }
   function tdPath(svg, F, vals, yfn, color, w, dash, opacity) { var dp = ''; vals.forEach(function (v, i) { if (v == null) { return; } dp += (dp && vals[i - 1] != null ? 'L' : 'M') + F.xi(i).toFixed(1) + ',' + yfn(v).toFixed(1); }); if (dp) el('path', { d: dp, fill: 'none', stroke: color, 'stroke-width': w || 1.5, 'stroke-dasharray': dash || '', opacity: opacity || 1, 'stroke-linejoin': 'round' }, svg); }
-  function rsKey() {
+  function rsKey(m) {   /* AP-2026-12-08: m passed in; it was read from no scope and stopped the Full page ("m is not defined") */
+    m = m || {};
     var ln = function (c) { return '<svg width="22" height="14"><line x1="1" x2="21" y1="7" y2="7" stroke="' + c + '" stroke-width="1.6" stroke-dasharray="5 3"/></svg>'; };
     var sw = function (svg, t) { return '<span class="lk">' + svg + '<span>' + t + '</span></span>'; };
     return [sw('<svg width="22" height="14"><line x1="1" x2="21" y1="7" y2="7" stroke="' + C.stock + '" stroke-width="2"/></svg>', 'Stock RS'), sw('<svg width="22" height="14"><line x1="1" x2="21" y1="7" y2="7" stroke="' + C.sector + '" stroke-width="2"/></svg>', 'Sector RS'), sw('<svg width="22" height="14"><line x1="1" x2="21" y1="7" y2="7" stroke="' + C.industry + '" stroke-width="2"/></svg>', 'Industry RS'),
