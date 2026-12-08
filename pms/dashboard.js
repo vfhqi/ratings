@@ -1087,7 +1087,7 @@
     var marks = (H.events && H.events.length) ? evGroup(H.events).map(function (e) { return { d: e.d, label: short ? evShort(e) : e.label, color: (e.kind === 'entry' || e.kind === 'add') ? trCol(e.tranche) : EVC[e.kind] || '#8250df', kind: e.kind }; })
       : m.tranches.map(function (tr, i) { return { d: tr.entry_date, label: 'tranche ' + tr.tranche_number + ', ' + fmtD(tr.entry_date), color: trCol(tr.tranche_number), row: i }; });
     var RXo = H.rsx;   /* AP-2026-12-08: Stock RS at each MA each month-end and up to the 52-week high (PMS-DASH 28 draws them) */
-    return { lines: lines, marks: marks, keys: keys, rsx: RXo ? { days: RXo.days, ma: RXo.ma_rs, hi: RXo.hi, ccy: RXo.ccy } : null };
+    return { lines: lines, marks: marks, keys: keys, rsx: RXo ? { days: RXo.days, ma: RXo.ma_rs, hi: RXo.hi, ccy: RXo.ccy, st: (RXo.days || []).map(function (d, i) { var hit = null; (m.rs || []).forEach(function (q) { if (q.d === d && q.s != null) hit = q.s; }); return hit != null ? hit : (RXo.hist ? RXo.hist.stock[i] : null); }) } : null };   /* the price's own pill reads the RS chart's own point (m.rs), so both charts show the same number */
   }
   /* PMSD-KEY-2026-11-18 (Richard, 17-Nov-2026: "Move the "9.70 below the..." onto the y-axis and expand the charts to take up the white space on RHS"): each
      level's number sits on the price scale in its line's colour (chart-renderer-dashboard.js PMS-DASH 24) and its words here, under the chart, highest

@@ -1,5 +1,5 @@
 /* chart-renderer-dashboard.js: the PMS Per-stock Dashboard's copy of the Master Dashboard's share price chart.
- * Built by scripts/pms_dashboard_renderer_build.py v1.13 on 2026-12-08T09:56:04 from master-dashboard/index.html (md5 fd291110bfd0dc0237116cac6de7ac1d),
+ * Built by scripts/pms_dashboard_renderer_build.py v1.13 on 2026-12-08T10:02:06 from master-dashboard/index.html (md5 fd291110bfd0dc0237116cac6de7ac1d),
  * lines between 'var chartVis={' and 'window.openChart=function(t){', with the changes marked PMS-DASH 1 to 28. DO NOT EDIT BY HAND: rebuild.
  */
 var CHART_REGISTRY=window.CHART_REGISTRY||{};window.CHART_REGISTRY=CHART_REGISTRY;
@@ -572,13 +572,14 @@ function drawMasterChart(ticker,_sspo){
   if(_pov&&_pov.rsx){(function(R){var _ix={},q;for(q=0;q<chart.length;q++)_ix[chart[q].d]=q;
     var rcol=function(v){return v>=70?'#1a7f37':v>=50?'#57606a':'#cf222e'},r5=function(v){return Math.round(v/5)*5};
     var cpx=function(v){var c=R.ccy||'';return c==='p'?_fpx(v)+'p':(c==='€'||c==='$'||c==='C$')?c+_fpx(v):c+' '+_fpx(v)};
-    var pill=function(t,x,y,c,tc){ctx.font='bold 10px sans-serif';var w=ctx.measureText(t).width+6,hh=14;ctx.globalAlpha=0.15;ctx.fillStyle=c;ctx.fillRect(x-w/2,y-hh+3,w,hh);ctx.globalAlpha=0.55;ctx.strokeStyle=c;ctx.lineWidth=0.8;ctx.strokeRect(x-w/2+0.4,y-hh+3.4,w-0.8,hh-0.8);ctx.globalAlpha=1;ctx.fillStyle=tc;ctx.textAlign='center';ctx.fillText(t,x,y)};
+    var pill=function(t,x,y,c,tc,dk){ctx.font='bold 10px sans-serif';var w=ctx.measureText(t).width+6,hh=14;if(dk){ctx.fillStyle='#ffffff';ctx.fillRect(x-w/2,y-hh+3,w,hh)}ctx.globalAlpha=dk?0.10:0.15;ctx.fillStyle=c;ctx.fillRect(x-w/2,y-hh+3,w,hh);ctx.globalAlpha=dk?0.9:0.55;ctx.strokeStyle=c;ctx.lineWidth=dk?1.1:0.8;ctx.strokeRect(x-w/2+0.4,y-hh+3.4,w-0.8,hh-0.8);ctx.globalAlpha=1;ctx.fillStyle=tc;ctx.textAlign='center';ctx.fillText(t,x,y)};
     if(vis.rsma!==false&&R.days&&R.ma){ctx.save();ctx.beginPath();ctx.rect(pad.l,pad.t,plotW,plotH);ctx.clip();
       var _in=[];R.days.forEach(function(d,k){if(d>=chart[0].d&&d<=chart[chart.length-1].d)_in.push(k)});var _sp=plotW/Math.max(1,_in.length),_st=_sp<34?3:_sp<64?2:1;   /* a narrow chart labels every second or third month-end, the latest always */
       var _lastX=1e9;R.days.slice().reverse().forEach(function(d,kr){var k=R.days.length-1-kr;if(d<chart[0].d||d>chart[chart.length-1].d)return;var _p=_in.indexOf(k);if((_in.length-1-_p)%_st)return;var j=_ix[d];if(j==null){for(q=chart.length-1;q>=0;q--){if(chart[q].d<=d){j=q;break}}}if(j==null)return;if(xPos(j)>_lastX-36)return;_lastX=xPos(j);   /* newest first: a month-end within 36 pixels of a newer stack is left out */
         var L=[];[20,50,100,150,200].forEach(function(p){if(!vis['ma'+p])return;var v=(R.ma[k]||{})[String(p)],mv=chart[j]['ma'+p];if(v==null||!mv)return;L.push({y:priceY(mv)-5,t:'RS '+r5(v),c:maColors[p],tc:rcol(v)})});
+        var sv=R.st?R.st[k]:null;if(sv!=null)L.push({y:priceY(chart[j].c)-5,t:'RS '+sv,c:'#1f2328',tc:rcol(sv),px:1});   /* AP-2026-12-08 09:57 (Richard: "The RS readings should match on the RS chart and the SP chart"): the actual Stock RS on the price, unrounded, the RS chart's own reading that day */
         L.sort(function(a,b){return a.y-b.y});for(var i=1;i<L.length;i++)if(L[i].y<L[i-1].y+14)L[i].y=L[i-1].y+14;
-        L.forEach(function(o){pill(o.t,Math.min(xPos(j),pad.l+plotW-18),o.y,o.c,o.tc)})});ctx.restore()}
+        L.forEach(function(o){pill(o.t,Math.min(xPos(j),pad.l+plotW-18),o.y,o.c,o.tc,o.px)})});ctx.restore()}
     if(vis.rshi!==false&&R.hi&&R.hi.length){var cx=pad.l+plotW*0.58,ys=[];
       var _nar=plotW<420;R.hi.forEach(function(L){if(_nar&&!L.high)return;var y=priceY(L.px),up=false;if(y<pad.t+2){if(!L.high)return;y=pad.t+2;up=true}if(y>pad.t+plotH)return;if(ys.some(function(z){return Math.abs(z-y)<14}))return;ys.push(y);
         ctx.strokeStyle='#6e7781';ctx.lineWidth=L.high?1.3:1;ctx.globalAlpha=L.high?0.85:0.6;ctx.setLineDash([2,3]);ctx.beginPath();ctx.moveTo(cx,y);ctx.lineTo(pad.l+plotW,y);ctx.stroke();ctx.setLineDash([]);ctx.globalAlpha=1;
