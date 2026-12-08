@@ -388,7 +388,7 @@ body.so-open .so-pan{display:block} body.so-open{padding-right:250px;box-sizing:
     m = DASH.model(Hd);
     var brand = m.notHeld ? 'Per-stock Dashboard' : 'PMS Per-stock Dashboard';
     document.title = m.name + ': ' + brand; document.getElementById('brand').textContent = brand;
-    if (m.notHeld) { document.getElementById('s8-say').textContent = 'Sell Criteria 1 to 5, read as if held; nearest first'; }
+    if (m.notHeld) { document.getElementById('s8-say').textContent = 'The three Sell Criteria, read as if bought today as a Core Investment; nearest first'; }
     document.getElementById('asof').textContent = 'readings as at ' + fmtDY(m.asof) + ' (Fridays read ' + fmtD(m.lastFriday) + '; month-end read ' + fmtD(m.lastME) + ')';
     renderHead();
     DASH.overlay(m, links);
@@ -424,7 +424,7 @@ body.so-open .so-pan{display:block} body.so-open{padding-right:250px;box-sizing:
     document.getElementById('head').innerHTML = '<h1>' + esc(m.name) + ' <span class="tk">' + esc(m.t) + '</span></h1>' +
       '<div class="sub">' + esc(m.ind) + ' &middot; ' + esc(m.sec) + ' &middot; cohort: ' + esc(m.coh || 'none named') + '</div>' +
       (window.PMS_LIST_WORDS && window.PMS_LIST_WORDS(m.H.system) ? '<div class="sub" style="font-weight:600;color:#1d4f3a">' + window.PMS_LIST_WORDS(m.H.system) + '</div>' : '') +   /* AL-2026-12-07 R5 */
-      (m.notHeld ? '<div class="sub"><span class="pill grey">Not held</span> Sell Criteria 1 to 5 are read as if it were held, as the Master Dashboard reads them; no tranches, stop-losses or item 10.</div>'
+      (m.notHeld ? '<div class="sub"><span class="pill grey">Not held</span> The three Sell Criteria are read as if it were bought today as a Core Investment; no tranches or stop-losses.</div>'
         : '<div class="sub"><span class="pill ' + (m.probing ? 'blue' : 'grey') + '">' + esc(m.status) + '</span> <b>' + R.size_pct.toFixed(1) + '%</b> of capital now: ' + esc(trs) + '</div>' + DASH.orderLine(m));   /* 31-Oct-2026 (D-PMS-V4-126): what the rules do today, and the room to add, at the top */
   }
   /* items 6 and 7: the Master Dashboard's valuation chart itself, embedded (Richard, 27c: "The valuation charts should be the one from the master dashboard") */
