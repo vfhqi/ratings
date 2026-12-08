@@ -1,6 +1,6 @@
 {
  "source": "rs-dashboard.html",
- "current_week": "2026-12-07",
+ "current_week": "2026-12-08",
  "prior_week": "2026-10-09",
  "industry": {
   "A. Consumer staples": {
@@ -70,7 +70,7 @@
  },
  "sector": {
   "A.1. Beverages": {
-   "current": "B",
+   "current": "A",
    "prior": "C"
   },
   "A.2. Tobacco": {
@@ -90,7 +90,7 @@
    "prior": "D"
   },
   "A.7. General retail": {
-   "current": "C",
+   "current": "B",
    "prior": "D"
   },
   "B.11. Biotech - clinical stage": {
@@ -102,7 +102,7 @@
    "prior": "F"
   },
   "B.4. Pharma manufacturing services and supplies": {
-   "current": "C",
+   "current": "D",
    "prior": "D"
   },
   "B.5. Medtech - consumables": {
@@ -130,7 +130,7 @@
    "prior": "D"
   },
   "D.3. Infrastructure - telecom towers": {
-   "current": "C",
+   "current": "D",
    "prior": "F"
   },
   "E.1. Utilities - regulated networks": {
@@ -194,7 +194,7 @@
    "prior": "D"
   },
   "H.14. Automotive - retail, aftermarket, leasing and rental": {
-   "current": "D",
+   "current": "C",
    "prior": "D"
   },
   "H.15. Automotive - OEM or supplier": {
@@ -222,7 +222,7 @@
    "prior": "A"
   },
   "H.6. Gambling - operators and B2B suppliers": {
-   "current": "D",
+   "current": "F",
    "prior": "D"
   },
   "H.9. Hotels, leisure and hospitality": {
@@ -266,7 +266,7 @@
    "prior": "A"
   },
   "K.1. Outsourced business services: facilities, security, catering, waste and support": {
-   "current": "B",
+   "current": "C",
    "prior": "C"
   },
   "K.11. Information services": {
@@ -298,7 +298,7 @@
    "prior": "F"
   },
   "M.3. Chemicals - Specialty and industrial gases": {
-   "current": "A",
+   "current": "B",
    "prior": "B"
   },
   "M.4. Chemicals - Base": {
@@ -334,7 +334,7 @@
    "prior": "F"
   },
   "N.5. Real estate - healthcare, student, storage, hotels and other specialist": {
-   "current": "D",
+   "current": "F",
    "prior": "F"
   },
   "N.6. Real estate - developers and services": {
@@ -358,11 +358,11 @@
    "prior": "C"
   },
   "O.17. Engineered components, polymers and electronics manufacturing": {
-   "current": "D",
+   "current": "C",
    "prior": "C"
   },
   "O.18. Test, measurement, sensing and safety technology": {
-   "current": "F",
+   "current": "D",
    "prior": "B"
   },
   "O.19. Diversified industrial groups": {
@@ -398,7 +398,7 @@
    "prior": "A"
   },
   "P.4. Agriculture": {
-   "current": "F",
+   "current": "D",
    "prior": "D"
   },
   "P.5. Metals and mining": {
