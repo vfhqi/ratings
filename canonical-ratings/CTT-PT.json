@@ -1,6 +1,6 @@
 {
  "ticker": "CTT-PT",
- "generated": "2026-12-09 04:26:04",
+ "generated": "2026-12-09 05:36:06",
  "builder": "build-canonical-ratings.py 1.8",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -70,9 +70,9 @@
    "score": 58.0,
    "grade": "D",
    "letter": "D",
-   "rank": 192,
+   "rank": 191,
    "n": 305,
-   "p": 0.3328,
+   "p": 0.3361,
    "provisional": false,
    "no_grade": false,
    "model": "the Rater (opus)",
@@ -248,7 +248,7 @@
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",
-   "item_mean": 62.9,
+   "item_mean": 63.0,
    "item_sd": 23.0,
    "boundaries": {
     "A": 90.0,
@@ -287,16 +287,16 @@
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",
-   "item_mean": 41.6,
-   "item_sd": 11.9,
+   "item_mean": 41.5,
+   "item_sd": 12.0,
    "boundaries": {
     "A": 57.0,
     "B+": 54.0,
     "B": 51.0,
     "C+": 47.0,
     "C": 46.0,
-    "C-": 45.0,
-    "D": 35.0,
+    "C-": 44.0,
+    "D": 34.0,
     "F": 8.0
    }
   },
@@ -326,7 +326,7 @@
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",
-   "item_mean": 68.5,
+   "item_mean": 68.4,
    "item_sd": 17.8,
    "boundaries": {
     "A": 90.0,
@@ -404,7 +404,7 @@
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",
-   "item_mean": 51.4,
+   "item_mean": 51.3,
    "item_sd": 11.3,
    "boundaries": {
     "A": 65.0,
@@ -482,7 +482,7 @@
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",
-   "item_mean": 53.1,
+   "item_mean": 53.0,
    "item_sd": 23.7,
    "boundaries": {
     "A": 90.0,
@@ -521,7 +521,7 @@
    "kind": "memo bottom-up rating",
    "layer": "the memo",
    "group": "The Eight Master Ratings of Capital Deployment Worthiness, bottom-up four",
-   "item_mean": 58.3,
+   "item_mean": 58.2,
    "item_sd": 14.2,
    "boundaries": {
     "A": 76.0,
@@ -577,9 +577,9 @@
    "score": 55.0,
    "grade": "D",
    "letter": "D",
-   "rank": 189,
+   "rank": 188,
    "n": 305,
-   "p": 0.3623,
+   "p": 0.3639,
    "provisional": false,
    "no_grade": false,
    "model": "the Rater (opus)",
@@ -607,7 +607,7 @@
     "B": 70.0,
     "C+": 66.0,
     "C": 64.0,
-    "C-": 62.0,
+    "C-": 60.0,
     "D": 46.0,
     "F": 6.0
    }

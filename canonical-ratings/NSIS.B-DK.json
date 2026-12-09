@@ -1,6 +1,6 @@
 {
  "ticker": "NSIS.B-DK",
- "generated": "2026-12-09 04:26:04",
+ "generated": "2026-12-09 05:36:06",
  "builder": "build-canonical-ratings.py 1.8",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -53,14 +53,14 @@
    "kind": "question",
    "layer": "first layer",
    "group": "External change forces",
-   "item_mean": 57.3,
+   "item_mean": 57.2,
    "item_sd": 15.1,
    "boundaries": {
     "A": 78.0,
     "B+": 72.0,
     "B": 70.0,
     "C+": 64.0,
-    "C": 62.0,
+    "C": 61.0,
     "C-": 60.0,
     "D": 47.0,
     "F": 20.0
@@ -131,7 +131,7 @@
    "kind": "question",
    "layer": "first layer",
    "group": "External change forces",
-   "item_mean": 49.5,
+   "item_mean": 49.4,
    "item_sd": 10.6,
    "boundaries": {
     "A": 64.0,
@@ -170,13 +170,13 @@
    "kind": "question",
    "layer": "first layer",
    "group": "External change forces",
-   "item_mean": 51.5,
-   "item_sd": 15.5,
+   "item_mean": 51.4,
+   "item_sd": 15.4,
    "boundaries": {
     "A": 74.0,
     "B+": 66.0,
     "B": 62.0,
-    "C+": 58.0,
+    "C+": 57.0,
     "C": 55.0,
     "C-": 53.0,
     "D": 42.0,
@@ -249,12 +249,12 @@
    "layer": "first layer",
    "group": "External change forces",
    "item_mean": 55.1,
-   "item_sd": 15.9,
+   "item_sd": 15.8,
    "boundaries": {
     "A": 72.0,
     "B+": 70.0,
     "B": 68.0,
-    "C+": 66.0,
+    "C+": 64.0,
     "C": 62.0,
     "C-": 60.0,
     "D": 45.0,
@@ -287,7 +287,7 @@
    "kind": "question",
    "layer": "first layer",
    "group": "External change forces",
-   "item_mean": 40.9,
+   "item_mean": 40.8,
    "item_sd": 7.5,
    "boundaries": {
     "A": 52.0,
@@ -326,7 +326,7 @@
    "kind": "question",
    "layer": "first layer",
    "group": "External change forces",
-   "item_mean": 62.0,
+   "item_mean": 61.9,
    "item_sd": 14.8,
    "boundaries": {
     "A": 82.0,
@@ -335,7 +335,7 @@
     "C+": 68.0,
     "C": 66.0,
     "C-": 64.0,
-    "D": 55.0,
+    "D": 56.0,
     "F": 10.0
    }
   },
@@ -365,7 +365,7 @@
    "kind": "question",
    "layer": "first layer",
    "group": "External change forces",
-   "item_mean": 47.8,
+   "item_mean": 47.7,
    "item_sd": 5.9,
    "boundaries": {
     "A": null,
@@ -443,8 +443,8 @@
    "kind": "group judgement",
    "layer": "first layer",
    "group": "External change forces",
-   "item_mean": 52.6,
-   "item_sd": 15.0,
+   "item_mean": 52.5,
+   "item_sd": 14.9,
    "boundaries": {
     "A": 70.0,
     "B+": 66.0,
@@ -483,7 +483,7 @@
    "layer": "first layer",
    "group": "Internal change forces",
    "item_mean": 55.9,
-   "item_sd": 11.2,
+   "item_sd": 11.1,
    "boundaries": {
     "A": 73.0,
     "B+": 68.0,
@@ -561,7 +561,7 @@
    "layer": "first layer",
    "group": "Internal change forces",
    "item_mean": 52.4,
-   "item_sd": 14.7,
+   "item_sd": 14.6,
    "boundaries": {
     "A": 74.0,
     "B+": 68.0,
@@ -639,13 +639,13 @@
    "layer": "first layer",
    "group": "Internal change forces",
    "item_mean": 54.0,
-   "item_sd": 12.3,
+   "item_sd": 12.2,
    "boundaries": {
     "A": 74.0,
     "B+": 68.0,
     "B": 60.0,
     "C+": 57.0,
-    "C": 55.0,
+    "C": 54.0,
     "C-": 53.0,
     "D": 48.0,
     "F": 18.0
@@ -716,8 +716,8 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Internal change forces",
-   "item_mean": 48.7,
-   "item_sd": 12.7,
+   "item_mean": 48.6,
+   "item_sd": 12.6,
    "boundaries": {
     "A": 64.0,
     "B+": 60.0,
@@ -755,14 +755,14 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Internal change forces",
-   "item_mean": 52.5,
+   "item_mean": 52.4,
    "item_sd": 9.8,
    "boundaries": {
     "A": 66.0,
     "B+": 60.0,
     "B": 58.0,
     "C+": 56.0,
-    "C": 54.0,
+    "C": 52.0,
     "C-": 51.0,
     "D": 49.0,
     "F": 12.0
@@ -794,7 +794,7 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Internal change forces",
-   "item_mean": 52.8,
+   "item_mean": 52.7,
    "item_sd": 13.5,
    "boundaries": {
     "A": 74.0,
@@ -989,7 +989,7 @@
    "kind": "group judgement",
    "layer": "first layer",
    "group": "Internal change forces",
-   "item_mean": 59.2,
+   "item_mean": 59.1,
    "item_sd": 9.6,
    "boundaries": {
     "A": 71.0,
@@ -997,7 +997,7 @@
     "B": 65.0,
     "C+": 64.0,
     "C": 62.0,
-    "C-": 61.0,
+    "C-": 60.0,
     "D": 55.0,
     "F": 14.0
    }
@@ -1029,7 +1029,7 @@
    "layer": "first layer",
    "group": "Industry and Value Chain",
    "item_mean": 65.1,
-   "item_sd": 15.5,
+   "item_sd": 15.4,
    "boundaries": {
     "A": 85.0,
     "B+": 82.0,
@@ -1067,7 +1067,7 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Industry and Value Chain",
-   "item_mean": 62.4,
+   "item_mean": 62.3,
    "item_sd": 22.3,
    "boundaries": {
     "A": 86.0,
@@ -1076,7 +1076,7 @@
     "C+": 78.0,
     "C": 74.0,
     "C-": 70.0,
-    "D": 52.0,
+    "D": 50.0,
     "F": 12.0
    }
   },
@@ -1107,14 +1107,14 @@
    "layer": "first layer",
    "group": "Industry and Value Chain",
    "item_mean": 60.5,
-   "item_sd": 17.3,
+   "item_sd": 17.2,
    "boundaries": {
     "A": 80.0,
     "B+": 78.0,
     "B": 75.0,
     "C+": 72.0,
     "C": 67.0,
-    "C-": 65.0,
+    "C-": 64.0,
     "D": 48.0,
     "F": 12.0
    }
@@ -1184,8 +1184,8 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Industry and Value Chain",
-   "item_mean": 58.7,
-   "item_sd": 18.3,
+   "item_mean": 58.6,
+   "item_sd": 18.2,
    "boundaries": {
     "A": 82.0,
     "B+": 78.0,
@@ -1224,7 +1224,7 @@
    "layer": "first layer",
    "group": "Industry and Value Chain",
    "item_mean": 52.3,
-   "item_sd": 16.4,
+   "item_sd": 16.3,
    "boundaries": {
     "A": 76.0,
     "B+": 70.0,
@@ -1262,13 +1262,13 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Industry and Value Chain",
-   "item_mean": 58.8,
-   "item_sd": 14.0,
+   "item_mean": 58.7,
+   "item_sd": 13.9,
    "boundaries": {
     "A": 77.0,
     "B+": 74.0,
     "B": 70.0,
-    "C+": 67.0,
+    "C+": 66.0,
     "C": 63.0,
     "C-": 60.0,
     "D": 50.0,
@@ -1301,7 +1301,7 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Industry and Value Chain",
-   "item_mean": 47.3,
+   "item_mean": 47.2,
    "item_sd": 12.5,
    "boundaries": {
     "A": 62.0,
@@ -1340,13 +1340,13 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Industry and Value Chain",
-   "item_mean": 57.7,
+   "item_mean": 57.6,
    "item_sd": 12.5,
    "boundaries": {
     "A": 74.0,
     "B+": 70.0,
     "B": 68.0,
-    "C+": 65.0,
+    "C+": 64.0,
     "C": 62.0,
     "C-": 58.0,
     "D": 50.0,
@@ -1419,7 +1419,7 @@
    "layer": "first layer",
    "group": "Industry and Value Chain",
    "item_mean": 50.4,
-   "item_sd": 13.4,
+   "item_sd": 13.3,
    "boundaries": {
     "A": 70.0,
     "B+": 64.0,
@@ -1465,8 +1465,8 @@
     "B": 64.0,
     "C+": 60.0,
     "C": 56.0,
-    "C-": 55.0,
-    "D": 42.0,
+    "C-": 54.0,
+    "D": 44.0,
     "F": 20.0
    }
   },
@@ -1496,8 +1496,8 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Industry and Value Chain",
-   "item_mean": 53.4,
-   "item_sd": 13.3,
+   "item_mean": 53.5,
+   "item_sd": 13.2,
    "boundaries": {
     "A": 72.0,
     "B+": 66.0,
@@ -1535,7 +1535,7 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Industry and Value Chain",
-   "item_mean": 52.1,
+   "item_mean": 52.0,
    "item_sd": 15.0,
    "boundaries": {
     "A": 72.0,
@@ -1613,8 +1613,8 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Industry and Value Chain",
-   "item_mean": 50.4,
-   "item_sd": 14.8,
+   "item_mean": 50.2,
+   "item_sd": 14.9,
    "boundaries": {
     "A": 70.0,
     "B+": 64.0,
@@ -1652,14 +1652,14 @@
    "kind": "group judgement",
    "layer": "first layer",
    "group": "Industry and Value Chain",
-   "item_mean": 58.1,
+   "item_mean": 58.0,
    "item_sd": 13.8,
    "boundaries": {
     "A": 76.0,
     "B+": 73.0,
     "B": 70.0,
     "C+": 65.0,
-    "C": 62.0,
+    "C": 61.0,
     "C-": 60.0,
     "D": 50.0,
     "F": 20.0
@@ -1699,7 +1699,7 @@
     "B": 68.0,
     "C+": 64.0,
     "C": 62.0,
-    "C-": null,
+    "C-": 60.0,
     "D": 52.0,
     "F": 26.0
    }
@@ -1730,8 +1730,8 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Company - Competitive advantage",
-   "item_mean": 53.9,
-   "item_sd": 15.6,
+   "item_mean": 54.0,
+   "item_sd": 15.5,
    "boundaries": {
     "A": 76.0,
     "B+": 72.0,
@@ -1769,8 +1769,8 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Company - Competitive advantage",
-   "item_mean": 58.4,
-   "item_sd": 16.6,
+   "item_mean": 58.3,
+   "item_sd": 16.5,
    "boundaries": {
     "A": 82.0,
     "B+": 75.0,
@@ -1778,7 +1778,7 @@
     "C+": 66.0,
     "C": 64.0,
     "C-": 60.0,
-    "D": 50.0,
+    "D": 49.0,
     "F": 18.0
    }
   },
@@ -1847,8 +1847,8 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Company - Competitive advantage",
-   "item_mean": 43.1,
-   "item_sd": 19.5,
+   "item_mean": 43.0,
+   "item_sd": 19.4,
    "boundaries": {
     "A": 70.0,
     "B+": 64.0,
@@ -1886,11 +1886,11 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Company - Competitive advantage",
-   "item_mean": 41.1,
+   "item_mean": 41.2,
    "item_sd": 15.1,
    "boundaries": {
     "A": 62.0,
-    "B+": 55.0,
+    "B+": 56.0,
     "B": 50.0,
     "C+": 46.0,
     "C": 45.0,
@@ -1926,7 +1926,7 @@
    "layer": "first layer",
    "group": "Company - Competitive advantage",
    "item_mean": 53.9,
-   "item_sd": 16.4,
+   "item_sd": 16.3,
    "boundaries": {
     "A": 76.0,
     "B+": 70.0,
@@ -1973,7 +1973,7 @@
     "C+": 60.0,
     "C": 58.0,
     "C-": 56.0,
-    "D": 46.0,
+    "D": 47.0,
     "F": 24.0
    }
   },
@@ -2003,7 +2003,7 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Company - Economic strength",
-   "item_mean": 43.8,
+   "item_mean": 43.6,
    "item_sd": 19.8,
    "boundaries": {
     "A": 70.0,
@@ -2042,7 +2042,7 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Company - Economic strength",
-   "item_mean": 50.2,
+   "item_mean": 50.1,
    "item_sd": 15.6,
    "boundaries": {
     "A": 74.0,
@@ -2050,7 +2050,7 @@
     "B": 62.0,
     "C+": 58.0,
     "C": 55.0,
-    "C-": 52.0,
+    "C-": 50.0,
     "D": 40.0,
     "F": 15.0
    }
@@ -2081,13 +2081,13 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Company - Economic strength",
-   "item_mean": 53.7,
-   "item_sd": 20.1,
+   "item_mean": 53.5,
+   "item_sd": 20.2,
    "boundaries": {
     "A": 82.0,
     "B+": 74.0,
     "B": 70.0,
-    "C+": 66.0,
+    "C+": 64.0,
     "C": 60.0,
     "C-": 56.0,
     "D": 42.0,
@@ -2120,8 +2120,8 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Company - Economic strength",
-   "item_mean": 46.5,
-   "item_sd": 20.1,
+   "item_mean": 46.2,
+   "item_sd": 20.3,
    "boundaries": {
     "A": 74.0,
     "B+": 68.0,
@@ -2159,8 +2159,8 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Company - Economic strength",
-   "item_mean": 52.2,
-   "item_sd": 19.6,
+   "item_mean": 51.9,
+   "item_sd": 19.8,
    "boundaries": {
     "A": 80.0,
     "B+": 72.0,
@@ -2237,8 +2237,8 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Company - Economic strength",
-   "item_mean": 49.4,
-   "item_sd": 13.2,
+   "item_mean": 49.3,
+   "item_sd": 13.1,
    "boundaries": {
     "A": 66.0,
     "B+": 62.0,
@@ -2276,13 +2276,13 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Company - Economic strength",
-   "item_mean": 58.1,
-   "item_sd": 18.1,
+   "item_mean": 57.9,
+   "item_sd": 18.2,
    "boundaries": {
     "A": 80.0,
     "B+": 74.0,
     "B": 72.0,
-    "C+": null,
+    "C+": 70.0,
     "C": 68.0,
     "C-": 65.0,
     "D": 45.0,
@@ -2315,8 +2315,8 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Company - Economic strength",
-   "item_mean": 48.2,
-   "item_sd": 14.6,
+   "item_mean": 48.1,
+   "item_sd": 14.7,
    "boundaries": {
     "A": 70.0,
     "B+": 62.0,
@@ -2354,7 +2354,7 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Company - Economic strength",
-   "item_mean": 61.6,
+   "item_mean": 61.5,
    "item_sd": 9.6,
    "boundaries": {
     "A": 74.0,
@@ -2394,14 +2394,14 @@
    "layer": "first layer",
    "group": "Company - Economic strength",
    "item_mean": 47.0,
-   "item_sd": 17.1,
+   "item_sd": 17.0,
    "boundaries": {
     "A": 72.0,
     "B+": 64.0,
     "B": 60.0,
     "C+": 55.0,
     "C": 50.0,
-    "C-": 48.0,
+    "C-": 47.0,
     "D": 35.0,
     "F": 10.0
    }
@@ -2432,15 +2432,15 @@
    "kind": "group judgement",
    "layer": "first layer",
    "group": "Company - Economic strength",
-   "item_mean": 50.5,
-   "item_sd": 15.7,
+   "item_mean": 50.3,
+   "item_sd": 15.8,
    "boundaries": {
     "A": 72.0,
     "B+": 66.0,
     "B": 63.0,
     "C+": 58.0,
     "C": 55.0,
-    "C-": 52.0,
+    "C-": 50.0,
     "D": 38.0,
     "F": 4.0
    }
@@ -2471,7 +2471,7 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Company - Management",
-   "item_mean": 57.3,
+   "item_mean": 57.2,
    "item_sd": 16.1,
    "boundaries": {
     "A": 82.0,
@@ -2480,7 +2480,7 @@
     "C+": 63.0,
     "C": 60.0,
     "C-": 56.0,
-    "D": 44.0,
+    "D": 45.0,
     "F": 25.0
    }
   },
@@ -2510,7 +2510,7 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Company - Management",
-   "item_mean": 58.6,
+   "item_mean": 58.5,
    "item_sd": 9.9,
    "boundaries": {
     "A": 72.0,
@@ -2549,7 +2549,7 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Company - Management",
-   "item_mean": 60.0,
+   "item_mean": 59.8,
    "item_sd": 11.2,
    "boundaries": {
     "A": 75.0,
@@ -2636,7 +2636,7 @@
     "C+": 68.0,
     "C": 64.0,
     "C-": 60.0,
-    "D": 50.0,
+    "D": 52.0,
     "F": 12.0
    }
   },
@@ -2672,9 +2672,9 @@
     "A": 72.0,
     "B+": 67.0,
     "B": 64.0,
-    "C+": 60.0,
+    "C+": 58.0,
     "C": 56.0,
-    "C-": 55.0,
+    "C-": 54.0,
     "D": 45.0,
     "F": 15.0
    }
@@ -2705,8 +2705,8 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Company - Management",
-   "item_mean": 53.6,
-   "item_sd": 11.1,
+   "item_mean": 53.5,
+   "item_sd": 11.2,
    "boundaries": {
     "A": 66.0,
     "B+": 63.0,
@@ -2714,7 +2714,7 @@
     "C+": 60.0,
     "C": 57.0,
     "C-": 55.0,
-    "D": 47.0,
+    "D": 46.0,
     "F": 15.0
    }
   },
@@ -2744,7 +2744,7 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Company - Management",
-   "item_mean": 57.4,
+   "item_mean": 57.3,
    "item_sd": 15.3,
    "boundaries": {
     "A": 80.0,
@@ -2783,8 +2783,8 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Company - Management",
-   "item_mean": 53.3,
-   "item_sd": 15.4,
+   "item_mean": 53.2,
+   "item_sd": 15.3,
    "boundaries": {
     "A": 72.0,
     "B+": 66.0,
@@ -2822,15 +2822,15 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Company - Management",
-   "item_mean": 46.3,
-   "item_sd": 13.0,
+   "item_mean": 46.2,
+   "item_sd": 12.9,
    "boundaries": {
     "A": 64.0,
     "B+": 60.0,
     "B": 56.0,
     "C+": 54.0,
     "C": 52.0,
-    "C-": 47.0,
+    "C-": 46.0,
     "D": 40.0,
     "F": 6.0
    }
@@ -2861,14 +2861,14 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Company - Management",
-   "item_mean": 45.8,
-   "item_sd": 14.2,
+   "item_mean": 45.7,
+   "item_sd": 14.3,
    "boundaries": {
     "A": 66.0,
     "B+": 60.0,
     "B": 56.0,
     "C+": 52.0,
-    "C": 50.0,
+    "C": 48.0,
     "C-": 46.0,
     "D": 36.0,
     "F": 5.0
@@ -2900,7 +2900,7 @@
    "kind": "group judgement",
    "layer": "first layer",
    "group": "Company - Management",
-   "item_mean": 54.3,
+   "item_mean": 54.2,
    "item_sd": 11.9,
    "boundaries": {
     "A": 72.0,
@@ -2939,12 +2939,12 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Risks",
-   "item_mean": 53.0,
+   "item_mean": 53.1,
    "item_sd": 20.6,
    "boundaries": {
     "A": 82.0,
     "B+": 75.0,
-    "B": 70.0,
+    "B": 72.0,
     "C+": 68.0,
     "C": 62.0,
     "C-": 55.0,
@@ -2979,7 +2979,7 @@
    "layer": "first layer",
    "group": "Risks",
    "item_mean": 46.0,
-   "item_sd": 13.0,
+   "item_sd": 12.9,
    "boundaries": {
     "A": 65.0,
     "B+": 62.0,
@@ -3023,8 +3023,8 @@
     "A": 40.0,
     "B+": 38.0,
     "B": 35.0,
-    "C+": 33.0,
-    "C": 32.0,
+    "C+": 32.0,
+    "C": null,
     "C-": 30.0,
     "D": 24.0,
     "F": 8.0
@@ -3056,7 +3056,7 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Risks",
-   "item_mean": 47.1,
+   "item_mean": 47.2,
    "item_sd": 15.4,
    "boundaries": {
     "A": 66.0,
@@ -3174,7 +3174,7 @@
    "layer": "first layer",
    "group": "Guidance",
    "item_mean": 48.8,
-   "item_sd": 18.4,
+   "item_sd": 18.3,
    "boundaries": {
     "A": 74.0,
     "B+": 70.0,
@@ -3212,7 +3212,7 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Guidance",
-   "item_mean": 52.1,
+   "item_mean": 52.0,
    "item_sd": 15.0,
    "boundaries": {
     "A": 70.0,
@@ -3251,8 +3251,8 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Guidance",
-   "item_mean": 53.1,
-   "item_sd": 16.1,
+   "item_mean": 52.8,
+   "item_sd": 16.3,
    "boundaries": {
     "A": 74.0,
     "B+": 70.0,
@@ -3298,7 +3298,7 @@
     "B": 62.0,
     "C+": 57.0,
     "C": 56.0,
-    "C-": 54.0,
+    "C-": 53.0,
     "D": 46.0,
     "F": 15.0
    }
@@ -3329,8 +3329,8 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Guidance",
-   "item_mean": 42.9,
-   "item_sd": 12.2,
+   "item_mean": 42.8,
+   "item_sd": 12.3,
    "boundaries": {
     "A": 58.0,
     "B+": 52.0,
@@ -3338,7 +3338,7 @@
     "C+": 46.0,
     "C": 45.0,
     "C-": 44.0,
-    "D": 36.0,
+    "D": 35.0,
     "F": 12.0
    }
   },
@@ -3368,7 +3368,7 @@
    "kind": "group judgement",
    "layer": "first layer",
    "group": "Guidance",
-   "item_mean": 50.7,
+   "item_mean": 50.6,
    "item_sd": 13.0,
    "boundaries": {
     "A": 70.0,
@@ -3407,7 +3407,7 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Sell-side estimates",
-   "item_mean": 43.6,
+   "item_mean": 43.5,
    "item_sd": 8.9,
    "boundaries": {
     "A": 55.0,
@@ -3446,8 +3446,8 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Sell-side estimates",
-   "item_mean": 48.9,
-   "item_sd": 14.7,
+   "item_mean": 48.7,
+   "item_sd": 14.8,
    "boundaries": {
     "A": 70.0,
     "B+": 66.0,
@@ -3485,7 +3485,7 @@
    "kind": "question",
    "layer": "first layer",
    "group": "Sell-side estimates",
-   "item_mean": 45.0,
+   "item_mean": 45.1,
    "item_sd": 16.6,
    "boundaries": {
     "A": 65.0,
@@ -3524,7 +3524,7 @@
    "kind": "group judgement",
    "layer": "first layer",
    "group": "Sell-side estimates",
-   "item_mean": 43.2,
+   "item_mean": 43.1,
    "item_sd": 10.6,
    "boundaries": {
     "A": 57.0,
@@ -3564,12 +3564,12 @@
    "layer": "first layer",
    "group": "Stock market narrative",
    "item_mean": 46.5,
-   "item_sd": 10.4,
+   "item_sd": 10.3,
    "boundaries": {
     "A": 57.0,
     "B+": 56.0,
     "B": 54.0,
-    "C+": 53.0,
+    "C+": 52.0,
     "C": 50.0,
     "C-": 48.0,
     "D": 44.0,
@@ -3608,7 +3608,7 @@
     "A": 56.0,
     "B+": 55.0,
     "B": 53.0,
-    "C+": 52.0,
+    "C+": 50.0,
     "C": 48.0,
     "C-": 47.0,
     "D": 42.0,
