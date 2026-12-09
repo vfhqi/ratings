@@ -62,6 +62,7 @@ body.so-open .so-pan{display:block} body.so-open{padding-right:250px;box-sizing:
 @media (max-width:1100px){body.so-open{padding-right:0}.so-pan{box-shadow:-4px 0 16px rgba(0,0,0,.18)}}   /* iPad and smaller: the list lies over the page, so the charts keep their width */
 @media (max-width:600px){body.so-open{padding-right:0}.so-pan{width:78vw;box-shadow:-4px 0 16px rgba(0,0,0,.18)}body.so-open .so-btn,body.so-open .ov-btn{right:78vw}}
 </style>
+<style>.sec > h2 .cotag{font-size:11px;font-weight:500;color:#8b939e;margin-left:10px;white-space:nowrap}</style>
 </head>
 <body class="v2">
 <!-- version 2.3 (29-Oct-2026, Richie login): see the note above item 1. version 2 (27-Oct-2026): Richard's rebuild, one column, his items only and in his order (D-PMS-V4-16, V4-33 to V4-57).
@@ -393,6 +394,13 @@ body.so-open .so-pan{display:block} body.so-open{padding-right:250px;box-sizing:
     if (m.notHeld) { document.getElementById('s8-say').textContent = 'The three Sell Criteria, read as if bought today as a Core Investment; nearest first'; }
     document.getElementById('asof').textContent = 'readings as at ' + fmtDY(m.asof) + ' (Fridays read ' + fmtD(m.lastFriday) + '; month-end read ' + fmtD(m.lastME) + ')';
     renderHead();
+    /* AU-2026-12-09 (Richard, 9-Dec-2026 12:59: "In the titles for each of the panels in the per stock dashboard (not one pager layout) add the
+       company name + ticker subtle (such that if I screen grab it, the company name is present)"): each full-page item's title carries the
+       company and ticker in small grey text */
+    Array.prototype.forEach.call(document.querySelectorAll('.sec > h2 > span:first-child'), function (sp) {
+      var c = sp.querySelector('.cotag'); if (!c) { c = document.createElement('span'); c.className = 'cotag'; sp.appendChild(c); }
+      c.textContent = m.name + ' (' + m.t + ')';
+    });
     DASH.overlay(m, links);
     /* 6-Nov-2026 (D-PMS-V4-151): two views of the one page, the one-screen six panels (the default) and this full page; each browser
        remembers the last one chosen; a view is drawn only while it shows, so every chart measures its real size */
