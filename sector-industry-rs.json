@@ -1,6 +1,6 @@
 {
  "source": "rs-dashboard.html",
- "current_week": "2026-12-08",
+ "current_week": "2026-12-09",
  "prior_week": "2026-10-09",
  "industry": {
   "A. Consumer staples": {
@@ -70,7 +70,7 @@
  },
  "sector": {
   "A.1. Beverages": {
-   "current": "A",
+   "current": "B",
    "prior": "C"
   },
   "A.2. Tobacco": {
@@ -94,11 +94,11 @@
    "prior": "D"
   },
   "B.11. Biotech - clinical stage": {
-   "current": "C",
+   "current": "D",
    "prior": "F"
   },
   "B.3. Hospitals, clinics and care homes": {
-   "current": "D",
+   "current": "C",
    "prior": "F"
   },
   "B.4. Pharma manufacturing services and supplies": {
@@ -110,11 +110,11 @@
    "prior": "F"
   },
   "B.6. Medtech - capital goods": {
-   "current": "B",
+   "current": "A",
    "prior": "C"
   },
   "B.7. Pharma/biotech": {
-   "current": "A",
+   "current": "B",
    "prior": "C"
   },
   "B.8. Healthcare distribution and retail": {
@@ -150,7 +150,7 @@
    "prior": "F"
   },
   "F.2. Defence - Non-primes": {
-   "current": "C",
+   "current": "B",
    "prior": "F"
   },
   "G.1. Insurance": {
@@ -202,7 +202,7 @@
    "prior": "F"
   },
   "H.16. Homebuilders": {
-   "current": "F",
+   "current": "D",
    "prior": "D"
   },
   "H.17. Consumer products": {
@@ -222,7 +222,7 @@
    "prior": "A"
   },
   "H.6. Gambling - operators and B2B suppliers": {
-   "current": "F",
+   "current": "D",
    "prior": "D"
   },
   "H.9. Hotels, leisure and hospitality": {
@@ -238,7 +238,7 @@
    "prior": "B"
   },
   "J.2. IT services - reselling": {
-   "current": "D",
+   "current": "F",
    "prior": "B"
   },
   "J.3. Fintech/payment processing": {
@@ -254,7 +254,7 @@
    "prior": "C"
   },
   "J.7. Software - Computer games": {
-   "current": "D",
+   "current": "F",
    "prior": "D"
   },
   "J.8. Hardware": {
@@ -278,7 +278,7 @@
    "prior": "B"
   },
   "K.5. Advertising and consulting services": {
-   "current": "B",
+   "current": "C",
    "prior": "C"
   },
   "K.9. Recruitment services": {
@@ -298,7 +298,7 @@
    "prior": "F"
   },
   "M.3. Chemicals - Specialty and industrial gases": {
-   "current": "B",
+   "current": "A",
    "prior": "B"
   },
   "M.4. Chemicals - Base": {
