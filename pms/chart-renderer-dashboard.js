@@ -1,5 +1,5 @@
 /* chart-renderer-dashboard.js: the PMS Per-stock Dashboard's copy of the Master Dashboard's share price chart.
- * Built by scripts/pms_dashboard_renderer_build.py v1.16 on 2026-12-11T17:58:06 from master-dashboard/index.html (md5 a67e27462b0deae834c3b5bbbc6ffee1),
+ * Built by scripts/pms_dashboard_renderer_build.py v1.16 on 2026-12-11T22:46:04 from master-dashboard/index.html (md5 eff28cd4ae28a31f02ddc1ff9667b827),
  * lines between 'var chartVis={' and 'window.openChart=function(t){', with the changes marked PMS-DASH 1 to 28. DO NOT EDIT BY HAND: rebuild.
  */
 var CHART_REGISTRY=window.CHART_REGISTRY||{};window.CHART_REGISTRY=CHART_REGISTRY;
