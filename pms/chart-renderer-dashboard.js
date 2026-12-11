@@ -1,5 +1,5 @@
 /* chart-renderer-dashboard.js: the PMS Per-stock Dashboard's copy of the Master Dashboard's share price chart.
- * Built by scripts/pms_dashboard_renderer_build.py v1.16 on 2026-12-11T06:24:03 from master-dashboard/index.html (md5 47a1cce70d84a41daadcc1468af5deb0),
+ * Built by scripts/pms_dashboard_renderer_build.py v1.16 on 2026-12-11T16:30:09 from master-dashboard/index.html (md5 88347aa38152d4ca5e50625d0d85bb3c),
  * lines between 'var chartVis={' and 'window.openChart=function(t){', with the changes marked PMS-DASH 1 to 28. DO NOT EDIT BY HAND: rebuild.
  */
 var CHART_REGISTRY=window.CHART_REGISTRY||{};window.CHART_REGISTRY=CHART_REGISTRY;
@@ -31,6 +31,7 @@ function loadChartPrefs(){
     if(_p.vis&&typeof _p.vis==='object'){var _vk=Object.keys(_p.vis);for(var _vi=0;_vi<_vk.length;_vi++){if(typeof chartVis[_vk[_vi]]==='boolean')chartVis[_vk[_vi]]=!!_p.vis[_vk[_vi]];}}
   }catch(e){}
 }
+chartVis.sc1=false;chartVis.sc2=false;chartVis.sc3=false;   /* CORE-SC-TOGGLE-2026-12-11: the three Sell Criteria layers, off until ticked (kept with the other layers); the price scale is not widened for them */
 // Load persisted prefs immediately so first chart open uses saved settings.
 /* PMS-DASH 1: the Master Dashboard's saved chart settings are neither read nor written on this page. */
 // PHASE-4A 2026-05-04: nice-number tick algorithm (Heckbert 1990, {1,2,5} step set per Richard).
@@ -507,6 +508,7 @@ function drawMasterChart(ticker,_sspo){
     if(lastMaVal!==null&&!(_sspo&&_sspo.noMaLabels)){var ly=Math.max(pad.t+10,Math.min(pad.t+plotH-2,priceY(lastMaVal))); /* PMS-DASH 11: the summary's small chart drops the stacked end labels; 14: kept inside the plot */ctx.fillStyle=maColors[per];ctx.font="bold 12px monospace";ctx.textAlign="left";_mal.push({y:ly,c:maColors[per],t:(priceY(lastMaVal)<pad.t?'\u25B2':priceY(lastMaVal)>pad.t+plotH?'\u25BC':'')+_fpx(lastMaVal)}) /* PMS-DASH 14, 15: drawn after the loop, kept apart */}
   }
 
+  if(typeof window.mdScDraw==='function'&&!(_sspo&&_sspo.overlay))window.mdScDraw({t:ticker,ctx:ctx,chart:chart,priceY:priceY,xPos:xPos,pad:pad,plotW:plotW,plotH:plotH,W:W});   /* CORE-SC-TOGGLE-2026-12-11 */
   /* PMS-DASH 7: exit levels as lines; tranches as dated vertical marks, no price label (D-BB-28) */
   /* PMS-DASH 15 (28-Oct-2026, Richard: "The text on the SP/MA chart should not run over the lines in the chart"): no text inside the
      plot. The exit levels are named in the right margin, beside the price scale, level with each line's last value, wrapped to the
@@ -658,6 +660,7 @@ function chartLegendHTML(){
     h+='<span style="display:inline-block;width:12px;height:2px;background:'+it.color+';border-radius:1px"></span>';
     h+='<span style="font-size:10px;font-weight:600;color:'+it.color+';text-decoration:'+(on?"none":"line-through")+'">'+it.label+'</span></span>';
   }
+  if(typeof window.mdScLegendHTML==='function')h+=window.mdScLegendHTML();   /* CORE-SC-TOGGLE-2026-12-11 */
   return h;
 }
 window.chartLegendHTML=chartLegendHTML;  /* MD-SSP-LEGEND-2026-09-16: the Stock View renders its legend row from this. */

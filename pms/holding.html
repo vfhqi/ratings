@@ -89,7 +89,7 @@ body.so-open .so-pan{display:block} body.so-open{padding-right:250px;box-sizing:
   <div class="grid6">
     <!-- 1 -->
     <div class="pnl" id="os-p1">
-      <div class="ph"><b>1. SP and MAs</b><span class="sp"></span><span class="tg" id="os-zooms"></span><span class="tg" id="os-scales"></span><span class="tg" id="os-bands" title="A light band around each moving average shown: 4%, 5% or 6% above and below it, or the Retest band (4% around the 20-day and 50-day, 5% around the 100, 150 and 200-day)"></span><span class="tg" id="os-bon" title="The band under the moving averages, or under the three Sell Criteria levels"></span><span class="lay1" id="os-legend"></span></div>
+      <div class="ph"><b>1. SP and MAs</b><span class="sp"></span><span class="tg" id="os-zooms"></span><span class="tg" id="os-scales"></span><span class="tg" id="os-bands" title="A light band around each moving average shown: 4%, 5% or 6% above and below it, or the Retest band (4% around the 20-day and 50-day, 5% around the 100, 150 and 200-day)"></span><span class="tg" id="os-bon" title="The band under the moving averages, or under the three Sell Criteria levels"></span><span class="lay1" id="os-legend"></span><span class="lay1" id="os-sclegend"></span></div>
       <div class="pb" style="display:flex;flex-direction:column">
         <div style="flex:1 1 auto;min-height:0;position:relative"><div id="os-chart-container"><canvas id="os-canvas" style="width:100%;display:block"></canvas></div></div>
         <div id="os-key"></div>
@@ -509,6 +509,11 @@ body.so-open .so-pan{display:block} body.so-open{padding-right:250px;box-sizing:
     /* 6-Nov-2026 (Richard, Ricky login: "Remove the OBV, Vol 50D, Vol 200D, Vol lines from the charts and also for the current per-stock dashboard charts; they are not needed"):
        the volume and OBV layers are off (above) and their buttons are taken out of item 1's Layers row; the chart renderer is rebuilt from the Master Dashboard each night, so the change sits here */
     ['obv', 'vol', 'vol50', 'vol20'].forEach(function (k) { var e = document.getElementById('legend-' + k); if (e) e.parentNode.removeChild(e); chartVis[k] = false; });
+    /* CORE-SC-TOGGLE-2026-12-11 (Richard, 11-Dec-2026: "allow me to toggle the 3x Core Investments Sell Criteria on any chart"): one Layers button per Sell Criterion */
+    document.getElementById('legend').insertAdjacentHTML('beforeend', '<span style="font-size:10px;font-weight:600;color:#57606a;margin-left:8px">Sell Criteria:</span>' + DASH.scButtons(m).map(function (q) {
+      return '<span class="scb" data-sc="' + q.n + '" title="' + q.tip.replace(/"/g, '&quot;') + '" style="cursor:pointer;opacity:' + (q.on ? 1 : 0.3) + ';display:inline-flex;align-items:center;gap:3px;padding:1px 4px;border-radius:3px;border:1px solid ' + (q.on ? 'var(--border,#d0d7de)' : 'transparent') + '">'
+        + '<span style="display:inline-block;width:12px;border-top:2px dashed ' + q.col + '"></span><span style="font-size:10px;font-weight:600;color:' + q.col + ';text-decoration:' + (q.on ? 'none' : 'line-through') + '">' + q.name + '</span></span>'; }).join(''));
+    Array.prototype.forEach.call(document.querySelectorAll('#legend .scb'), function (e) { e.onclick = function () { DASH.scToggle(m, +e.getAttribute('data-sc')); drawChart(); }; });
     window.toggleChartLayer = function (layer) { chartVis[layer] = !chartVis[layer]; keep(); drawChart(); };
     chartTicker = m.t;
     var ov = DASH.overlayFor(m, false); document.getElementById('s1key').innerHTML = DASH.overlayKey(ov, { vol: (chartZoom === '1M' || chartZoom === '3M') && chartVis.volx !== false });

@@ -198,3 +198,6 @@
 /* AP-2026-12-08: the RS layers row under item 3's key (DASH.rslButtons) */
 #os .rslrow { display:flex; flex-wrap:wrap; align-items:center; gap:3px; padding:1px 6px 2px; }
 #os .rslrow .rsl-l { font-size:10px; color:#57606a; margin:0 1px 0 6px; }
+/* CORE-SC-TOGGLE-2026-12-11: the three Sell Criteria buttons on their own line under item 1's Layers row */
+#os #os-p1 > .ph { flex-wrap:wrap; row-gap:2px; }
+#os #os-sclegend { flex:1 1 100%; }

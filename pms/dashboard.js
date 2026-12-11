@@ -650,6 +650,18 @@
   /* ------------------------------------------------------------------ the model: the data file turned into what the panels draw */
   var PA_WORDS = { C3: 'Weakening stock, weak sector: Stock RS <70 and Sector RS <50', C4: 'Weak stock, Sell-side downgrades: Stock RS <50 and either negative Sales Sell-side Upgrade Breadth or Price Target Sell-side Upgrade Breadth', C6: '30% from in-peak: SP >(30)% below in-ownership SP high, with Stock RS <70' };   /* AP-2026-12-08: Richard's names (request #2) */
   var SC_N = { 1: 'Weakening stock, weak sector', 2: 'Weak stock, Sell-side downgrades', 3: '30% from in-peak', C3: 'Weakening stock, weak sector', C4: 'Weak stock, Sell-side downgrades', C6: '30% from in-peak' };
+  /* CORE-SC-TOGGLE-2026-12-11 (Richard, 11-Dec-2026: "In the per stock dashboard and the chart window in the MD, allow me to toggle the 3x Core Investments Sell Criteria on any
+     chart, even if they are not a live holding designated Core Investment"): one button per Sell Criterion of a Core Investment. Until a button is pressed a chart shows what it
+     showed before (a Core Investment all three; a stock not held the first two; a Bet none); once pressed, that choice holds on every stock and is remembered */
+  var SCVIS = (function () { var v = {}; try { var o = JSON.parse(localStorage.getItem('pmsCoreScLines') || 'null'); if (o) [1, 2, 3].forEach(function (n) { if (typeof o[n] === 'boolean') v[n] = o[n]; }); } catch (e) { /* none kept */ } return v; })();
+  var SC_COL = { 1: '#d4700a', 2: '#8250df', 3: '#cf222e' };
+  function scOn(m, n) { return typeof SCVIS[n] === 'boolean' ? SCVIS[n] : (n === 3 ? m.core : m.partA); }
+  function scToggle(m, n) { SCVIS[n] = !scOn(m, n); try { localStorage.setItem('pmsCoreScLines', JSON.stringify(SCVIS)); } catch (e) { /* not kept: fine */ } }
+  function scButtons(m) { return [1, 2, 3].map(function (n) { return { n: n, name: SC_N[n], on: scOn(m, n), col: SC_COL[n],
+    tip: (n === 1 ? 'Stock RS under 70 with Sector RS under 50 (read at month-end): the share price at which Stock RS would read 70, worked out for each day'
+      : n === 2 ? 'Stock RS under 50 with negative Sales or Price Target Sell-side Upgrade Breadth (read at month-end): the share price at which Stock RS would read 50, worked out for each day'
+      : (m.core ? '30% below the highest close since the New Investment' : m.notHeld ? 'not held: 30% below the last close, as if bought today as a Core Investment' : '30% below the highest close since the New Investment (the earliest tranche), as if it were a Core Investment') + '; a close below it with Stock RS under 70 triggers it (checked daily)')
+      + '. Click to show or hide on every chart.' }; }); }
   function SIXN(m) { return m.partA ? 'the three Sell Criteria' : 'the six Sell Criteria'; }
   var CRIT_WORDS = { C1: 'Industry RS below 30', C2: 'The relative 200D MA falling over the month', C3: 'Sector RS below 50 and Stock RS below 70', C4: 'SS Sales or SS PT Net Upgrade Breadth below zero AND Stock RS below 50', C5: 'Relative price more than 25% below its 52-week high', C6: 'A tranche 30% below its highest close since purchase, with Stock RS below 70' };
   /* 28-Oct-2026: a universe file (scripts/pms_dashboard_universe.py, extract --compact) writes daily and volume as columns and rows */
@@ -1003,15 +1015,6 @@
     var layerOn = function (per) { return !!(window.chartVis && chartVis['ma' + per]); };
     var trw = function (trs) { return trs.length > 1 ? 'tranches ' + trs.slice(0, -1).join(', ') + ' and ' + trs[trs.length - 1] : 'tranche ' + trs[0]; };
     var cols = function (trs) { var c = trs.filter(function (t) { return t && t !== '?'; }).map(trCol); return c.length ? c : ['#cf222e']; };
-    if (!m.probing) {
-      var groups = {};
-      H.levels.forEach(function (lv) { var k = lv.level.toFixed(4); (groups[k] = groups[k] || []).push(lv); });
-      Object.keys(groups).forEach(function (k) { var g = groups[k], by = {}; g[0].pts.forEach(function (q) { by[q[0]] = q[1]; });
-        var trs = g.map(function (x) { return x.tranche; }).sort(function (a, b) { return a - b; }), cs = cols(trs), was = trs.length > 1 ? ' were' : ' was';
-        var k30 = m.partA ? { nm: SC_N[3] + ' (' + trw(trs) + ')', t: '30% below the highest close since ' + (trs.length > 1 ? 'they were' : 'it was') + ' bought; a close below it with Stock RS under 70 triggers it. Checked daily' }   /* AP-KEY-2026-12-08 (Richard, 13:00) */
-          : { nm: null, t: '30% below the highest close since ' + trw(trs) + was + ' bought' };
-        lines.push({ label: short ? (m.partA ? SC_N[3] + ' ' : '30% level ') + fp(g[0].level) : fp(g[0].level) + ': 30% below the highest close since ' + trw(trs) + was + ' bought', num: fp(g[0].level),
-          key: k30.t, nm: k30.nm, ord: 3, skey: '30% level, ' + trw(trs), color: cs[0], colors: cs, ink: cs[0], dash: [3, 3], width: 1.8, byDate: by, labelDy: 14, sc: true }); });   /* sc: PMS-DASH 27, a Sell Criteria level (its band on the Sell Criteria band toggle) */
       /* SC12-EST-2026-12-07 (Richard, 7-Dec-2026 05:10 UK: "Estimate where the line would be ... I want this estimated level displayed in stop loss / exit section"):
          the estimated share price at which Stock RS would read below 70 (Sell Criterion 1) and below 50 (Sell Criterion 2), every other stock at today's close;
          solid when the criterion's other half is met today, faint when not; read at month-end */
@@ -1019,23 +1022,45 @@
          under Part A, the Weakening stock, weak sector level (the price at which Stock RS reads 70) and the Weak stock, Sell-side downgrades level (Stock RS 50),
          worked out for every day of the last 13 months from that day's closes of every stock (H.rsx.lv70, lv50, scripts/rs_projection.py 1.1); solid when the
          criterion's other half is met today. Without H.rsx, the flat estimate of today as before. */
+      var sc12 = function () {   /* CORE-SC-TOGGLE-2026-12-11: also on a Bet's chart, when its button is on */
       var RXL = H.rsx, eBy = {}; (H.exit_est || []).forEach(function (e) { eBy[e.n] = e; });
-      [1, 2].forEach(function (nn) { var e = eBy[nn], ser = RXL && m.partA ? RXL[nn === 1 ? 'lv70' : 'lv50'] : null, by = {}, lvl = null, need = nn === 1 ? 70 : 50;
+      [1, 2].forEach(function (nn) { if (!scOn(m, nn)) return; var e = eBy[nn], ser = RXL && (m.partA || SCVIS[nn] === true) ? RXL[nn === 1 ? 'lv70' : 'lv50'] : null, by = {}, lvl = null, need = nn === 1 ? 70 : 50;
         if (ser && RXL.ddays) { RXL.ddays.forEach(function (d, i) { if (ser[i] != null) { by[d] = ser[i]; lvl = ser[i]; } }); }
         else { if (!e || !e.level) return; H.daily.slice(-90).forEach(function (q) { by[q.d] = e.level; }); lvl = e.level; }
         if (lvl == null) return;
         var on = !!(e && e.other_half_met_today), col = nn === 1 ? '#d4700a' : '#8250df', nm = SC_N[nn];
         /* AP-KEY-2026-12-08 (Richard, 8-Dec-2026 13:00: "just write the name of the criteria (in bold ...) + reword ... Remove the "above XXX today""): the name in bold, then what the line means and the other half, in plain words */
         var oh = nn === 1 ? 'Sector RS under 50' : 'negative Sales or Price Target Sell-side Upgrade Breadth', ohOn = e ? on : null;
-        if (!e && nn === 1 && m.rs && m.rs.length) { var lsr = null; m.rs.forEach(function (q) { if (q.sec != null) lsr = q.sec; }); if (lsr != null) ohOn = lsr < 50; }   /* a stock not held: Sector RS from its own RS readings */
+        if (!e && nn === 1 && m.rs && m.rs.length) { var lsr = null; m.rs.forEach(function (q) { if (q.sec != null) lsr = q.sec; }); if (lsr != null) ohOn = lsr < 50; }
+        if (!e && nn === 2) { var c4_ = m.c('C4'), v4_ = (c4_ && c4_.value) || {}, br_ = [v4_.ss_sales_nub100, v4_.ss_pt_nub100].filter(function (v) { return typeof v === 'number'; }); if (br_.length) ohOn = Math.min.apply(null, br_) < 0; }   /* CORE-SC-TOGGLE-2026-12-11: a stock not a Core Investment: the other half read from its own Sell Criteria readings */
+        if (!e && ohOn) on = true;   /* CORE-SC-TOGGLE-2026-12-11: solid when the other half is met today, as for a Core Investment (the key already said "met today") */   /* a stock not held: Sector RS from its own RS readings */
         var why = 'Stock RS under ' + need + '. Also needs ' + oh + (ohOn ? ': met today' : '') + '. Checked at month-end';   /* AP-KEY-2026-12-08 16:33 (Richard: remove "below this line" and "not met today") */
         lines.push({ label: short ? nm + ' ' + fp(lvl) : fp(lvl) + ': ' + nm + ', ' + why, num: fp(lvl), key: why, nm: nm, ord: nn, skey: nm,
-          color: on ? col : lighten(col, 0.55), ink: col, dash: on ? [8, 3] : [2, 4], width: on ? 1.7 : 1.2, byDate: by, labelDy: nn === 1 ? -5 : 14, sc: true }); });
+          color: on ? col : lighten(col, 0.55), ink: col, dash: on ? [8, 3] : [2, 4], width: on ? 1.7 : 1.2, byDate: by, labelDy: nn === 1 ? -5 : 14, sc: true }); }); };
+    if (!m.probing) {
+      var groups = {};
+      if (!m.partA || scOn(m, 3)) H.levels.forEach(function (lv) { var k = lv.level.toFixed(4); (groups[k] = groups[k] || []).push(lv); });   /* CORE-SC-TOGGLE-2026-12-11: under Part A this is Sell Criterion 3's line */
+      Object.keys(groups).forEach(function (k) { var g = groups[k], by = {}; g[0].pts.forEach(function (q) { by[q[0]] = q[1]; });
+        var trs = g.map(function (x) { return x.tranche; }).sort(function (a, b) { return a - b; }), cs = cols(trs), was = trs.length > 1 ? ' were' : ' was';
+        var k30 = m.partA ? { nm: SC_N[3] + ' (' + trw(trs) + ')', t: '30% below the highest close since ' + (trs.length > 1 ? 'they were' : 'it was') + ' bought; a close below it with Stock RS under 70 triggers it. Checked daily' }   /* AP-KEY-2026-12-08 (Richard, 13:00) */
+          : { nm: null, t: '30% below the highest close since ' + trw(trs) + was + ' bought' };
+        lines.push({ label: short ? (m.partA ? SC_N[3] + ' ' : '30% level ') + fp(g[0].level) : fp(g[0].level) + ': 30% below the highest close since ' + trw(trs) + was + ' bought', num: fp(g[0].level),
+          key: k30.t, nm: k30.nm, ord: 3, skey: '30% level, ' + trw(trs), color: cs[0], colors: cs, ink: cs[0], dash: [3, 3], width: 1.8, byDate: by, labelDy: 14, sc: true }); });   /* sc: PMS-DASH 27, a Sell Criteria level (its band on the Sell Criteria band toggle) */
+      sc12();
       var bt = {}; H.daily.forEach(function (q) { if (q.trig) bt[q.d] = q.trig; });
       var lastT = H.daily[H.daily.length - 1].trig;
       if (!m.partA)   /* SC12-EST-2026-12-07: old Sell Criterion 5 (52-week high) is removed for a Core Investment (Part A rule 26); AP-KEY-2026-12-08 (Richard, 13:00: "I didnt think that was relevant to any sell criteria anymore?"): and for a stock not held, which Part A governs */
       lines.push({ label: short ? '52-week-high line ' + (lastT ? fp(lastT) : '') : (lastT ? fp(lastT) + ': ' : '') + 'below this price, relative price is more than 25% under its 52-week high', num: lastT ? fp(lastT) : null,
         key: 'below this price, relative price is more than 25% under its 52-week high', ord: 5, skey: '52-week-high line (relative price 25% under its high below it)', color: '#bf3989', dash: [6, 3], width: 1.4, byDate: bt, labelDy: -5 });
+    }
+    if (m.probing) sc12();   /* CORE-SC-TOGGLE-2026-12-11 */
+    if (!m.core && scOn(m, 3)) {   /* CORE-SC-TOGGLE-2026-12-11: Sell Criterion 3 as a Core Investment would read it: from the New Investment (the earliest tranche), or, not held, from today's close */
+      var d3 = null, b3 = {}, hi3 = null, l3 = null, dl3 = H.daily || [];
+      if (!m.notHeld) { d3 = (m.plan && m.plan.new_investment_date) || null; m.tranches.forEach(function (x) { if (x.entry_date && (!d3 || x.entry_date < d3)) d3 = x.entry_date; }); }
+      if (d3) dl3.forEach(function (q) { if (q.d >= d3 && q.d <= m.asof && q.c != null) { hi3 = hi3 == null ? q.c : Math.max(hi3, q.c); l3 = Math.round(0.7 * hi3 * 1e4) / 1e4; b3[q.d] = l3; } });
+      else if (m.notHeld) { var dq = dl3.filter(function (q) { return q.d <= m.asof && q.c != null; }); if (dq.length) { l3 = Math.round(0.7 * dq[dq.length - 1].c * 1e4) / 1e4; dq.slice(-63).forEach(function (q) { b3[q.d] = l3; }); } }
+      if (l3 != null) { var w3 = (d3 ? '30% below the highest close since the New Investment (' + fmtD(d3) + '), as for a Core Investment' : '30% below the last close, as if bought today as a Core Investment') + '; a close below it with Stock RS under 70 triggers it. Checked daily';
+        lines.push({ label: short ? SC_N[3] + ' ' + fp(l3) : fp(l3) + ': ' + SC_N[3] + ', ' + w3, num: fp(l3), key: w3, nm: SC_N[3], ord: 3, skey: SC_N[3], color: SC_COL[3], ink: SC_COL[3], dash: [3, 3], width: 1.8, byDate: b3, labelDy: 14, sc: true }); }
     }
     /* PMS-CORE200-2026-11-13: the 200-day line rule's stop-loss (the absolute 200D MA less 6%), light and dashed, on every stock (SHOW_200D_ALL; information on a class it does not sell) */
     var C2 = H.core200;
@@ -1832,18 +1857,18 @@
   }
 
   /* ------------------------------------------------------------------ Treatment S-B: the sell-side levels indexed on one chart, the breadth beneath */
-  var SSK = [['eps', 'Earnings per share estimates', 'next calendar year'], ['ebitda', 'EBITDA estimates', 'earnings before interest, tax, depreciation and amortisation; next calendar year'], ['sales', 'Sales estimates', 'next calendar year'], ['tp', 'Target price', 'mean']];
+  var SSK = [['eps', 'Earnings per share estimates', '{FY}'], ['ebitda', 'EBITDA estimates', 'earnings before interest, tax, depreciation and amortisation; {FY}'], ['sales', 'Sales estimates', '{FY}'], ['tp', 'Target price', 'mean']];   /* EST-YEAR-2026-12-11: the stock's own estimate year (ss2.fy), was "next calendar year" */
   function ssModel(m, since) {
-    var M = m.H.ss.metrics, out = [];
+    var M = m.H.ss.metrics, out = [], fyS = (m.H.ss2 && m.H.ss2.fy) ? 'FY' + m.H.ss2.fy : 'the estimate year';
     SSK.forEach(function (k) {
-      var x = M[k[0]]; if (!x || !x.base || !x.base.v) { out.push({ key: k[0], label: k[1], sub: k[2], pts: [], none: true, x: x }); return; }
+      var x = M[k[0]]; if (!x || !x.base || !x.base.v) { out.push({ key: k[0], label: k[1], sub: k[2].replace('{FY}', fyS), pts: [], none: true, x: x }); return; }
       var b = x.base.v;
       var pts = x.monthly.filter(function (q) { return q.d >= since && q.v != null; }).map(function (q) { return { d: q.d, v: q.v / b * 100 }; });
       var dl = (x.daily || []).filter(function (q) { return q.v != null; }).map(function (q) { return { d: q.d, v: q.v / b * 100 }; });
       var all = pts.concat(dl);
       var vals = all.map(function (q) { return q.v; });
       var nowQ = dl.length ? x.daily[x.daily.length - 1] : (x.monthly.length ? x.monthly[x.monthly.length - 1] : null);
-      out.push({ key: k[0], label: k[1], sub: k[2], pts: all, range: vals.length ? Math.max.apply(null, vals) - Math.min.apply(null, vals) : 0, x: x, base: x.base, now: nowQ, joined: !!x.join, note: x.join_note });
+      out.push({ key: k[0], label: k[1], sub: k[2].replace('{FY}', fyS), pts: all, range: vals.length ? Math.max.apply(null, vals) - Math.min.apply(null, vals) : 0, x: x, base: x.base, now: nowQ, joined: !!x.join, note: x.join_note });
     });
     var ok = out.filter(function (s) { return !s.none && s.pts.length; });
     ok.forEach(function (s) { var others = ok.filter(function (o) { return o !== s; }).map(function (o) { return o.range; }); var widest = others.length ? Math.max.apply(null, others) : 0; s.right = others.length >= 1 && widest > 0 && s.range > 2 * widest; });
@@ -2425,7 +2450,7 @@
     ends.sort(function (a, b) { return a.y - b.y; }); for (var e = 1; e < ends.length; e++) if (ends[e].y - ends[e - 1].y < 11) ends[e].y = ends[e - 1].y + 11;
     ends.forEach(function (q) { txt(svg, q.x - 5, q.y + 3.5, q.t, { 'text-anchor': 'end', 'font-size': 10, 'font-weight': 700, fill: q.c, halo: true }); });
   }
-  window.DASH = { volKey: volKey, RSL: RSL, rslButtons: rslButtons, rslFuture: rslFuture, rslBands: rslBands, rslMoves: rslMoves, rslProj: rslProj, C: C, marketRender: marketRender, snakeRender: snakeRender, ratingsRender: ratingsRender, nubRender: nubRender, ssRender: ssRender, pressureSentence: pressureSentence, niceTicks: niceTicks, stack: stack, ladder: ladder, slCharts: slCharts, slKey: slKey, model: model, oneLine: oneLine, stateWords: stateWords, renderHeader: renderHeader, renderFund: renderFund, overlayFor: overlayFor, overlayKey: overlayKey, trCol: trCol, monthPts: monthPts, mvLabels: mvLabels, drawVolume: drawVolume, rangePane: rangePane, udPane: udPane, VAW: VAW, VAVIS: VAVIS, vaToggle: vaToggle, drawRS: drawRS, drawRelMA: drawRelMA, lookAhead: lookAhead, aheadWords: aheadWords, aheadPill: aheadPill, aheadAddWords: aheadAddWords, orderLine: orderLine, writtenBefore: writtenBefore, setMech: setMech, volumeKey: volumeKey, rsKey: rsKey,
+  window.DASH = { scButtons: scButtons, scToggle: scToggle, volKey: volKey, RSL: RSL, rslButtons: rslButtons, rslFuture: rslFuture, rslBands: rslBands, rslMoves: rslMoves, rslProj: rslProj, C: C, marketRender: marketRender, snakeRender: snakeRender, ratingsRender: ratingsRender, nubRender: nubRender, ssRender: ssRender, pressureSentence: pressureSentence, niceTicks: niceTicks, stack: stack, ladder: ladder, slCharts: slCharts, slKey: slKey, model: model, oneLine: oneLine, stateWords: stateWords, renderHeader: renderHeader, renderFund: renderFund, overlayFor: overlayFor, overlayKey: overlayKey, trCol: trCol, monthPts: monthPts, mvLabels: mvLabels, drawVolume: drawVolume, rangePane: rangePane, udPane: udPane, VAW: VAW, VAVIS: VAVIS, vaToggle: vaToggle, drawRS: drawRS, drawRelMA: drawRelMA, lookAhead: lookAhead, aheadWords: aheadWords, aheadPill: aheadPill, aheadAddWords: aheadAddWords, orderLine: orderLine, writtenBefore: writtenBefore, setMech: setMech, volumeKey: volumeKey, rsKey: rsKey,
     rsPanel: rsPanel, relPanel: relPanel, statusPanel: statusPanel, ssPanels: ssPanels, ssLegend: ssLegend, ssTable: ssTable, valChart: valChart, valLine: valLine, pctNow: pctNow, peersPicture: peersPicture, peersTable: peersTable, peersKey: peersKey, ladderKey: ladderKey, insightsRender: insightsRender, addsRender: addsRender,
     renderRatings: renderRatings, renderContext: renderContext, renderJudgement: renderJudgement, renderPlaceholders: renderPlaceholders, renderExperiment: renderExperiment, overlay: overlay, CRIT_WORDS: CRIT_WORDS, addDays: addDays, ordinal: ordinal };
 })();
