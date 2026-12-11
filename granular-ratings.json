@@ -4666,7 +4666,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "A",
+     "grade": "C",
      "anchor": ""
     },
     {
@@ -6262,7 +6262,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "D",
+     "grade": "F",
      "anchor": "mr1-technical-momentum-b"
     },
     {
@@ -20363,62 +20363,62 @@
      "elements": [
       {
        "code": "G1",
-       "label": "External change forces (group judgement) | 46 | D | 15th of 23, provisional",
+       "label": "External change forces (group judgement) | 46 | D | 14th of 22, provisional",
        "question": "External change forces",
        "grade": "D",
        "ras": [
         {
          "code": "C-01",
-         "label": "To what extent is end-market demand changing, structurally or cyclica… | 56 | D | 14th of 23, provisional",
+         "label": "To what extent is end-market demand changing, structurally or cyclica… | 56 | D | 13th of 22, provisional",
          "question": "To what extent is end-market demand changing, structurally or cyclically, and with how much visibility? (A cyclical swing counts when it has two-plus years of visibility.)",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-02",
-         "label": "To what extent, and in which direction, is competitive intensity chan… | 32 | F | 20th of 23, provisional",
+         "label": "To what extent, and in which direction, is competitive intensity chan… | 32 | F | 19th of 22, provisional",
          "question": "To what extent, and in which direction, is competitive intensity changing?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-03",
-         "label": "To what extent is a disruption force strengthening or being disproved… | 38 | F | 19th of 23, provisional",
+         "label": "To what extent is a disruption force strengthening or being disproved… | 38 | F | 18th of 22, provisional",
          "question": "To what extent is a disruption force strengthening or being disproved, and in which direction does it act on the company?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-04",
-         "label": "To what extent is political or regulatory change under way, and how d… | 63 | A | 2nd of 23, provisional",
+         "label": "To what extent is political or regulatory change under way, and how d… | 63 | A | 2nd of 22, provisional",
          "question": "To what extent is political or regulatory change under way, and how does it bear on the company?",
          "grade": "A",
          "cqs": []
         },
         {
          "code": "C-05",
-         "label": "How are input costs, input availability and supplier concentration ch… | 38 | F | 20th of 23, provisional",
+         "label": "How are input costs, input availability and supplier concentration ch… | 38 | F | 19th of 22, provisional",
          "question": "How are input costs, input availability and supplier concentration changing, and is the net effect a headwind or a tailwind?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-06",
-         "label": "Where is the company's own revenue and demand cycle, and to what exte… | 45 | F | 20th of 23, provisional",
+         "label": "Where is the company's own revenue and demand cycle, and to what exte… | 45 | F | 19th of 22, provisional",
          "question": "Where is the company's own revenue and demand cycle, and to what extent is it turning?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-07",
-         "label": "To what extent is a macro force acting on the company, on its sector… | 38 | F | 17th of 23, provisional",
+         "label": "To what extent is a macro force acting on the company, on its sector… | 38 | F | 16th of 22, provisional",
          "question": "To what extent is a macro force acting on the company, on its sector and on its industry, and at which level does it bite hardest?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-08",
-         "label": "To what extent is a key driver at the industry or sector level accele… | 55 | D | 14th of 23, provisional",
+         "label": "To what extent is a key driver at the industry or sector level accele… | 55 | D | 14th of 22, provisional",
          "question": "To what extent is a key driver at the industry or sector level accelerating the company's demand?",
          "grade": "D",
          "cqs": []
@@ -20432,7 +20432,7 @@
         },
         {
          "code": "C-10",
-         "label": "Taking each sector and industry thematic driver in turn, and then all… | 47 | D | 15th of 23, provisional",
+         "label": "Taking each sector and industry thematic driver in turn, and then all… | 47 | D | 14th of 22, provisional",
          "question": "Taking each sector and industry thematic driver in turn, and then all of the above together: how strong are the external headwinds and how strong are the tailwinds at value-chain, industry and sector level, and what is the overall external change picture?",
          "grade": "D",
          "cqs": []
@@ -20441,69 +20441,69 @@
       },
       {
        "code": "G2",
-       "label": "Internal change forces (group judgement) | 50 | F | 20th of 23, provisional",
+       "label": "Internal change forces (group judgement) | 50 | F | 19th of 22, provisional",
        "question": "Internal change forces",
        "grade": "F",
        "ras": [
         {
          "code": "C-11",
-         "label": "To what extent have the chief executive, or other key leaders (e.g. f… | 45 | F | 21st of 23, provisional",
+         "label": "To what extent have the chief executive, or other key leaders (e.g. f… | 45 | F | 20th of 22, provisional",
          "question": "To what extent have the chief executive, or other key leaders (e.g. finance director, operations director, board, division heads, etc.) or other key actors (e.g. activists, major shareholders) changed, and what does the change signal?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-12",
-         "label": "To what extent have the strategy or the strategic priorities changed,… | 47 | F | 22nd of 23, provisional",
+         "label": "To what extent have the strategy or the strategic priorities changed,… | 47 | F | 21st of 22, provisional",
          "question": "To what extent have the strategy or the strategic priorities changed, and how well is the change articulated and resourced? (choices)",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-13",
-         "label": "To what extent has financial guidance been raised, or have mid-term t… | 30 | F | 20th of 23, provisional",
+         "label": "To what extent has financial guidance been raised, or have mid-term t… | 30 | F | 19th of 22, provisional",
          "question": "To what extent has financial guidance been raised, or have mid-term targets or capital-markets-day ambitions been set or raised? (choices)",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-14",
-         "label": "To what extent are standards improving in execution, operational meas… | 58 | D | 14th of 23, provisional",
+         "label": "To what extent are standards improving in execution, operational meas… | 58 | D | 14th of 22, provisional",
          "question": "To what extent are standards improving in execution, operational measures, governance or cost discipline? (choices and actions)",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-15",
-         "label": "To what extent is the company reducing its perimeter or composition,… | 42 | F | 21st of 23, provisional",
+         "label": "To what extent is the company reducing its perimeter or composition,… | 42 | F | 20th of 22, provisional",
          "question": "To what extent is the company reducing its perimeter or composition, through divestments, simplification or exits from low-return units? (actions)",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-16",
-         "label": "To what extent is the company entering new geographic or product mark… | 45 | F | 21st of 23, provisional",
+         "label": "To what extent is the company entering new geographic or product mark… | 45 | F | 20th of 22, provisional",
          "question": "To what extent is the company entering new geographic or product markets, and how sensibly? (actions)",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-17",
-         "label": "To what extent is the company raising prices in real terms (above cos… | 25 | F | 22nd of 23, provisional",
+         "label": "To what extent is the company raising prices in real terms (above cos… | 25 | F | 21st of 22, provisional",
          "question": "To what extent is the company raising prices in real terms (above cost inflation), and are the rises real, merely nominal, or so far only latent or plausible and increasingly noted by management? (actions)",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-18",
-         "label": "To what extent is the company stepping up mergers and acquisitions, a… | 48 | F | 18th of 23, provisional",
+         "label": "To what extent is the company stepping up mergers and acquisitions, a… | 48 | F | 17th of 22, provisional",
          "question": "To what extent is the company stepping up mergers and acquisitions, and how strategically sensible, disciplined and well integrated are they? (actions)",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-19",
-         "label": "To what extent is the company making more use of its balance sheet (f… | 40 | D | 16th of 23, provisional",
+         "label": "To what extent is the company making more use of its balance sheet (f… | 40 | D | 15th of 22, provisional",
          "question": "To what extent is the company making more use of its balance sheet (for investment, acquisitions or returns), or stepping up shareholder returns (a buyback starting or increasing, a special or progressive dividend), or is management increasingly mooting either? (actions)",
          "grade": "D",
          "cqs": []
@@ -20517,21 +20517,21 @@
         },
         {
          "code": "C-21",
-         "label": "Taken together, how strong, broad and well-resourced are the positive… | 52 | F | 21st of 23, provisional",
+         "label": "Taken together, how strong, broad and well-resourced are the positive… | 52 | F | 20th of 22, provisional",
          "question": "Taken together, how strong, broad and well-resourced are the positive corporate changes under way?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-86",
-         "label": "What negative corporate change developments are present/plausible? | 30 | F | 21st of 23, provisional",
+         "label": "What negative corporate change developments are present/plausible? | 30 | F | 20th of 22, provisional",
          "question": "What negative corporate change developments are present/plausible?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-87",
-         "label": "To what extent have key controlling actors (e.g. activists, major sha… | 42 | F | 21st of 23, provisional",
+         "label": "To what extent have key controlling actors (e.g. activists, major sha… | 42 | F | 20th of 22, provisional",
          "question": "To what extent have key controlling actors (e.g. activists, major shareholders) indicated scope for change in strategy/approach?",
          "grade": "F",
          "cqs": []
@@ -20540,13 +20540,13 @@
       },
       {
        "code": "G3",
-       "label": "Stock market narrative (group judgement) | 44 | F | 21st of 23, provisional",
+       "label": "Stock market narrative (group judgement) | 44 | F | 20th of 22, provisional",
        "question": "Stock market narrative",
        "grade": "F",
        "ras": [
         {
          "code": "C-22",
-         "label": "What staircase of novel positive developments lies ahead: which new,… | 44 | F | 22nd of 23, provisional",
+         "label": "What staircase of novel positive developments lies ahead: which new,… | 44 | F | 21st of 22, provisional",
          "question": "What staircase of novel positive developments lies ahead: which new, dated things can the market look forward to within the next 6 months, in months 6 to 18, and in months 18 to 36; how novel is each; and how well-founded?",
          "grade": "F",
          "cqs": []
@@ -20555,118 +20555,118 @@
       },
       {
        "code": "G4",
-       "label": "Industry and Value Chain (group judgement) | 38 | F | 21st of 23, provisional",
+       "label": "Industry and Value Chain (group judgement) | 38 | F | 20th of 22, provisional",
        "question": "Industry and Value Chain",
        "grade": "F",
        "ras": [
         {
          "code": "C-24",
-         "label": "Where does the company rank by market share or size for its activity… | 45 | F | 21st of 23, provisional",
+         "label": "Where does the company rank by market share or size for its activity… | 45 | F | 20th of 22, provisional",
          "question": "Where does the company rank by market share or size for its activity or product, and how far is it from the number one or two position?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-25",
-         "label": "How concentrated is the market: do the top five hold more than 30 per… | 45 | F | 19th of 23, provisional",
+         "label": "How concentrated is the market: do the top five hold more than 30 per… | 45 | F | 18th of 22, provisional",
          "question": "How concentrated is the market: do the top five hold more than 30 percent, and how steep is the share distribution (for example, do the top five hold five times the share of numbers six to ten)?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-26",
-         "label": "How stable are market shares over time, and what share have new entra… | 40 | F | 19th of 23, provisional",
+         "label": "How stable are market shares over time, and what share have new entra… | 40 | F | 18th of 22, provisional",
          "question": "How stable are market shares over time, and what share have new entrants taken over the last three to five years?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-27",
-         "label": "To what extent does market share consolidate over time towards the la… | 38 | F | 21st of 23, provisional",
+         "label": "To what extent does market share consolidate over time towards the la… | 38 | F | 20th of 22, provisional",
          "question": "To what extent does market share consolidate over time towards the largest competitors, and towards the most advantaged ones (not necessarily the largest or most established), and is this company among them?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-28",
-         "label": "What is competitors' attitude to competition: do they put margin and… | 33 | F | 20th of 23, provisional",
+         "label": "What is competitors' attitude to competition: do they put margin and… | 33 | F | 19th of 22, provisional",
          "question": "What is competitors' attitude to competition: do they put margin and return on capital first, or volume first; are they benign and cooperative, or willing to suffer losses; and do industry prices fall when volume falls?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-29",
-         "label": "How stable is that attitude, and how has it changed over the last eig… | 33 | F | 20th of 23, provisional",
+         "label": "How stable is that attitude, and how has it changed over the last eig… | 33 | F | 19th of 22, provisional",
          "question": "How stable is that attitude, and how has it changed over the last eighteen months to three years: do competitors show 'Michael O'Leary' instability (hard to predict, situation-dependent, reactive), and would they launch a 'shark attack' on industry pricing if they sensed weakness?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-31",
-         "label": "Taken together, how supportive is the industry structure, and how fra… | 36 | F | 21st of 23, provisional",
+         "label": "Taken together, how supportive is the industry structure, and how fra… | 36 | F | 20th of 22, provisional",
          "question": "Taken together, how supportive is the industry structure, and how fragile is that support?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-32",
-         "label": "How is customer demand behaving: to what extent does it support the t… | 45 | F | 20th of 23, provisional",
+         "label": "How is customer demand behaving: to what extent does it support the t… | 45 | F | 19th of 22, provisional",
          "question": "How is customer demand behaving: to what extent does it support the thesis, and how fragile is that support?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-33",
-         "label": "To what extent are the route to market and the intermediaries helping… | 47 | F | 20th of 23, provisional",
+         "label": "To what extent are the route to market and the intermediaries helping… | 47 | F | 19th of 22, provisional",
          "question": "To what extent are the route to market and the intermediaries helping or hindering the company, and how fragile is that?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-34",
-         "label": "How are existing competitors behaving, does that help or hurt the com… | 33 | F | 21st of 23, provisional",
+         "label": "How are existing competitors behaving, does that help or hurt the com… | 33 | F | 20th of 22, provisional",
          "question": "How are existing competitors behaving, does that help or hurt the company, and how fragile is the company's position against them?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-35",
-         "label": "To what extent are new entrants (from adjacent markets; standard entr… | 35 | F | 19th of 23, provisional",
+         "label": "To what extent are new entrants (from adjacent markets; standard entr… | 35 | F | 18th of 22, provisional",
          "question": "To what extent are new entrants (from adjacent markets; standard entrants; orthogonal or innovative entrants) entering or threatening this market, and how much of a threat is each type?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-36",
-         "label": "To what extent are substitutes or alternatives (other ways for custom… | 52 | D | 11th of 23, provisional",
+         "label": "To what extent are substitutes or alternatives (other ways for custom… | 52 | C- | 10th of 22, provisional",
          "question": "To what extent are substitutes or alternatives (other ways for customers to solve the problems the company's products solve) a threat, and how is that changing?",
-         "grade": "D",
+         "grade": "C",
          "cqs": []
         },
         {
          "code": "C-37",
-         "label": "What are regulators and political actors doing, does it help or hurt… | 60 | A | 2nd of 23, provisional",
+         "label": "What are regulators and political actors doing, does it help or hurt… | 60 | A | 2nd of 22, provisional",
          "question": "What are regulators and political actors doing, does it help or hurt the company, and how fragile is that position?",
          "grade": "A",
          "cqs": []
         },
         {
          "code": "C-38",
-         "label": "On whom in the value chain are disruption forces acting (demand, comp… | 40 | F | 20th of 23, provisional",
+         "label": "On whom in the value chain are disruption forces acting (demand, comp… | 40 | F | 19th of 22, provisional",
          "question": "On whom in the value chain are disruption forces acting (demand, competition, regulators and political actors, suppliers, any other actor), how is each acting, and how fragile do they leave the company's position?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-39",
-         "label": "Where relevant or material, how are suppliers behaving: a support to… | 42 | F | 20th of 23, provisional",
+         "label": "Where relevant or material, how are suppliers behaving: a support to… | 42 | F | 19th of 22, provisional",
          "question": "Where relevant or material, how are suppliers behaving: a support to the company, or a source of risk?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-84",
-         "label": "What do historical precedents, rules of thumb and the empirical evide… | 30 | F | 22nd of 23, provisional",
+         "label": "What do historical precedents, rules of thumb and the empirical evide… | 30 | F | 21st of 22, provisional",
          "question": "What do historical precedents, rules of thumb and the empirical evidence show about how companies in this sector and industry have typically generated share price, financial and operational outperformance, and underperformance, and to what extent does this company fit those patterns?",
          "grade": "F",
          "cqs": []
@@ -20675,55 +20675,55 @@
       },
       {
        "code": "G5",
-       "label": "Company - Competitive advantage (group judgement) | 38 | F | 21st of 23, provisional",
+       "label": "Company - Competitive advantage (group judgement) | 38 | F | 20th of 22, provisional",
        "question": "Company - Competitive advantage",
        "grade": "F",
        "ras": [
         {
          "code": "C-41",
-         "label": "Which sustainable relative competitive advantages or moats does the c… | 42 | F | 21st of 23, provisional",
+         "label": "Which sustainable relative competitive advantages or moats does the c… | 42 | F | 20th of 22, provisional",
          "question": "Which sustainable relative competitive advantages or moats does the company hold (customer-related; production-related; scale-based; regulatory or political; culture or knowledge), how strong is each, and are they widening or narrowing?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-42",
-         "label": "How large is the company's scale relative to competitors and other ac… | 38 | F | 18th of 23, provisional",
+         "label": "How large is the company's scale relative to competitors and other ac… | 38 | F | 17th of 22, provisional",
          "question": "How large is the company's scale relative to competitors and other actors (revenue, headcount and so on), and what does that scale confer?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-43",
-         "label": "How large is the realistic total addressable market relative to the c… | 58 | D | 14th of 23, provisional",
+         "label": "How large is the realistic total addressable market relative to the c… | 58 | D | 13th of 22, provisional",
          "question": "How large is the realistic total addressable market relative to the company, and what rate of growth does it allow for over the mid term?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-44",
-         "label": "How high is the company's surplus customer utility against competing… | 48 | D | 17th of 23, provisional",
+         "label": "How high is the company's surplus customer utility against competing… | 48 | F | 17th of 22, provisional",
          "question": "How high is the company's surplus customer utility against competing or alternative offerings, and is it leading, or at least demonstrably not inferior? (Hard to prove, easier to disprove; the aim is to disprove inferiority at Early-Stage and Deep Dive, for example Sophos, Bytes.)",
-         "grade": "D",
+         "grade": "F",
          "cqs": []
         },
         {
          "code": "C-45",
-         "label": "To what extent does the company have, and use, demonstrable pricing p… | 22 | F | 23rd of 23, provisional",
+         "label": "To what extent does the company have, and use, demonstrable pricing p… | 22 | F | 22nd of 22, provisional",
          "question": "To what extent does the company have, and use, demonstrable pricing power with minimal erosion of its relative surplus customer utility, shown by evidence of application rather than conjecture?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-46",
-         "label": "To what extent does the company share its scale economies with custom… | 45 | D | 11th of 23, provisional",
+         "label": "To what extent does the company share its scale economies with custom… | 45 | D | 11th of 22, provisional",
          "question": "To what extent does the company share its scale economies with customers, stated or de facto, in its messaging, strategy, culture or values?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-47",
-         "label": "To what extent do gravitational or mechanical forces, rather than her… | 35 | F | 22nd of 23, provisional",
+         "label": "To what extent do gravitational or mechanical forces, rather than her… | 35 | F | 21st of 22, provisional",
          "question": "To what extent do gravitational or mechanical forces, rather than heroic company dynamism, improve the company's competitive advantage and its financial outputs against peers with each period that passes?",
          "grade": "F",
          "cqs": []
@@ -20732,83 +20732,83 @@
       },
       {
        "code": "G6",
-       "label": "Company - Economic strength (group judgement) | 28 | F | 22nd of 23, provisional",
+       "label": "Company - Economic strength (group judgement) | 28 | F | 21st of 22, provisional",
        "question": "Company - Economic strength",
        "grade": "F",
        "ras": [
         {
          "code": "C-49",
-         "label": "What earnings-per-share growth is the company generating, with what r… | 18 | F | 23rd of 23, provisional",
+         "label": "What earnings-per-share growth is the company generating, with what r… | 18 | F | 22nd of 22, provisional",
          "question": "What earnings-per-share growth is the company generating, with what revenue growth, and how durable is it?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-50",
-         "label": "How much immediate scope is there to deploy capital or operating spen… | 40 | D | 14th of 23, provisional",
+         "label": "How much immediate scope is there to deploy capital or operating spen… | 40 | D | 13th of 22, provisional",
          "question": "How much immediate scope is there to deploy capital or operating spend at a high return on new invested capital for three to five years, and what does that mean for mid- and long-term potential and the fair multiple?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-51",
-         "label": "How high are the returns on capital: post-tax return on new invested… | 12 | F | 22nd of 23, provisional",
+         "label": "How high are the returns on capital: post-tax return on new invested… | 12 | F | 21st of 22, provisional",
          "question": "How high are the returns on capital: post-tax return on new invested capital, on capital employed and on tangible capital?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-52",
-         "label": "How high is the conversion of net income into free cash flow, and how… | 25 | F | 19th of 23, provisional",
+         "label": "How high is the conversion of net income into free cash flow, and how… | 25 | F | 18th of 22, provisional",
          "question": "How high is the conversion of net income into free cash flow, and how do net working capital and similar items behave?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-53",
-         "label": "How high are gross and operating profit margins, and how are they tre… | 18 | F | 23rd of 23, provisional",
+         "label": "How high are gross and operating profit margins, and how are they tre… | 18 | F | 22nd of 22, provisional",
          "question": "How high are gross and operating profit margins, and how are they trending?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-54",
-         "label": "How clean is the earnings base: how large is the gap between adjusted… | 22 | F | 22nd of 23, provisional",
+         "label": "How clean is the earnings base: how large is the gap between adjusted… | 22 | F | 21st of 22, provisional",
          "question": "How clean is the earnings base: how large is the gap between adjusted and reported earnings; do one-offs, capitalised costs or other items flatter it; and does the tax rate or any other non-obvious leakage erode earnings per share?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-75",
-         "label": "How material is the fixed-cost operating leverage: how much does a gi… | 45 | F | 17th of 23, provisional",
+         "label": "How material is the fixed-cost operating leverage: how much does a gi… | 45 | F | 16th of 22, provisional",
          "question": "How material is the fixed-cost operating leverage: how much does a given change in revenue move operating profit, and how wide a range of outcomes does that create?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-76",
-         "label": "How material is the financial leverage or gearing: how much does it a… | 68 | C | 9th of 23, provisional",
+         "label": "How material is the financial leverage or gearing: how much does it a… | 68 | C | 9th of 22, provisional",
          "question": "How material is the financial leverage or gearing: how much does it amplify earnings per share and risk, and how comfortable is it?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-77",
-         "label": "How much of each major part of the cost base is cuttable or reducible? | 40 | F | 23rd of 23, provisional",
+         "label": "How much of each major part of the cost base is cuttable or reducible? | 40 | F | 22nd of 22, provisional",
          "question": "How much of each major part of the cost base is cuttable or reducible?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-78",
-         "label": "Beyond cutting costs, how much plausible scope is there to improve th… | 45 | F | 22nd of 23, provisional",
+         "label": "Beyond cutting costs, how much plausible scope is there to improve th… | 45 | F | 21st of 22, provisional",
          "question": "Beyond cutting costs, how much plausible scope is there to improve the financial outputs over the mid term; do peer precedents show it is achievable; would it come from a few big areas or many small ones; and is it congruent with the stated strategy?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-79",
-         "label": "How narrow is the business perimeter (number of countries and busines… | 40 | F | 20th of 23, provisional",
+         "label": "How narrow is the business perimeter (number of countries and busines… | 40 | F | 19th of 22, provisional",
          "question": "How narrow is the business perimeter (number of countries and business lines), how is it changing, and what does that mean for predictability?",
          "grade": "F",
          "cqs": []
@@ -20817,83 +20817,83 @@
       },
       {
        "code": "G7",
-       "label": "Company - Management (group judgement) | 41 | F | 22nd of 23, provisional",
+       "label": "Company - Management (group judgement) | 41 | F | 21st of 22, provisional",
        "question": "Company - Management",
        "grade": "F",
        "ras": [
         {
          "code": "C-55",
-         "label": "How big is the company's ambition or vision (a force: growth as a pri… | 38 | F | 23rd of 23, provisional",
+         "label": "How big is the company's ambition or vision (a force: growth as a pri… | 38 | F | 22nd of 22, provisional",
          "question": "How big is the company's ambition or vision (a force: growth as a priority, outcompeting, innovating, adapting, pushing), particularly in relation to peers?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-56",
-         "label": "How great and smart is the strategy, with right and bold strategic pr… | 40 | F | 22nd of 23, provisional",
+         "label": "How great and smart is the strategy, with right and bold strategic pr… | 40 | F | 21st of 22, provisional",
          "question": "How great and smart is the strategy, with right and bold strategic priorities (an enabler): widening the moat over the mid term, growth as a priority, and a dynamic strategy that can capitalise on a plausible range of environments?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-57",
-         "label": "How great is the chief executive, judged by actions rather than conje… | 55 | D | 15th of 23, provisional",
+         "label": "How great is the chief executive, judged by actions rather than conje… | 55 | D | 14th of 22, provisional",
          "question": "How great is the chief executive, judged by actions rather than conjecture (an enabler, not an ossifier)?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-57b",
-         "label": "How high a priority is hiring well for the chief executive, and how g… | 42 | F | 21st of 23, provisional",
+         "label": "How high a priority is hiring well for the chief executive, and how g… | 42 | F | 20th of 22, provisional",
          "question": "How high a priority is hiring well for the chief executive, and how great is the leadership team the chief executive has built (an enabler)?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-58",
-         "label": "How well resourced and invested is the whole business (a buffer; an a… | 45 | F | 18th of 23, provisional",
+         "label": "How well resourced and invested is the whole business (a buffer; an a… | 45 | F | 17th of 22, provisional",
          "question": "How well resourced and invested is the whole business (a buffer; an ant colony: built yesterday for resilience)?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-59",
-         "label": "How holistic and congruent is the culture, with alignment across the… | 40 | F | 21st of 23, provisional",
+         "label": "How holistic and congruent is the culture, with alignment across the… | 40 | F | 20th of 22, provisional",
          "question": "How holistic and congruent is the culture, with alignment across the total system (as at Lifco, Avanza or Ryanair)? Such that the goals, strategy, culture, execution, decisions are congruent, holistic and symbiotic?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-60",
-         "label": "How clear, straightforward and helpful is the company's communication… | 48 | D | 17th of 23, provisional",
+         "label": "How clear, straightforward and helpful is the company's communication… | 48 | D | 16th of 22, provisional",
          "question": "How clear, straightforward and helpful is the company's communication, including on the strategy and the driver transmission mechanism?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-61",
-         "label": "How strong is the company's record of acting, not just talking: a rec… | 40 | F | 21st of 23, provisional",
+         "label": "How strong is the company's record of acting, not just talking: a rec… | 40 | F | 20th of 22, provisional",
          "question": "How strong is the company's record of acting, not just talking: a recent record of huge delivery and action, and a mid-term track record of delivery, not misses or justifications, whatever the environment (outperforming in tougher ones is even better), beyond its records against guidance and estimates?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-62",
-         "label": "To what extent does the company hold outlier standards, driving highe… | 35 | F | 20th of 23, provisional",
+         "label": "To what extent does the company hold outlier standards, driving highe… | 35 | F | 19th of 22, provisional",
          "question": "To what extent does the company hold outlier standards, driving higher, faster and better, with a record of out-executing competitors?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-63",
-         "label": "Explain, with the evidence, the extent to which the company puts shar… | 42 | F | 20th of 23, provisional",
+         "label": "Explain, with the evidence, the extent to which the company puts shar… | 42 | F | 19th of 22, provisional",
          "question": "Explain, with the evidence, the extent to which the company puts shareholders first, ahead of management, and how prudent its governance is (scaffolding put in place even where it was not needed): what does the evidence show, and why?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-64",
-         "label": "To what extent is the company an enlightened capital allocator and a… | 28 | F | 22nd of 23, provisional",
+         "label": "To what extent is the company an enlightened capital allocator and a… | 28 | F | 21st of 22, provisional",
          "question": "To what extent is the company an enlightened capital allocator and a dynamic repurchaser of its shares, not just an operator or generator, with a record of allocating capital at a high return on new invested capital?",
          "grade": "F",
          "cqs": []
@@ -20902,27 +20902,27 @@
       },
       {
        "code": "G8",
-       "label": "Sell-side estimates (group judgement) | 33 | F | 23rd of 23, provisional",
+       "label": "Sell-side estimates (group judgement) | 33 | F | 22nd of 22, provisional",
        "question": "Sell-side estimates",
        "grade": "F",
        "ras": [
         {
          "code": "C-67",
-         "label": "How do the sell-side's forecasts for the next one to three years comp… | 35 | F | 23rd of 23, provisional",
+         "label": "How do the sell-side's forecasts for the next one to three years comp… | 35 | F | 22nd of 22, provisional",
          "question": "How do the sell-side's forecasts for the next one to three years compare with the last one to five years, for the main financial statement line items in particular and the granular working up to them, and how credible is the gap given the change forces and foundations found above?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-69",
-         "label": "What is the company's record of missing, meeting or beating guidance… | 25 | F | 23rd of 23, provisional",
+         "label": "What is the company's record of missing, meeting or beating guidance… | 25 | F | 22nd of 22, provisional",
          "question": "What is the company's record of missing, meeting or beating guidance and sell-side estimates over the last one, three and five years, including in comparable environmental conditions?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-74",
-         "label": "To what extent have sell-side estimates been cut deeply and fully acr… | 40 | F | 20th of 23, provisional",
+         "label": "To what extent have sell-side estimates been cut deeply and fully acr… | 40 | F | 19th of 22, provisional",
          "question": "To what extent have sell-side estimates been cut deeply and fully across all analysts, and has company guidance recently been rebased lower, or more aggressively kitchen-sinked or sandbagged?",
          "grade": "F",
          "cqs": []
@@ -20931,48 +20931,48 @@
       },
       {
        "code": "G9",
-       "label": "Guidance (group judgement) | 40 | F | 23rd of 23, provisional",
+       "label": "Guidance (group judgement) | 40 | F | 22nd of 22, provisional",
        "question": "Guidance",
        "grade": "F",
        "ras": [
         {
          "code": "C-68",
-         "label": "To what extent is company guidance above or below sell-side consensus… | 45 | F | 19th of 23, provisional",
+         "label": "To what extent is company guidance above or below sell-side consensus… | 45 | F | 18th of 22, provisional",
          "question": "To what extent is company guidance above or below sell-side consensus for this financial year and next financial year, and why?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-70",
-         "label": "Beyond meeting or beating, what is the record, nature and behaviour o… | 35 | F | 20th of 23, provisional",
+         "label": "Beyond meeting or beating, what is the record, nature and behaviour o… | 35 | F | 19th of 22, provisional",
          "question": "Beyond meeting or beating, what is the record, nature and behaviour of the company and its chief executive in upgrading guidance?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-71",
-         "label": "How conservative is current guidance for the next one to three years… | 50 | D | 15th of 23, provisional",
+         "label": "How conservative is current guidance for the next one to three years… | 50 | D | 14th of 22, provisional",
          "question": "How conservative is current guidance for the next one to three years against the last one to five years, adjusted for the difference in input change forces versus the past?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-72",
-         "label": "How specific is the guidance: built from stated building blocks, or v… | 35 | F | 21st of 23, provisional",
+         "label": "How specific is the guidance: built from stated building blocks, or v… | 35 | F | 20th of 22, provisional",
          "question": "How specific is the guidance: built from stated building blocks, or vague about how results come about?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-73",
-         "label": "What else is material or uncommon about the company's guidance or inv… | 40 | F | 19th of 23, provisional",
+         "label": "What else is material or uncommon about the company's guidance or inv… | 40 | F | 18th of 22, provisional",
          "question": "What else is material or uncommon about the company's guidance or investor relations?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-85",
-         "label": "To what extent is informal/qualitative company commentary above or be… | 45 | F | 20th of 23, provisional",
+         "label": "To what extent is informal/qualitative company commentary above or be… | 45 | F | 19th of 22, provisional",
          "question": "To what extent is informal/qualitative company commentary above or below formal guidance and sell-side consensus for this financial year and next financial year, and why?",
          "grade": "F",
          "cqs": []
@@ -20981,34 +20981,34 @@
       },
       {
        "code": "G10",
-       "label": "Risks (group judgement) | 34 | F | 19th of 23, provisional",
+       "label": "Risks (group judgement) | 34 | F | 18th of 22, provisional",
        "question": "Risks",
        "grade": "F",
        "ras": [
         {
          "code": "C-80",
-         "label": "To what extent has the core growth engine decelerated over the last t… | 40 | F | 18th of 23, provisional",
+         "label": "To what extent has the core growth engine decelerated over the last t… | 40 | F | 17th of 22, provisional",
          "question": "To what extent has the core growth engine decelerated over the last twelve months: is the revenue growth rate running below the company's own normal rate, and is the input change force itself slowing?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-81",
-         "label": "What fundamental risks are there that are sudden, high-magnitude and… | 32 | F | 20th of 23, provisional",
+         "label": "What fundamental risks are there that are sudden, high-magnitude and… | 32 | F | 19th of 22, provisional",
          "question": "What fundamental risks are there that are sudden, high-magnitude and low-probability, and how plausible and how large is each?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-82",
-         "label": "What perception- or sentiment-driven risks are there that are sudden… | 30 | F | 18th of 23, provisional",
+         "label": "What perception- or sentiment-driven risks are there that are sudden… | 30 | F | 17th of 22, provisional",
          "question": "What perception- or sentiment-driven risks are there that are sudden and high-magnitude, including events elsewhere in the sector, theme or market that could hit the share price whatever the company's own fundamentals?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-83",
-         "label": "How far could the shares fall to a fair trough multiple? | 35 | D | 10th of 23, provisional",
+         "label": "How far could the shares fall to a fair trough multiple? | 35 | D | 10th of 22, provisional",
          "question": "How far could the shares fall to a fair trough multiple?",
          "grade": "D",
          "cqs": []
@@ -82829,62 +82829,62 @@
      "elements": [
       {
        "code": "G1",
-       "label": "External change forces (group judgement) | 52 | D | 14th of 23, provisional",
+       "label": "External change forces (group judgement) | 52 | D | 13th of 22, provisional",
        "question": "External change forces",
        "grade": "D",
        "ras": [
         {
          "code": "C-01",
-         "label": "To what extent is end-market demand changing, structurally or cyclica… | 46 | F | 18th of 23, provisional",
+         "label": "To what extent is end-market demand changing, structurally or cyclica… | 46 | F | 17th of 22, provisional",
          "question": "To what extent is end-market demand changing, structurally or cyclically, and with how much visibility? (A cyclical swing counts when it has two-plus years of visibility.)",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-02",
-         "label": "To what extent, and in which direction, is competitive intensity chan… | 40 | D | 12th of 23, provisional",
+         "label": "To what extent, and in which direction, is competitive intensity chan… | 40 | D | 11th of 22, provisional",
          "question": "To what extent, and in which direction, is competitive intensity changing?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-03",
-         "label": "To what extent is a disruption force strengthening or being disproved… | 48 | D | 14th of 23, provisional",
+         "label": "To what extent is a disruption force strengthening or being disproved… | 48 | D | 14th of 22, provisional",
          "question": "To what extent is a disruption force strengthening or being disproved, and in which direction does it act on the company?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-04",
-         "label": "To what extent is political or regulatory change under way, and how d… | 62 | B+ | 3rd of 23, provisional",
+         "label": "To what extent is political or regulatory change under way, and how d… | 62 | B+ | 3rd of 22, provisional",
          "question": "To what extent is political or regulatory change under way, and how does it bear on the company?",
          "grade": "B",
          "cqs": []
         },
         {
          "code": "C-05",
-         "label": "How are input costs, input availability and supplier concentration ch… | 60 | B+ | 3rd of 23, provisional",
+         "label": "How are input costs, input availability and supplier concentration ch… | 60 | B+ | 3rd of 22, provisional",
          "question": "How are input costs, input availability and supplier concentration changing, and is the net effect a headwind or a tailwind?",
          "grade": "B",
          "cqs": []
         },
         {
          "code": "C-06",
-         "label": "Where is the company's own revenue and demand cycle, and to what exte… | 58 | D | 12th of 23, provisional",
+         "label": "Where is the company's own revenue and demand cycle, and to what exte… | 58 | C- | 11th of 22, provisional",
          "question": "Where is the company's own revenue and demand cycle, and to what extent is it turning?",
-         "grade": "D",
+         "grade": "C",
          "cqs": []
         },
         {
          "code": "C-07",
-         "label": "To what extent is a macro force acting on the company, on its sector… | 42 | C- | 10th of 23, provisional",
+         "label": "To what extent is a macro force acting on the company, on its sector… | 42 | C- | 9th of 22, provisional",
          "question": "To what extent is a macro force acting on the company, on its sector and on its industry, and at which level does it bite hardest?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-08",
-         "label": "To what extent is a key driver at the industry or sector level accele… | 55 | D | 14th of 23, provisional",
+         "label": "To what extent is a key driver at the industry or sector level accele… | 55 | D | 14th of 22, provisional",
          "question": "To what extent is a key driver at the industry or sector level accelerating the company's demand?",
          "grade": "D",
          "cqs": []
@@ -82898,7 +82898,7 @@
         },
         {
          "code": "C-10",
-         "label": "Taking each sector and industry thematic driver in turn, and then all… | 52 | D | 14th of 23, provisional",
+         "label": "Taking each sector and industry thematic driver in turn, and then all… | 52 | D | 13th of 22, provisional",
          "question": "Taking each sector and industry thematic driver in turn, and then all of the above together: how strong are the external headwinds and how strong are the tailwinds at value-chain, industry and sector level, and what is the overall external change picture?",
          "grade": "D",
          "cqs": []
@@ -82907,69 +82907,69 @@
       },
       {
        "code": "G2",
-       "label": "Internal change forces (group judgement) | 55 | D | 15th of 23, provisional",
+       "label": "Internal change forces (group judgement) | 55 | D | 15th of 22, provisional",
        "question": "Internal change forces",
        "grade": "D",
        "ras": [
         {
          "code": "C-11",
-         "label": "To what extent have the chief executive, or other key leaders (e.g. f… | 55 | D | 15th of 23, provisional",
+         "label": "To what extent have the chief executive, or other key leaders (e.g. f… | 55 | D | 15th of 22, provisional",
          "question": "To what extent have the chief executive, or other key leaders (e.g. finance director, operations director, board, division heads, etc.) or other key actors (e.g. activists, major shareholders) changed, and what does the change signal?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-12",
-         "label": "To what extent have the strategy or the strategic priorities changed,… | 55 | F | 19th of 23, provisional",
+         "label": "To what extent have the strategy or the strategic priorities changed,… | 55 | F | 18th of 22, provisional",
          "question": "To what extent have the strategy or the strategic priorities changed, and how well is the change articulated and resourced? (choices)",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-13",
-         "label": "To what extent has financial guidance been raised, or have mid-term t… | 33 | F | 19th of 23, provisional",
+         "label": "To what extent has financial guidance been raised, or have mid-term t… | 33 | F | 18th of 22, provisional",
          "question": "To what extent has financial guidance been raised, or have mid-term targets or capital-markets-day ambitions been set or raised? (choices)",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-14",
-         "label": "To what extent are standards improving in execution, operational meas… | 57 | D | 16th of 23, provisional",
+         "label": "To what extent are standards improving in execution, operational meas… | 57 | D | 16th of 22, provisional",
          "question": "To what extent are standards improving in execution, operational measures, governance or cost discipline? (choices and actions)",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-15",
-         "label": "To what extent is the company reducing its perimeter or composition,… | 53 | D | 14th of 23, provisional",
+         "label": "To what extent is the company reducing its perimeter or composition,… | 53 | D | 13th of 22, provisional",
          "question": "To what extent is the company reducing its perimeter or composition, through divestments, simplification or exits from low-return units? (actions)",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-16",
-         "label": "To what extent is the company entering new geographic or product mark… | 68 | A | 1st of 23, provisional",
+         "label": "To what extent is the company entering new geographic or product mark… | 68 | A | 1st of 22, provisional",
          "question": "To what extent is the company entering new geographic or product markets, and how sensibly? (actions)",
          "grade": "A",
          "cqs": []
         },
         {
          "code": "C-17",
-         "label": "To what extent is the company raising prices in real terms (above cos… | 38 | D | 15th of 23, provisional",
+         "label": "To what extent is the company raising prices in real terms (above cos… | 38 | D | 14th of 22, provisional",
          "question": "To what extent is the company raising prices in real terms (above cost inflation), and are the rises real, merely nominal, or so far only latent or plausible and increasingly noted by management? (actions)",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-18",
-         "label": "To what extent is the company stepping up mergers and acquisitions, a… | 65 | A | 1st of 23, provisional",
+         "label": "To what extent is the company stepping up mergers and acquisitions, a… | 65 | A | 1st of 22, provisional",
          "question": "To what extent is the company stepping up mergers and acquisitions, and how strategically sensible, disciplined and well integrated are they? (actions)",
          "grade": "A",
          "cqs": []
         },
         {
          "code": "C-19",
-         "label": "To what extent is the company making more use of its balance sheet (f… | 58 | C | 8th of 23, provisional",
+         "label": "To what extent is the company making more use of its balance sheet (f… | 58 | C | 8th of 22, provisional",
          "question": "To what extent is the company making more use of its balance sheet (for investment, acquisitions or returns), or stepping up shareholder returns (a buyback starting or increasing, a special or progressive dividend), or is management increasingly mooting either? (actions)",
          "grade": "C",
          "cqs": []
@@ -82983,21 +82983,21 @@
         },
         {
          "code": "C-21",
-         "label": "Taken together, how strong, broad and well-resourced are the positive… | 57 | D | 16th of 23, provisional",
+         "label": "Taken together, how strong, broad and well-resourced are the positive… | 57 | D | 16th of 22, provisional",
          "question": "Taken together, how strong, broad and well-resourced are the positive corporate changes under way?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-86",
-         "label": "What negative corporate change developments are present/plausible? | 35 | D | 15th of 23, provisional",
+         "label": "What negative corporate change developments are present/plausible? | 35 | D | 14th of 22, provisional",
          "question": "What negative corporate change developments are present/plausible?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-87",
-         "label": "To what extent have key controlling actors (e.g. activists, major sha… | 60 | B+ | 3rd of 23, provisional",
+         "label": "To what extent have key controlling actors (e.g. activists, major sha… | 60 | B+ | 3rd of 22, provisional",
          "question": "To what extent have key controlling actors (e.g. activists, major shareholders) indicated scope for change in strategy/approach?",
          "grade": "B",
          "cqs": []
@@ -83006,13 +83006,13 @@
       },
       {
        "code": "G3",
-       "label": "Stock market narrative (group judgement) | 58 | B | 4th of 23, provisional",
+       "label": "Stock market narrative (group judgement) | 58 | B | 4th of 22, provisional",
        "question": "Stock market narrative",
        "grade": "B",
        "ras": [
         {
          "code": "C-22",
-         "label": "What staircase of novel positive developments lies ahead: which new,… | 60 | B | 4th of 23, provisional",
+         "label": "What staircase of novel positive developments lies ahead: which new,… | 60 | B | 4th of 22, provisional",
          "question": "What staircase of novel positive developments lies ahead: which new, dated things can the market look forward to within the next 6 months, in months 6 to 18, and in months 18 to 36; how novel is each; and how well-founded?",
          "grade": "B",
          "cqs": []
@@ -83021,118 +83021,118 @@
       },
       {
        "code": "G4",
-       "label": "Industry and Value Chain (group judgement) | 52 | D | 13th of 23, provisional",
+       "label": "Industry and Value Chain (group judgement) | 52 | D | 12th of 22, provisional",
        "question": "Industry and Value Chain",
        "grade": "D",
        "ras": [
         {
          "code": "C-24",
-         "label": "Where does the company rank by market share or size for its activity… | 55 | D | 16th of 23, provisional",
+         "label": "Where does the company rank by market share or size for its activity… | 55 | D | 15th of 22, provisional",
          "question": "Where does the company rank by market share or size for its activity or product, and how far is it from the number one or two position?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-25",
-         "label": "How concentrated is the market: do the top five hold more than 30 per… | 60 | D | 14th of 23, provisional",
+         "label": "How concentrated is the market: do the top five hold more than 30 per… | 60 | D | 13th of 22, provisional",
          "question": "How concentrated is the market: do the top five hold more than 30 percent, and how steep is the share distribution (for example, do the top five hold five times the share of numbers six to ten)?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-26",
-         "label": "How stable are market shares over time, and what share have new entra… | 45 | D | 16th of 23, provisional",
+         "label": "How stable are market shares over time, and what share have new entra… | 45 | D | 15th of 22, provisional",
          "question": "How stable are market shares over time, and what share have new entrants taken over the last three to five years?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-27",
-         "label": "To what extent does market share consolidate over time towards the la… | 45 | D | 15th of 23, provisional",
+         "label": "To what extent does market share consolidate over time towards the la… | 45 | D | 14th of 22, provisional",
          "question": "To what extent does market share consolidate over time towards the largest competitors, and towards the most advantaged ones (not necessarily the largest or most established), and is this company among them?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-28",
-         "label": "What is competitors' attitude to competition: do they put margin and… | 62 | B | 4th of 23, provisional",
+         "label": "What is competitors' attitude to competition: do they put margin and… | 62 | B | 4th of 22, provisional",
          "question": "What is competitors' attitude to competition: do they put margin and return on capital first, or volume first; are they benign and cooperative, or willing to suffer losses; and do industry prices fall when volume falls?",
          "grade": "B",
          "cqs": []
         },
         {
          "code": "C-29",
-         "label": "How stable is that attitude, and how has it changed over the last eig… | 55 | C+ | 6th of 23, provisional",
+         "label": "How stable is that attitude, and how has it changed over the last eig… | 55 | B | 5th of 22, provisional",
          "question": "How stable is that attitude, and how has it changed over the last eighteen months to three years: do competitors show 'Michael O'Leary' instability (hard to predict, situation-dependent, reactive), and would they launch a 'shark attack' on industry pricing if they sensed weakness?",
-         "grade": "C",
+         "grade": "B",
          "cqs": []
         },
         {
          "code": "C-31",
-         "label": "Taken together, how supportive is the industry structure, and how fra… | 58 | D | 12th of 23, provisional",
+         "label": "Taken together, how supportive is the industry structure, and how fra… | 58 | D | 11th of 22, provisional",
          "question": "Taken together, how supportive is the industry structure, and how fragile is that support?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-32",
-         "label": "How is customer demand behaving: to what extent does it support the t… | 48 | F | 18th of 23, provisional",
+         "label": "How is customer demand behaving: to what extent does it support the t… | 48 | F | 17th of 22, provisional",
          "question": "How is customer demand behaving: to what extent does it support the thesis, and how fragile is that support?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-33",
-         "label": "To what extent are the route to market and the intermediaries helping… | 52 | D | 14th of 23, provisional",
+         "label": "To what extent are the route to market and the intermediaries helping… | 52 | D | 13th of 22, provisional",
          "question": "To what extent are the route to market and the intermediaries helping or hindering the company, and how fragile is that?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-34",
-         "label": "How are existing competitors behaving, does that help or hurt the com… | 45 | D | 14th of 23, provisional",
+         "label": "How are existing competitors behaving, does that help or hurt the com… | 45 | D | 13th of 22, provisional",
          "question": "How are existing competitors behaving, does that help or hurt the company, and how fragile is the company's position against them?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-35",
-         "label": "To what extent are new entrants (from adjacent markets; standard entr… | 50 | D | 12th of 23, provisional",
+         "label": "To what extent are new entrants (from adjacent markets; standard entr… | 50 | D | 11th of 22, provisional",
          "question": "To what extent are new entrants (from adjacent markets; standard entrants; orthogonal or innovative entrants) entering or threatening this market, and how much of a threat is each type?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-36",
-         "label": "To what extent are substitutes or alternatives (other ways for custom… | 50 | D | 14th of 23, provisional",
+         "label": "To what extent are substitutes or alternatives (other ways for custom… | 50 | D | 13th of 22, provisional",
          "question": "To what extent are substitutes or alternatives (other ways for customers to solve the problems the company's products solve) a threat, and how is that changing?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-37",
-         "label": "What are regulators and political actors doing, does it help or hurt… | 60 | A | 2nd of 23, provisional",
+         "label": "What are regulators and political actors doing, does it help or hurt… | 60 | A | 2nd of 22, provisional",
          "question": "What are regulators and political actors doing, does it help or hurt the company, and how fragile is that position?",
          "grade": "A",
          "cqs": []
         },
         {
          "code": "C-38",
-         "label": "On whom in the value chain are disruption forces acting (demand, comp… | 48 | D | 14th of 23, provisional",
+         "label": "On whom in the value chain are disruption forces acting (demand, comp… | 48 | D | 13th of 22, provisional",
          "question": "On whom in the value chain are disruption forces acting (demand, competition, regulators and political actors, suppliers, any other actor), how is each acting, and how fragile do they leave the company's position?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-39",
-         "label": "Where relevant or material, how are suppliers behaving: a support to… | 62 | B+ | 2nd of 23, provisional",
+         "label": "Where relevant or material, how are suppliers behaving: a support to… | 62 | B+ | 2nd of 22, provisional",
          "question": "Where relevant or material, how are suppliers behaving: a support to the company, or a source of risk?",
          "grade": "B",
          "cqs": []
         },
         {
          "code": "C-84",
-         "label": "What do historical precedents, rules of thumb and the empirical evide… | 52 | C+ | 7th of 23, provisional",
+         "label": "What do historical precedents, rules of thumb and the empirical evide… | 52 | C+ | 7th of 22, provisional",
          "question": "What do historical precedents, rules of thumb and the empirical evidence show about how companies in this sector and industry have typically generated share price, financial and operational outperformance, and underperformance, and to what extent does this company fit those patterns?",
          "grade": "C",
          "cqs": []
@@ -83141,55 +83141,55 @@
       },
       {
        "code": "G5",
-       "label": "Company - Competitive advantage (group judgement) | 50 | D | 15th of 23, provisional",
+       "label": "Company - Competitive advantage (group judgement) | 50 | D | 14th of 22, provisional",
        "question": "Company - Competitive advantage",
        "grade": "D",
        "ras": [
         {
          "code": "C-41",
-         "label": "Which sustainable relative competitive advantages or moats does the c… | 48 | F | 19th of 23, provisional",
+         "label": "Which sustainable relative competitive advantages or moats does the c… | 48 | F | 18th of 22, provisional",
          "question": "Which sustainable relative competitive advantages or moats does the company hold (customer-related; production-related; scale-based; regulatory or political; culture or knowledge), how strong is each, and are they widening or narrowing?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-42",
-         "label": "How large is the company's scale relative to competitors and other ac… | 58 | C | 9th of 23, provisional",
+         "label": "How large is the company's scale relative to competitors and other ac… | 58 | C | 9th of 22, provisional",
          "question": "How large is the company's scale relative to competitors and other actors (revenue, headcount and so on), and what does that scale confer?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-43",
-         "label": "How large is the realistic total addressable market relative to the c… | 62 | C | 8th of 23, provisional",
+         "label": "How large is the realistic total addressable market relative to the c… | 62 | C | 7th of 22, provisional",
          "question": "How large is the realistic total addressable market relative to the company, and what rate of growth does it allow for over the mid term?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-44",
-         "label": "How high is the company's surplus customer utility against competing… | 45 | F | 19th of 23, provisional",
+         "label": "How high is the company's surplus customer utility against competing… | 45 | F | 18th of 22, provisional",
          "question": "How high is the company's surplus customer utility against competing or alternative offerings, and is it leading, or at least demonstrably not inferior? (Hard to prove, easier to disprove; the aim is to disprove inferiority at Early-Stage and Deep Dive, for example Sophos, Bytes.)",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-45",
-         "label": "To what extent does the company have, and use, demonstrable pricing p… | 38 | D | 17th of 23, provisional",
+         "label": "To what extent does the company have, and use, demonstrable pricing p… | 38 | D | 16th of 22, provisional",
          "question": "To what extent does the company have, and use, demonstrable pricing power with minimal erosion of its relative surplus customer utility, shown by evidence of application rather than conjecture?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-46",
-         "label": "To what extent does the company share its scale economies with custom… | 40 | F | 19th of 23, provisional",
+         "label": "To what extent does the company share its scale economies with custom… | 40 | F | 19th of 22, provisional",
          "question": "To what extent does the company share its scale economies with customers, stated or de facto, in its messaging, strategy, culture or values?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-47",
-         "label": "To what extent do gravitational or mechanical forces, rather than her… | 60 | C | 8th of 23, provisional",
+         "label": "To what extent do gravitational or mechanical forces, rather than her… | 60 | C | 8th of 22, provisional",
          "question": "To what extent do gravitational or mechanical forces, rather than heroic company dynamism, improve the company's competitive advantage and its financial outputs against peers with each period that passes?",
          "grade": "C",
          "cqs": []
@@ -83198,83 +83198,83 @@
       },
       {
        "code": "G6",
-       "label": "Company - Economic strength (group judgement) | 52 | D | 13th of 23, provisional",
+       "label": "Company - Economic strength (group judgement) | 52 | D | 12th of 22, provisional",
        "question": "Company - Economic strength",
        "grade": "D",
        "ras": [
         {
          "code": "C-49",
-         "label": "What earnings-per-share growth is the company generating, with what r… | 62 | B+ | 3rd of 23, provisional",
+         "label": "What earnings-per-share growth is the company generating, with what r… | 62 | B+ | 3rd of 22, provisional",
          "question": "What earnings-per-share growth is the company generating, with what revenue growth, and how durable is it?",
          "grade": "B",
          "cqs": []
         },
         {
          "code": "C-50",
-         "label": "How much immediate scope is there to deploy capital or operating spen… | 65 | A | 2nd of 23, provisional",
+         "label": "How much immediate scope is there to deploy capital or operating spen… | 65 | A | 2nd of 22, provisional",
          "question": "How much immediate scope is there to deploy capital or operating spend at a high return on new invested capital for three to five years, and what does that mean for mid- and long-term potential and the fair multiple?",
          "grade": "A",
          "cqs": []
         },
         {
          "code": "C-51",
-         "label": "How high are the returns on capital: post-tax return on new invested… | 50 | C- | 11th of 23, provisional",
+         "label": "How high are the returns on capital: post-tax return on new invested… | 50 | C- | 10th of 22, provisional",
          "question": "How high are the returns on capital: post-tax return on new invested capital, on capital employed and on tangible capital?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-52",
-         "label": "How high is the conversion of net income into free cash flow, and how… | 55 | C | 9th of 23, provisional",
+         "label": "How high is the conversion of net income into free cash flow, and how… | 55 | C | 9th of 22, provisional",
          "question": "How high is the conversion of net income into free cash flow, and how do net working capital and similar items behave?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-53",
-         "label": "How high are gross and operating profit margins, and how are they tre… | 45 | F | 20th of 23, provisional",
+         "label": "How high are gross and operating profit margins, and how are they tre… | 45 | F | 19th of 22, provisional",
          "question": "How high are gross and operating profit margins, and how are they trending?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-54",
-         "label": "How clean is the earnings base: how large is the gap between adjusted… | 30 | F | 19th of 23, provisional",
+         "label": "How clean is the earnings base: how large is the gap between adjusted… | 30 | F | 18th of 22, provisional",
          "question": "How clean is the earnings base: how large is the gap between adjusted and reported earnings; do one-offs, capitalised costs or other items flatter it; and does the tax rate or any other non-obvious leakage erode earnings per share?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-75",
-         "label": "How material is the fixed-cost operating leverage: how much does a gi… | 50 | D | 14th of 23, provisional",
+         "label": "How material is the fixed-cost operating leverage: how much does a gi… | 50 | D | 13th of 22, provisional",
          "question": "How material is the fixed-cost operating leverage: how much does a given change in revenue move operating profit, and how wide a range of outcomes does that create?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-76",
-         "label": "How material is the financial leverage or gearing: how much does it a… | 55 | D | 16th of 23, provisional",
+         "label": "How material is the financial leverage or gearing: how much does it a… | 55 | D | 16th of 22, provisional",
          "question": "How material is the financial leverage or gearing: how much does it amplify earnings per share and risk, and how comfortable is it?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-77",
-         "label": "How much of each major part of the cost base is cuttable or reducible? | 52 | D | 11th of 23, provisional",
+         "label": "How much of each major part of the cost base is cuttable or reducible? | 52 | D | 11th of 22, provisional",
          "question": "How much of each major part of the cost base is cuttable or reducible?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-78",
-         "label": "Beyond cutting costs, how much plausible scope is there to improve th… | 62 | C+ | 5th of 23, provisional",
+         "label": "Beyond cutting costs, how much plausible scope is there to improve th… | 62 | C+ | 5th of 22, provisional",
          "question": "Beyond cutting costs, how much plausible scope is there to improve the financial outputs over the mid term; do peer precedents show it is achievable; would it come from a few big areas or many small ones; and is it congruent with the stated strategy?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-79",
-         "label": "How narrow is the business perimeter (number of countries and busines… | 68 | B+ | 3rd of 23, provisional",
+         "label": "How narrow is the business perimeter (number of countries and busines… | 68 | B+ | 3rd of 22, provisional",
          "question": "How narrow is the business perimeter (number of countries and business lines), how is it changing, and what does that mean for predictability?",
          "grade": "B",
          "cqs": []
@@ -83283,112 +83283,112 @@
       },
       {
        "code": "G7",
-       "label": "Company - Management (group judgement) | 50 | D | 16th of 23, provisional",
+       "label": "Company - Management (group judgement) | 50 | D | 15th of 22, provisional",
        "question": "Company - Management",
        "grade": "D",
        "ras": [
         {
          "code": "C-55",
-         "label": "How big is the company's ambition or vision (a force: growth as a pri… | 48 | D | 15th of 23, provisional",
+         "label": "How big is the company's ambition or vision (a force: growth as a pri… | 48 | D | 14th of 22, provisional",
          "question": "How big is the company's ambition or vision (a force: growth as a priority, outcompeting, innovating, adapting, pushing), particularly in relation to peers?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-56",
-         "label": "How great and smart is the strategy, with right and bold strategic pr… | 52 | F | 18th of 23, provisional",
+         "label": "How great and smart is the strategy, with right and bold strategic pr… | 52 | F | 17th of 22, provisional",
          "question": "How great and smart is the strategy, with right and bold strategic priorities (an enabler): widening the moat over the mid term, growth as a priority, and a dynamic strategy that can capitalise on a plausible range of environments?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-57",
-         "label": "How great is the chief executive, judged by actions rather than conje… | 45 | F | 21st of 23, provisional",
+         "label": "How great is the chief executive, judged by actions rather than conje… | 45 | F | 20th of 22, provisional",
          "question": "How great is the chief executive, judged by actions rather than conjecture (an enabler, not an ossifier)?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-57b",
-         "label": "How high a priority is hiring well for the chief executive, and how g… | 45 | F | 18th of 23, provisional",
+         "label": "How high a priority is hiring well for the chief executive, and how g… | 45 | F | 17th of 22, provisional",
          "question": "How high a priority is hiring well for the chief executive, and how great is the leadership team the chief executive has built (an enabler)?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-58",
-         "label": "How well resourced and invested is the whole business (a buffer; an a… | 58 | D | 12th of 23, provisional",
+         "label": "How well resourced and invested is the whole business (a buffer; an a… | 58 | D | 12th of 22, provisional",
          "question": "How well resourced and invested is the whole business (a buffer; an ant colony: built yesterday for resilience)?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-59",
-         "label": "How holistic and congruent is the culture, with alignment across the… | 42 | F | 20th of 23, provisional",
+         "label": "How holistic and congruent is the culture, with alignment across the… | 42 | F | 19th of 22, provisional",
          "question": "How holistic and congruent is the culture, with alignment across the total system (as at Lifco, Avanza or Ryanair)? Such that the goals, strategy, culture, execution, decisions are congruent, holistic and symbiotic?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-60",
-         "label": "How clear, straightforward and helpful is the company's communication… | 50 | D | 16th of 23, provisional",
+         "label": "How clear, straightforward and helpful is the company's communication… | 50 | D | 15th of 22, provisional",
          "question": "How clear, straightforward and helpful is the company's communication, including on the strategy and the driver transmission mechanism?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-61",
-         "label": "How strong is the company's record of acting, not just talking: a rec… | 48 | D | 17th of 23, provisional",
+         "label": "How strong is the company's record of acting, not just talking: a rec… | 48 | D | 16th of 22, provisional",
          "question": "How strong is the company's record of acting, not just talking: a recent record of huge delivery and action, and a mid-term track record of delivery, not misses or justifications, whatever the environment (outperforming in tougher ones is even better), beyond its records against guidance and estimates?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-62",
-         "label": "To what extent does the company hold outlier standards, driving highe… | 45 | D | 16th of 23, provisional",
+         "label": "To what extent does the company hold outlier standards, driving highe… | 45 | D | 15th of 22, provisional",
          "question": "To what extent does the company hold outlier standards, driving higher, faster and better, with a record of out-executing competitors?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-63",
-         "label": "Explain, with the evidence, the extent to which the company puts shar… | 55 | C- | 10th of 23, provisional",
+         "label": "Explain, with the evidence, the extent to which the company puts shar… | 55 | C- | 10th of 22, provisional",
          "question": "Explain, with the evidence, the extent to which the company puts shareholders first, ahead of management, and how prudent its governance is (scaffolding put in place even where it was not needed): what does the evidence show, and why?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-64",
-         "label": "To what extent is the company an enlightened capital allocator and a… | 60 | B | 6th of 23, provisional",
+         "label": "To what extent is the company an enlightened capital allocator and a… | 60 | C+ | 6th of 22, provisional",
          "question": "To what extent is the company an enlightened capital allocator and a dynamic repurchaser of its shares, not just an operator or generator, with a record of allocating capital at a high return on new invested capital?",
-         "grade": "B",
+         "grade": "C",
          "cqs": []
         }
        ]
       },
       {
        "code": "G8",
-       "label": "Sell-side estimates (group judgement) | 52 | C | 8th of 23, provisional",
+       "label": "Sell-side estimates (group judgement) | 52 | C | 8th of 22, provisional",
        "question": "Sell-side estimates",
        "grade": "C",
        "ras": [
         {
          "code": "C-67",
-         "label": "How do the sell-side's forecasts for the next one to three years comp… | 58 | A | 2nd of 23, provisional",
+         "label": "How do the sell-side's forecasts for the next one to three years comp… | 58 | A | 2nd of 22, provisional",
          "question": "How do the sell-side's forecasts for the next one to three years compare with the last one to five years, for the main financial statement line items in particular and the granular working up to them, and how credible is the gap given the change forces and foundations found above?",
          "grade": "A",
          "cqs": []
         },
         {
          "code": "C-69",
-         "label": "What is the company's record of missing, meeting or beating guidance… | 42 | D | 16th of 23, provisional",
+         "label": "What is the company's record of missing, meeting or beating guidance… | 42 | D | 15th of 22, provisional",
          "question": "What is the company's record of missing, meeting or beating guidance and sell-side estimates over the last one, three and five years, including in comparable environmental conditions?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-74",
-         "label": "To what extent have sell-side estimates been cut deeply and fully acr… | 52 | C | 7th of 23, provisional",
+         "label": "To what extent have sell-side estimates been cut deeply and fully acr… | 52 | C | 7th of 22, provisional",
          "question": "To what extent have sell-side estimates been cut deeply and fully across all analysts, and has company guidance recently been rebased lower, or more aggressively kitchen-sinked or sandbagged?",
          "grade": "C",
          "cqs": []
@@ -83397,48 +83397,48 @@
       },
       {
        "code": "G9",
-       "label": "Guidance (group judgement) | 47 | D | 15th of 23, provisional",
+       "label": "Guidance (group judgement) | 47 | D | 14th of 22, provisional",
        "question": "Guidance",
        "grade": "D",
        "ras": [
         {
          "code": "C-68",
-         "label": "To what extent is company guidance above or below sell-side consensus… | 55 | C+ | 6th of 23, provisional",
+         "label": "To what extent is company guidance above or below sell-side consensus… | 55 | C+ | 6th of 22, provisional",
          "question": "To what extent is company guidance above or below sell-side consensus for this financial year and next financial year, and why?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-70",
-         "label": "Beyond meeting or beating, what is the record, nature and behaviour o… | 30 | F | 23rd of 23, provisional",
+         "label": "Beyond meeting or beating, what is the record, nature and behaviour o… | 30 | F | 22nd of 22, provisional",
          "question": "Beyond meeting or beating, what is the record, nature and behaviour of the company and its chief executive in upgrading guidance?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-71",
-         "label": "How conservative is current guidance for the next one to three years… | 50 | D | 15th of 23, provisional",
+         "label": "How conservative is current guidance for the next one to three years… | 50 | D | 14th of 22, provisional",
          "question": "How conservative is current guidance for the next one to three years against the last one to five years, adjusted for the difference in input change forces versus the past?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-72",
-         "label": "How specific is the guidance: built from stated building blocks, or v… | 50 | D | 16th of 23, provisional",
+         "label": "How specific is the guidance: built from stated building blocks, or v… | 50 | D | 15th of 22, provisional",
          "question": "How specific is the guidance: built from stated building blocks, or vague about how results come about?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-73",
-         "label": "What else is material or uncommon about the company's guidance or inv… | 45 | D | 14th of 23, provisional",
+         "label": "What else is material or uncommon about the company's guidance or inv… | 45 | D | 13th of 22, provisional",
          "question": "What else is material or uncommon about the company's guidance or investor relations?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-85",
-         "label": "To what extent is informal/qualitative company commentary above or be… | 55 | C+ | 7th of 23, provisional",
+         "label": "To what extent is informal/qualitative company commentary above or be… | 55 | C+ | 6th of 22, provisional",
          "question": "To what extent is informal/qualitative company commentary above or below formal guidance and sell-side consensus for this financial year and next financial year, and why?",
          "grade": "C",
          "cqs": []
@@ -83447,34 +83447,34 @@
       },
       {
        "code": "G10",
-       "label": "Risks (group judgement) | 47 | B | 5th of 23, provisional",
+       "label": "Risks (group judgement) | 47 | B | 5th of 22, provisional",
        "question": "Risks",
        "grade": "B",
        "ras": [
         {
          "code": "C-80",
-         "label": "To what extent has the core growth engine decelerated over the last t… | 45 | D | 15th of 23, provisional",
+         "label": "To what extent has the core growth engine decelerated over the last t… | 45 | D | 14th of 22, provisional",
          "question": "To what extent has the core growth engine decelerated over the last twelve months: is the revenue growth rate running below the company's own normal rate, and is the input change force itself slowing?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-81",
-         "label": "What fundamental risks are there that are sudden, high-magnitude and… | 45 | C | 8th of 23, provisional",
+         "label": "What fundamental risks are there that are sudden, high-magnitude and… | 45 | C | 8th of 22, provisional",
          "question": "What fundamental risks are there that are sudden, high-magnitude and low-probability, and how plausible and how large is each?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-82",
-         "label": "What perception- or sentiment-driven risks are there that are sudden… | 45 | A | 1st of 23, provisional",
+         "label": "What perception- or sentiment-driven risks are there that are sudden… | 45 | A | 1st of 22, provisional",
          "question": "What perception- or sentiment-driven risks are there that are sudden and high-magnitude, including events elsewhere in the sector, theme or market that could hit the share price whatever the company's own fundamentals?",
          "grade": "A",
          "cqs": []
         },
         {
          "code": "C-83",
-         "label": "How far could the shares fall to a fair trough multiple? | 50 | B+ | 4th of 23, provisional",
+         "label": "How far could the shares fall to a fair trough multiple? | 50 | B+ | 4th of 22, provisional",
          "question": "How far could the shares fall to a fair trough multiple?",
          "grade": "B",
          "cqs": []
@@ -135074,7 +135074,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "B",
+     "grade": "C",
      "anchor": "mr1-technical-momentum-c"
     },
     {
@@ -137259,7 +137259,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "C",
+     "grade": "D",
      "anchor": "mr1-technical-momentum-c"
     },
     {
@@ -145870,7 +145870,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "D",
+     "grade": "F",
      "anchor": "mr1-technical-momentum-b"
     },
     {
@@ -153091,7 +153091,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "C",
+     "grade": "D",
      "anchor": "mr1-technical-momentum-a"
     },
     {
@@ -162996,7 +162996,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "C",
+     "grade": "A",
      "anchor": "mr1-technical-momentum-b"
     },
     {
@@ -190910,7 +190910,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "D",
+     "grade": "F",
      "anchor": "mr1-technical-momentum-b"
     },
     {
@@ -225369,7 +225369,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "A",
+     "grade": "C",
      "anchor": "mr1-technical-momentum-a"
     },
     {
@@ -229047,7 +229047,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "D",
+     "grade": "C",
      "anchor": "mr1-technical-momentum-b"
     },
     {
@@ -229823,7 +229823,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "D",
+     "grade": "C",
      "anchor": "mr1-technical-momentum-b"
     },
     {
@@ -233894,62 +233894,62 @@
      "elements": [
       {
        "code": "G1",
-       "label": "External change forces (group judgement) | 41 | F | 20th of 23, provisional",
+       "label": "External change forces (group judgement) | 41 | F | 19th of 22, provisional",
        "question": "External change forces",
        "grade": "F",
        "ras": [
         {
          "code": "C-01",
-         "label": "To what extent is end-market demand changing, structurally or cyclica… | 38 | F | 21st of 23, provisional",
+         "label": "To what extent is end-market demand changing, structurally or cyclica… | 38 | F | 20th of 22, provisional",
          "question": "To what extent is end-market demand changing, structurally or cyclically, and with how much visibility? (A cyclical swing counts when it has two-plus years of visibility.)",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-02",
-         "label": "To what extent, and in which direction, is competitive intensity chan… | 30 | F | 21st of 23, provisional",
+         "label": "To what extent, and in which direction, is competitive intensity chan… | 30 | F | 20th of 22, provisional",
          "question": "To what extent, and in which direction, is competitive intensity changing?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-03",
-         "label": "To what extent is a disruption force strengthening or being disproved… | 38 | F | 19th of 23, provisional",
+         "label": "To what extent is a disruption force strengthening or being disproved… | 38 | F | 18th of 22, provisional",
          "question": "To what extent is a disruption force strengthening or being disproved, and in which direction does it act on the company?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-04",
-         "label": "To what extent is political or regulatory change under way, and how d… | 45 | D | 15th of 23, provisional",
+         "label": "To what extent is political or regulatory change under way, and how d… | 45 | D | 15th of 22, provisional",
          "question": "To what extent is political or regulatory change under way, and how does it bear on the company?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-05",
-         "label": "How are input costs, input availability and supplier concentration ch… | 50 | C | 8th of 23, provisional",
+         "label": "How are input costs, input availability and supplier concentration ch… | 50 | C | 8th of 22, provisional",
          "question": "How are input costs, input availability and supplier concentration changing, and is the net effect a headwind or a tailwind?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-06",
-         "label": "Where is the company's own revenue and demand cycle, and to what exte… | 62 | C+ | 7th of 23, provisional",
+         "label": "Where is the company's own revenue and demand cycle, and to what exte… | 62 | C+ | 6th of 22, provisional",
          "question": "Where is the company's own revenue and demand cycle, and to what extent is it turning?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-07",
-         "label": "To what extent is a macro force acting on the company, on its sector… | 42 | C- | 10th of 23, provisional",
+         "label": "To what extent is a macro force acting on the company, on its sector… | 42 | C- | 9th of 22, provisional",
          "question": "To what extent is a macro force acting on the company, on its sector and on its industry, and at which level does it bite hardest?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-08",
-         "label": "To what extent is a key driver at the industry or sector level accele… | 35 | F | 22nd of 23, provisional",
+         "label": "To what extent is a key driver at the industry or sector level accele… | 35 | F | 21st of 22, provisional",
          "question": "To what extent is a key driver at the industry or sector level accelerating the company's demand?",
          "grade": "F",
          "cqs": []
@@ -233963,7 +233963,7 @@
         },
         {
          "code": "C-10",
-         "label": "Taking each sector and industry thematic driver in turn, and then all… | 42 | F | 20th of 23, provisional",
+         "label": "Taking each sector and industry thematic driver in turn, and then all… | 42 | F | 19th of 22, provisional",
          "question": "Taking each sector and industry thematic driver in turn, and then all of the above together: how strong are the external headwinds and how strong are the tailwinds at value-chain, industry and sector level, and what is the overall external change picture?",
          "grade": "F",
          "cqs": []
@@ -233972,69 +233972,69 @@
       },
       {
        "code": "G2",
-       "label": "Internal change forces (group judgement) | 59 | D | 12th of 23, provisional",
+       "label": "Internal change forces (group judgement) | 59 | D | 12th of 22, provisional",
        "question": "Internal change forces",
        "grade": "D",
        "ras": [
         {
          "code": "C-11",
-         "label": "To what extent have the chief executive, or other key leaders (e.g. f… | 60 | C+ | 7th of 23, provisional",
+         "label": "To what extent have the chief executive, or other key leaders (e.g. f… | 60 | C | 7th of 22, provisional",
          "question": "To what extent have the chief executive, or other key leaders (e.g. finance director, operations director, board, division heads, etc.) or other key actors (e.g. activists, major shareholders) changed, and what does the change signal?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-12",
-         "label": "To what extent have the strategy or the strategic priorities changed,… | 64 | C+ | 7th of 23, provisional",
+         "label": "To what extent have the strategy or the strategic priorities changed,… | 64 | C | 7th of 22, provisional",
          "question": "To what extent have the strategy or the strategic priorities changed, and how well is the change articulated and resourced? (choices)",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-13",
-         "label": "To what extent has financial guidance been raised, or have mid-term t… | 62 | C+ | 7th of 23, provisional",
+         "label": "To what extent has financial guidance been raised, or have mid-term t… | 62 | C+ | 6th of 22, provisional",
          "question": "To what extent has financial guidance been raised, or have mid-term targets or capital-markets-day ambitions been set or raised? (choices)",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-14",
-         "label": "To what extent are standards improving in execution, operational meas… | 58 | D | 14th of 23, provisional",
+         "label": "To what extent are standards improving in execution, operational meas… | 58 | D | 14th of 22, provisional",
          "question": "To what extent are standards improving in execution, operational measures, governance or cost discipline? (choices and actions)",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-15",
-         "label": "To what extent is the company reducing its perimeter or composition,… | 55 | C- | 10th of 23, provisional",
+         "label": "To what extent is the company reducing its perimeter or composition,… | 55 | C- | 10th of 22, provisional",
          "question": "To what extent is the company reducing its perimeter or composition, through divestments, simplification or exits from low-return units? (actions)",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-16",
-         "label": "To what extent is the company entering new geographic or product mark… | 56 | D | 15th of 23, provisional",
+         "label": "To what extent is the company entering new geographic or product mark… | 56 | D | 15th of 22, provisional",
          "question": "To what extent is the company entering new geographic or product markets, and how sensibly? (actions)",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-17",
-         "label": "To what extent is the company raising prices in real terms (above cos… | 25 | F | 22nd of 23, provisional",
+         "label": "To what extent is the company raising prices in real terms (above cos… | 25 | F | 21st of 22, provisional",
          "question": "To what extent is the company raising prices in real terms (above cost inflation), and are the rises real, merely nominal, or so far only latent or plausible and increasingly noted by management? (actions)",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-18",
-         "label": "To what extent is the company stepping up mergers and acquisitions, a… | 48 | F | 18th of 23, provisional",
+         "label": "To what extent is the company stepping up mergers and acquisitions, a… | 48 | F | 17th of 22, provisional",
          "question": "To what extent is the company stepping up mergers and acquisitions, and how strategically sensible, disciplined and well integrated are they? (actions)",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-19",
-         "label": "To what extent is the company making more use of its balance sheet (f… | 35 | F | 20th of 23, provisional",
+         "label": "To what extent is the company making more use of its balance sheet (f… | 35 | F | 19th of 22, provisional",
          "question": "To what extent is the company making more use of its balance sheet (for investment, acquisitions or returns), or stepping up shareholder returns (a buyback starting or increasing, a special or progressive dividend), or is management increasingly mooting either? (actions)",
          "grade": "F",
          "cqs": []
@@ -234048,21 +234048,21 @@
         },
         {
          "code": "C-21",
-         "label": "Taken together, how strong, broad and well-resourced are the positive… | 60 | D | 12th of 23, provisional",
+         "label": "Taken together, how strong, broad and well-resourced are the positive… | 60 | D | 12th of 22, provisional",
          "question": "Taken together, how strong, broad and well-resourced are the positive corporate changes under way?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-86",
-         "label": "What negative corporate change developments are present/plausible? | 38 | C- | 8th of 23, provisional",
+         "label": "What negative corporate change developments are present/plausible? | 38 | C- | 8th of 22, provisional",
          "question": "What negative corporate change developments are present/plausible?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-87",
-         "label": "To what extent have key controlling actors (e.g. activists, major sha… | 50 | D | 10th of 23, provisional",
+         "label": "To what extent have key controlling actors (e.g. activists, major sha… | 50 | D | 10th of 22, provisional",
          "question": "To what extent have key controlling actors (e.g. activists, major shareholders) indicated scope for change in strategy/approach?",
          "grade": "D",
          "cqs": []
@@ -234071,13 +234071,13 @@
       },
       {
        "code": "G3",
-       "label": "Stock market narrative (group judgement) | 50 | D | 17th of 23, provisional",
+       "label": "Stock market narrative (group judgement) | 50 | D | 16th of 22, provisional",
        "question": "Stock market narrative",
        "grade": "D",
        "ras": [
         {
          "code": "C-22",
-         "label": "What staircase of novel positive developments lies ahead: which new,… | 50 | F | 19th of 23, provisional",
+         "label": "What staircase of novel positive developments lies ahead: which new,… | 50 | F | 18th of 22, provisional",
          "question": "What staircase of novel positive developments lies ahead: which new, dated things can the market look forward to within the next 6 months, in months 6 to 18, and in months 18 to 36; how novel is each; and how well-founded?",
          "grade": "F",
          "cqs": []
@@ -234086,118 +234086,118 @@
       },
       {
        "code": "G4",
-       "label": "Industry and Value Chain (group judgement) | 37 | F | 22nd of 23, provisional",
+       "label": "Industry and Value Chain (group judgement) | 37 | F | 21st of 22, provisional",
        "question": "Industry and Value Chain",
        "grade": "F",
        "ras": [
         {
          "code": "C-24",
-         "label": "Where does the company rank by market share or size for its activity… | 48 | F | 20th of 23, provisional",
+         "label": "Where does the company rank by market share or size for its activity… | 48 | F | 19th of 22, provisional",
          "question": "Where does the company rank by market share or size for its activity or product, and how far is it from the number one or two position?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-25",
-         "label": "How concentrated is the market: do the top five hold more than 30 per… | 65 | C- | 11th of 23, provisional",
+         "label": "How concentrated is the market: do the top five hold more than 30 per… | 65 | C- | 10th of 22, provisional",
          "question": "How concentrated is the market: do the top five hold more than 30 percent, and how steep is the share distribution (for example, do the top five hold five times the share of numbers six to ten)?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-26",
-         "label": "How stable are market shares over time, and what share have new entra… | 45 | D | 16th of 23, provisional",
+         "label": "How stable are market shares over time, and what share have new entra… | 45 | D | 15th of 22, provisional",
          "question": "How stable are market shares over time, and what share have new entrants taken over the last three to five years?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-27",
-         "label": "To what extent does market share consolidate over time towards the la… | 45 | D | 15th of 23, provisional",
+         "label": "To what extent does market share consolidate over time towards the la… | 45 | D | 14th of 22, provisional",
          "question": "To what extent does market share consolidate over time towards the largest competitors, and towards the most advantaged ones (not necessarily the largest or most established), and is this company among them?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-28",
-         "label": "What is competitors' attitude to competition: do they put margin and… | 25 | F | 23rd of 23, provisional",
+         "label": "What is competitors' attitude to competition: do they put margin and… | 25 | F | 22nd of 22, provisional",
          "question": "What is competitors' attitude to competition: do they put margin and return on capital first, or volume first; are they benign and cooperative, or willing to suffer losses; and do industry prices fall when volume falls?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-29",
-         "label": "How stable is that attitude, and how has it changed over the last eig… | 28 | F | 22nd of 23, provisional",
+         "label": "How stable is that attitude, and how has it changed over the last eig… | 28 | F | 21st of 22, provisional",
          "question": "How stable is that attitude, and how has it changed over the last eighteen months to three years: do competitors show 'Michael O'Leary' instability (hard to predict, situation-dependent, reactive), and would they launch a 'shark attack' on industry pricing if they sensed weakness?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-31",
-         "label": "Taken together, how supportive is the industry structure, and how fra… | 35 | F | 22nd of 23, provisional",
+         "label": "Taken together, how supportive is the industry structure, and how fra… | 35 | F | 21st of 22, provisional",
          "question": "Taken together, how supportive is the industry structure, and how fragile is that support?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-32",
-         "label": "How is customer demand behaving: to what extent does it support the t… | 38 | F | 21st of 23, provisional",
+         "label": "How is customer demand behaving: to what extent does it support the t… | 38 | F | 20th of 22, provisional",
          "question": "How is customer demand behaving: to what extent does it support the thesis, and how fragile is that support?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-33",
-         "label": "To what extent are the route to market and the intermediaries helping… | 40 | F | 21st of 23, provisional",
+         "label": "To what extent are the route to market and the intermediaries helping… | 40 | F | 20th of 22, provisional",
          "question": "To what extent are the route to market and the intermediaries helping or hindering the company, and how fragile is that?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-34",
-         "label": "How are existing competitors behaving, does that help or hurt the com… | 30 | F | 22nd of 23, provisional",
+         "label": "How are existing competitors behaving, does that help or hurt the com… | 30 | F | 21st of 22, provisional",
          "question": "How are existing competitors behaving, does that help or hurt the company, and how fragile is the company's position against them?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-35",
-         "label": "To what extent are new entrants (from adjacent markets; standard entr… | 60 | B+ | 4th of 23, provisional",
+         "label": "To what extent are new entrants (from adjacent markets; standard entr… | 60 | B | 4th of 22, provisional",
          "question": "To what extent are new entrants (from adjacent markets; standard entrants; orthogonal or innovative entrants) entering or threatening this market, and how much of a threat is each type?",
          "grade": "B",
          "cqs": []
         },
         {
          "code": "C-36",
-         "label": "To what extent are substitutes or alternatives (other ways for custom… | 35 | F | 22nd of 23, provisional",
+         "label": "To what extent are substitutes or alternatives (other ways for custom… | 35 | F | 21st of 22, provisional",
          "question": "To what extent are substitutes or alternatives (other ways for customers to solve the problems the company's products solve) a threat, and how is that changing?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-37",
-         "label": "What are regulators and political actors doing, does it help or hurt… | 45 | D | 16th of 23, provisional",
+         "label": "What are regulators and political actors doing, does it help or hurt… | 45 | D | 15th of 22, provisional",
          "question": "What are regulators and political actors doing, does it help or hurt the company, and how fragile is that position?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-38",
-         "label": "On whom in the value chain are disruption forces acting (demand, comp… | 38 | F | 21st of 23, provisional",
+         "label": "On whom in the value chain are disruption forces acting (demand, comp… | 38 | F | 20th of 22, provisional",
          "question": "On whom in the value chain are disruption forces acting (demand, competition, regulators and political actors, suppliers, any other actor), how is each acting, and how fragile do they leave the company's position?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-39",
-         "label": "Where relevant or material, how are suppliers behaving: a support to… | 50 | D | 13th of 23, provisional",
+         "label": "Where relevant or material, how are suppliers behaving: a support to… | 50 | D | 12th of 22, provisional",
          "question": "Where relevant or material, how are suppliers behaving: a support to the company, or a source of risk?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-84",
-         "label": "What do historical precedents, rules of thumb and the empirical evide… | 45 | D | 16th of 23, provisional",
+         "label": "What do historical precedents, rules of thumb and the empirical evide… | 45 | D | 15th of 22, provisional",
          "question": "What do historical precedents, rules of thumb and the empirical evidence show about how companies in this sector and industry have typically generated share price, financial and operational outperformance, and underperformance, and to what extent does this company fit those patterns?",
          "grade": "D",
          "cqs": []
@@ -234206,55 +234206,55 @@
       },
       {
        "code": "G5",
-       "label": "Company - Competitive advantage (group judgement) | 41 | F | 20th of 23, provisional",
+       "label": "Company - Competitive advantage (group judgement) | 41 | F | 19th of 22, provisional",
        "question": "Company - Competitive advantage",
        "grade": "F",
        "ras": [
         {
          "code": "C-41",
-         "label": "Which sustainable relative competitive advantages or moats does the c… | 50 | F | 18th of 23, provisional",
+         "label": "Which sustainable relative competitive advantages or moats does the c… | 50 | F | 17th of 22, provisional",
          "question": "Which sustainable relative competitive advantages or moats does the company hold (customer-related; production-related; scale-based; regulatory or political; culture or knowledge), how strong is each, and are they widening or narrowing?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-42",
-         "label": "How large is the company's scale relative to competitors and other ac… | 30 | F | 23rd of 23, provisional",
+         "label": "How large is the company's scale relative to competitors and other ac… | 30 | F | 22nd of 22, provisional",
          "question": "How large is the company's scale relative to competitors and other actors (revenue, headcount and so on), and what does that scale confer?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-43",
-         "label": "How large is the realistic total addressable market relative to the c… | 50 | F | 18th of 23, provisional",
+         "label": "How large is the realistic total addressable market relative to the c… | 50 | F | 17th of 22, provisional",
          "question": "How large is the realistic total addressable market relative to the company, and what rate of growth does it allow for over the mid term?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-44",
-         "label": "How high is the company's surplus customer utility against competing… | 45 | F | 19th of 23, provisional",
+         "label": "How high is the company's surplus customer utility against competing… | 45 | F | 18th of 22, provisional",
          "question": "How high is the company's surplus customer utility against competing or alternative offerings, and is it leading, or at least demonstrably not inferior? (Hard to prove, easier to disprove; the aim is to disprove inferiority at Early-Stage and Deep Dive, for example Sophos, Bytes.)",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-45",
-         "label": "To what extent does the company have, and use, demonstrable pricing p… | 28 | F | 22nd of 23, provisional",
+         "label": "To what extent does the company have, and use, demonstrable pricing p… | 28 | F | 21st of 22, provisional",
          "question": "To what extent does the company have, and use, demonstrable pricing power with minimal erosion of its relative surplus customer utility, shown by evidence of application rather than conjecture?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-46",
-         "label": "To what extent does the company share its scale economies with custom… | 40 | F | 19th of 23, provisional",
+         "label": "To what extent does the company share its scale economies with custom… | 40 | F | 19th of 22, provisional",
          "question": "To what extent does the company share its scale economies with customers, stated or de facto, in its messaging, strategy, culture or values?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-47",
-         "label": "To what extent do gravitational or mechanical forces, rather than her… | 42 | F | 19th of 23, provisional",
+         "label": "To what extent do gravitational or mechanical forces, rather than her… | 42 | F | 18th of 22, provisional",
          "question": "To what extent do gravitational or mechanical forces, rather than heroic company dynamism, improve the company's competitive advantage and its financial outputs against peers with each period that passes?",
          "grade": "F",
          "cqs": []
@@ -234263,83 +234263,83 @@
       },
       {
        "code": "G6",
-       "label": "Company - Economic strength (group judgement) | 42 | F | 19th of 23, provisional",
+       "label": "Company - Economic strength (group judgement) | 42 | F | 18th of 22, provisional",
        "question": "Company - Economic strength",
        "grade": "F",
        "ras": [
         {
          "code": "C-49",
-         "label": "What earnings-per-share growth is the company generating, with what r… | 48 | D | 16th of 23, provisional",
+         "label": "What earnings-per-share growth is the company generating, with what r… | 48 | D | 15th of 22, provisional",
          "question": "What earnings-per-share growth is the company generating, with what revenue growth, and how durable is it?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-50",
-         "label": "How much immediate scope is there to deploy capital or operating spen… | 35 | F | 21st of 23, provisional",
+         "label": "How much immediate scope is there to deploy capital or operating spen… | 35 | F | 20th of 22, provisional",
          "question": "How much immediate scope is there to deploy capital or operating spend at a high return on new invested capital for three to five years, and what does that mean for mid- and long-term potential and the fair multiple?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-51",
-         "label": "How high are the returns on capital: post-tax return on new invested… | 22 | F | 20th of 23, provisional",
+         "label": "How high are the returns on capital: post-tax return on new invested… | 22 | F | 19th of 22, provisional",
          "question": "How high are the returns on capital: post-tax return on new invested capital, on capital employed and on tangible capital?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-52",
-         "label": "How high is the conversion of net income into free cash flow, and how… | 25 | F | 19th of 23, provisional",
+         "label": "How high is the conversion of net income into free cash flow, and how… | 25 | F | 18th of 22, provisional",
          "question": "How high is the conversion of net income into free cash flow, and how do net working capital and similar items behave?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-53",
-         "label": "How high are gross and operating profit margins, and how are they tre… | 50 | F | 18th of 23, provisional",
+         "label": "How high are gross and operating profit margins, and how are they tre… | 50 | F | 17th of 22, provisional",
          "question": "How high are gross and operating profit margins, and how are they trending?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-54",
-         "label": "How clean is the earnings base: how large is the gap between adjusted… | 42 | D | 13th of 23, provisional",
+         "label": "How clean is the earnings base: how large is the gap between adjusted… | 42 | D | 12th of 22, provisional",
          "question": "How clean is the earnings base: how large is the gap between adjusted and reported earnings; do one-offs, capitalised costs or other items flatter it; and does the tax rate or any other non-obvious leakage erode earnings per share?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-75",
-         "label": "How material is the fixed-cost operating leverage: how much does a gi… | 55 | C | 6th of 23, provisional",
+         "label": "How material is the fixed-cost operating leverage: how much does a gi… | 55 | C | 6th of 22, provisional",
          "question": "How material is the fixed-cost operating leverage: how much does a given change in revenue move operating profit, and how wide a range of outcomes does that create?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-76",
-         "label": "How material is the financial leverage or gearing: how much does it a… | 32 | F | 22nd of 23, provisional",
+         "label": "How material is the financial leverage or gearing: how much does it a… | 32 | F | 21st of 22, provisional",
          "question": "How material is the financial leverage or gearing: how much does it amplify earnings per share and risk, and how comfortable is it?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-77",
-         "label": "How much of each major part of the cost base is cuttable or reducible? | 58 | C+ | 6th of 23, provisional",
+         "label": "How much of each major part of the cost base is cuttable or reducible? | 58 | C+ | 6th of 22, provisional",
          "question": "How much of each major part of the cost base is cuttable or reducible?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-78",
-         "label": "Beyond cutting costs, how much plausible scope is there to improve th… | 52 | F | 20th of 23, provisional",
+         "label": "Beyond cutting costs, how much plausible scope is there to improve th… | 52 | F | 19th of 22, provisional",
          "question": "Beyond cutting costs, how much plausible scope is there to improve the financial outputs over the mid term; do peer precedents show it is achievable; would it come from a few big areas or many small ones; and is it congruent with the stated strategy?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-79",
-         "label": "How narrow is the business perimeter (number of countries and busines… | 40 | F | 20th of 23, provisional",
+         "label": "How narrow is the business perimeter (number of countries and busines… | 40 | F | 19th of 22, provisional",
          "question": "How narrow is the business perimeter (number of countries and business lines), how is it changing, and what does that mean for predictability?",
          "grade": "F",
          "cqs": []
@@ -234348,83 +234348,83 @@
       },
       {
        "code": "G7",
-       "label": "Company - Management (group judgement) | 49 | F | 19th of 23, provisional",
+       "label": "Company - Management (group judgement) | 49 | F | 18th of 22, provisional",
        "question": "Company - Management",
        "grade": "F",
        "ras": [
         {
          "code": "C-55",
-         "label": "How big is the company's ambition or vision (a force: growth as a pri… | 58 | C- | 11th of 23, provisional",
+         "label": "How big is the company's ambition or vision (a force: growth as a pri… | 58 | C- | 10th of 22, provisional",
          "question": "How big is the company's ambition or vision (a force: growth as a priority, outcompeting, innovating, adapting, pushing), particularly in relation to peers?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-56",
-         "label": "How great and smart is the strategy, with right and bold strategic pr… | 55 | D | 14th of 23, provisional",
+         "label": "How great and smart is the strategy, with right and bold strategic pr… | 55 | D | 13th of 22, provisional",
          "question": "How great and smart is the strategy, with right and bold strategic priorities (an enabler): widening the moat over the mid term, growth as a priority, and a dynamic strategy that can capitalise on a plausible range of environments?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-57",
-         "label": "How great is the chief executive, judged by actions rather than conje… | 55 | D | 15th of 23, provisional",
+         "label": "How great is the chief executive, judged by actions rather than conje… | 55 | D | 14th of 22, provisional",
          "question": "How great is the chief executive, judged by actions rather than conjecture (an enabler, not an ossifier)?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-57b",
-         "label": "How high a priority is hiring well for the chief executive, and how g… | 55 | D | 12th of 23, provisional",
+         "label": "How high a priority is hiring well for the chief executive, and how g… | 55 | D | 11th of 22, provisional",
          "question": "How high a priority is hiring well for the chief executive, and how great is the leadership team the chief executive has built (an enabler)?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-58",
-         "label": "How well resourced and invested is the whole business (a buffer; an a… | 40 | F | 20th of 23, provisional",
+         "label": "How well resourced and invested is the whole business (a buffer; an a… | 40 | F | 19th of 22, provisional",
          "question": "How well resourced and invested is the whole business (a buffer; an ant colony: built yesterday for resilience)?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-59",
-         "label": "How holistic and congruent is the culture, with alignment across the… | 47 | D | 16th of 23, provisional",
+         "label": "How holistic and congruent is the culture, with alignment across the… | 47 | D | 15th of 22, provisional",
          "question": "How holistic and congruent is the culture, with alignment across the total system (as at Lifco, Avanza or Ryanair)? Such that the goals, strategy, culture, execution, decisions are congruent, holistic and symbiotic?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-60",
-         "label": "How clear, straightforward and helpful is the company's communication… | 60 | C- | 10th of 23, provisional",
+         "label": "How clear, straightforward and helpful is the company's communication… | 60 | C | 9th of 22, provisional",
          "question": "How clear, straightforward and helpful is the company's communication, including on the strategy and the driver transmission mechanism?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-61",
-         "label": "How strong is the company's record of acting, not just talking: a rec… | 45 | F | 18th of 23, provisional",
+         "label": "How strong is the company's record of acting, not just talking: a rec… | 45 | F | 17th of 22, provisional",
          "question": "How strong is the company's record of acting, not just talking: a recent record of huge delivery and action, and a mid-term track record of delivery, not misses or justifications, whatever the environment (outperforming in tougher ones is even better), beyond its records against guidance and estimates?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-62",
-         "label": "To what extent does the company hold outlier standards, driving highe… | 42 | D | 17th of 23, provisional",
+         "label": "To what extent does the company hold outlier standards, driving highe… | 42 | D | 16th of 22, provisional",
          "question": "To what extent does the company hold outlier standards, driving higher, faster and better, with a record of out-executing competitors?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-63",
-         "label": "Explain, with the evidence, the extent to which the company puts shar… | 45 | D | 16th of 23, provisional",
+         "label": "Explain, with the evidence, the extent to which the company puts shar… | 45 | D | 15th of 22, provisional",
          "question": "Explain, with the evidence, the extent to which the company puts shareholders first, ahead of management, and how prudent its governance is (scaffolding put in place even where it was not needed): what does the evidence show, and why?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-64",
-         "label": "To what extent is the company an enlightened capital allocator and a… | 32 | F | 20th of 23, provisional",
+         "label": "To what extent is the company an enlightened capital allocator and a… | 32 | F | 19th of 22, provisional",
          "question": "To what extent is the company an enlightened capital allocator and a dynamic repurchaser of its shares, not just an operator or generator, with a record of allocating capital at a high return on new invested capital?",
          "grade": "F",
          "cqs": []
@@ -234433,27 +234433,27 @@
       },
       {
        "code": "G8",
-       "label": "Sell-side estimates (group judgement) | 46 | F | 18th of 23, provisional",
+       "label": "Sell-side estimates (group judgement) | 46 | F | 17th of 22, provisional",
        "question": "Sell-side estimates",
        "grade": "F",
        "ras": [
         {
          "code": "C-67",
-         "label": "How do the sell-side's forecasts for the next one to three years comp… | 42 | F | 20th of 23, provisional",
+         "label": "How do the sell-side's forecasts for the next one to three years comp… | 42 | F | 19th of 22, provisional",
          "question": "How do the sell-side's forecasts for the next one to three years compare with the last one to five years, for the main financial statement line items in particular and the granular working up to them, and how credible is the gap given the change forces and foundations found above?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-69",
-         "label": "What is the company's record of missing, meeting or beating guidance… | 42 | D | 16th of 23, provisional",
+         "label": "What is the company's record of missing, meeting or beating guidance… | 42 | D | 15th of 22, provisional",
          "question": "What is the company's record of missing, meeting or beating guidance and sell-side estimates over the last one, three and five years, including in comparable environmental conditions?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-74",
-         "label": "To what extent have sell-side estimates been cut deeply and fully acr… | 55 | B | 5th of 23, provisional",
+         "label": "To what extent have sell-side estimates been cut deeply and fully acr… | 55 | B | 5th of 22, provisional",
          "question": "To what extent have sell-side estimates been cut deeply and fully across all analysts, and has company guidance recently been rebased lower, or more aggressively kitchen-sinked or sandbagged?",
          "grade": "B",
          "cqs": []
@@ -234462,48 +234462,48 @@
       },
       {
        "code": "G9",
-       "label": "Guidance (group judgement) | 50 | D | 12th of 23, provisional",
+       "label": "Guidance (group judgement) | 50 | D | 11th of 22, provisional",
        "question": "Guidance",
        "grade": "D",
        "ras": [
         {
          "code": "C-68",
-         "label": "To what extent is company guidance above or below sell-side consensus… | 50 | D | 13th of 23, provisional",
+         "label": "To what extent is company guidance above or below sell-side consensus… | 50 | D | 12th of 22, provisional",
          "question": "To what extent is company guidance above or below sell-side consensus for this financial year and next financial year, and why?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-70",
-         "label": "Beyond meeting or beating, what is the record, nature and behaviour o… | 45 | D | 13th of 23, provisional",
+         "label": "Beyond meeting or beating, what is the record, nature and behaviour o… | 45 | D | 12th of 22, provisional",
          "question": "Beyond meeting or beating, what is the record, nature and behaviour of the company and its chief executive in upgrading guidance?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-71",
-         "label": "How conservative is current guidance for the next one to three years… | 50 | D | 15th of 23, provisional",
+         "label": "How conservative is current guidance for the next one to three years… | 50 | D | 14th of 22, provisional",
          "question": "How conservative is current guidance for the next one to three years against the last one to five years, adjusted for the difference in input change forces versus the past?",
          "grade": "D",
          "cqs": []
         },
         {
          "code": "C-72",
-         "label": "How specific is the guidance: built from stated building blocks, or v… | 62 | C | 9th of 23, provisional",
+         "label": "How specific is the guidance: built from stated building blocks, or v… | 62 | C | 8th of 22, provisional",
          "question": "How specific is the guidance: built from stated building blocks, or vague about how results come about?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-73",
-         "label": "What else is material or uncommon about the company's guidance or inv… | 50 | C- | 10th of 23, provisional",
+         "label": "What else is material or uncommon about the company's guidance or inv… | 50 | C- | 9th of 22, provisional",
          "question": "What else is material or uncommon about the company's guidance or investor relations?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-85",
-         "label": "To what extent is informal/qualitative company commentary above or be… | 50 | F | 17th of 23, provisional",
+         "label": "To what extent is informal/qualitative company commentary above or be… | 50 | F | 16th of 22, provisional",
          "question": "To what extent is informal/qualitative company commentary above or below formal guidance and sell-side consensus for this financial year and next financial year, and why?",
          "grade": "F",
          "cqs": []
@@ -234512,34 +234512,34 @@
       },
       {
        "code": "G10",
-       "label": "Risks (group judgement) | 32 | F | 20th of 23, provisional",
+       "label": "Risks (group judgement) | 32 | F | 19th of 22, provisional",
        "question": "Risks",
        "grade": "F",
        "ras": [
         {
          "code": "C-80",
-         "label": "To what extent has the core growth engine decelerated over the last t… | 52 | C- | 11th of 23, provisional",
+         "label": "To what extent has the core growth engine decelerated over the last t… | 52 | C- | 10th of 22, provisional",
          "question": "To what extent has the core growth engine decelerated over the last twelve months: is the revenue growth rate running below the company's own normal rate, and is the input change force itself slowing?",
          "grade": "C",
          "cqs": []
         },
         {
          "code": "C-81",
-         "label": "What fundamental risks are there that are sudden, high-magnitude and… | 30 | F | 21st of 23, provisional",
+         "label": "What fundamental risks are there that are sudden, high-magnitude and… | 30 | F | 20th of 22, provisional",
          "question": "What fundamental risks are there that are sudden, high-magnitude and low-probability, and how plausible and how large is each?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-82",
-         "label": "What perception- or sentiment-driven risks are there that are sudden… | 28 | F | 21st of 23, provisional",
+         "label": "What perception- or sentiment-driven risks are there that are sudden… | 28 | F | 20th of 22, provisional",
          "question": "What perception- or sentiment-driven risks are there that are sudden and high-magnitude, including events elsewhere in the sector, theme or market that could hit the share price whatever the company's own fundamentals?",
          "grade": "F",
          "cqs": []
         },
         {
          "code": "C-83",
-         "label": "How far could the shares fall to a fair trough multiple? | 25 | F | 20th of 23, provisional",
+         "label": "How far could the shares fall to a fair trough multiple? | 25 | F | 19th of 22, provisional",
          "question": "How far could the shares fall to a fair trough multiple?",
          "grade": "F",
          "cqs": []
@@ -249600,7 +249600,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "A",
+     "grade": "C",
      "anchor": "mr1-technical-momentum-b"
     },
     {
@@ -307264,7 +307264,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "F",
+     "grade": "D",
      "anchor": "mr1-technical-momentum-b"
     },
     {
