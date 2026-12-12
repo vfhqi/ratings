@@ -131,13 +131,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 59 | B | 85th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "B",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 62 | C | 104th of 361",
        "question": "The fair multiple",
@@ -7082,13 +7075,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 47 | D | 234th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 53 | C | 201st of 361",
        "question": "The fair multiple",
@@ -9653,13 +9639,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 59 | B | 85th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "B",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 78 | B | 43rd of 361",
        "question": "The fair multiple",
@@ -10753,13 +10732,6 @@
        "label": "Riskiness and simplicity of forecasts | 56 | C+ | 92nd of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "C",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 63 | B+ | 46th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "B",
        "ras": []
       },
       {
@@ -17526,13 +17498,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 47 | D | 234th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 82 | B | 28th of 361",
        "question": "The fair multiple",
@@ -18873,13 +18838,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 36 | F | 325th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 38 | D | 259th of 361",
        "question": "The fair multiple",
@@ -19973,13 +19931,6 @@
        "label": "Riskiness and simplicity of forecasts | 52 | C | 117th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "C",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 50 | D | 189th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
        "ras": []
       },
       {
@@ -23013,13 +22964,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 51 | D | 187th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 29 | D | 308th of 361",
        "question": "The fair multiple",
@@ -25663,13 +25607,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 54 | C | 135th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 12 | F | 354th of 361",
        "question": "The fair multiple",
@@ -26762,13 +26699,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 42 | D | 190th of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "D",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 47 | D | 234th of 361",
-       "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
       },
@@ -29393,13 +29323,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 64 | B+ | 35th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "B",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 82 | B | 28th of 361",
        "question": "The fair multiple",
@@ -31977,13 +31900,6 @@
        "label": "Riskiness and simplicity of forecasts | 57 | B | 77th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "B",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 50 | D | 189th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
        "ras": []
       },
       {
@@ -34998,13 +34914,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 17 | F | 361st of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 10 | F | 358th of 361",
        "question": "The fair multiple",
@@ -36101,13 +36010,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 42 | F | 286th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 54 | C | 183rd of 361",
        "question": "The fair multiple",
@@ -37200,13 +37102,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 56 | C+ | 92nd of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "C",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 57 | C+ | 103rd of 361",
-       "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
       },
@@ -38563,13 +38458,6 @@
        "label": "Riskiness and simplicity of forecasts | 36 | D | 253rd of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "D",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 31 | F | 342nd of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
        "ras": []
       },
       {
@@ -41079,13 +40967,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 58 | C+ | 90th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 58 | C | 121st of 361",
        "question": "The fair multiple",
@@ -42623,13 +42504,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 44 | F | 268th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 32 | D | 289th of 361",
        "question": "The fair multiple",
@@ -43722,13 +43596,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 57 | B | 77th of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "B",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 63 | B+ | 46th of 361",
-       "question": "Position in the lifecycle",
        "grade": "B",
        "ras": []
       },
@@ -44826,13 +44693,6 @@
        "label": "Riskiness and simplicity of forecasts | 57 | B | 77th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "B",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 68 | A | 16th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "A",
        "ras": []
       },
       {
@@ -50057,13 +49917,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 32 | F | 337th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 53 | C | 201st of 361",
        "question": "The fair multiple",
@@ -51156,13 +51009,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 50 | C | 131st of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "C",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 53 | C- | 148th of 361",
-       "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
       },
@@ -52663,13 +52509,6 @@
        "label": "Riskiness and simplicity of forecasts | 50 | C | 131st of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "C",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 42 | F | 286th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
        "ras": []
       },
       {
@@ -55811,13 +55650,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 38 | F | 313th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 55 | C | 153rd of 361",
        "question": "The fair multiple",
@@ -57104,13 +56936,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 15 | F | 355th of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "F",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 38 | F | 313th of 361",
-       "question": "Position in the lifecycle",
        "grade": "F",
        "ras": []
       },
@@ -59749,13 +59574,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 49 | D | 205th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 78 | B | 43rd of 361",
        "question": "The fair multiple",
@@ -61525,13 +61343,6 @@
        "label": "Riskiness and simplicity of forecasts | 35 | D | 263rd of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "D",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 42 | F | 286th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
        "ras": []
       },
       {
@@ -64175,13 +63986,6 @@
        "label": "Riskiness and simplicity of forecasts | 40 | D | 205th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "D",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 58 | C+ | 90th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
        "ras": []
       },
       {
@@ -68026,13 +67830,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 31 | F | 342nd of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 30 | D | 297th of 361",
        "question": "The fair multiple",
@@ -69126,13 +68923,6 @@
        "label": "Riskiness and simplicity of forecasts | 70 | A | 12th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "A",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 50 | D | 189th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
        "ras": []
       },
       {
@@ -72559,13 +72349,6 @@
        "label": "Riskiness and simplicity of forecasts | 56 | C+ | 92nd of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "C",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 41 | F | 301st of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
        "ras": []
       },
       {
@@ -77119,13 +76902,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 72 | A | 3rd of 361",
-       "question": "Position in the lifecycle",
-       "grade": "A",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 76 | B | 65th of 361",
        "question": "The fair multiple",
@@ -78219,13 +77995,6 @@
        "label": "Riskiness and simplicity of forecasts | 72 | A | 8th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "A",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 55 | C | 123rd of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
        "ras": []
       },
       {
@@ -79553,13 +79322,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 46 | D | 252nd of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 56 | C | 140th of 361",
        "question": "The fair multiple",
@@ -80653,13 +80415,6 @@
        "label": "Riskiness and simplicity of forecasts | 53 | C+ | 115th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "C",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 66 | A | 25th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "A",
        "ras": []
       },
       {
@@ -82148,13 +81903,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 60 | B | 73rd of 361",
-       "question": "Position in the lifecycle",
-       "grade": "B",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 77 | B | 54th of 361",
        "question": "The fair multiple",
@@ -83247,13 +82995,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 56 | C+ | 92nd of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "C",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 54 | C | 135th of 361",
-       "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
       },
@@ -84771,13 +84512,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 31 | F | 342nd of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 40 | D | 251st of 361",
        "question": "The fair multiple",
@@ -85870,13 +85604,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 23 | F | 330th of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "F",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 27 | F | 352nd of 361",
-       "question": "Position in the lifecycle",
        "grade": "F",
        "ras": []
       },
@@ -91683,13 +91410,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 62 | B | 61st of 361",
-       "question": "Position in the lifecycle",
-       "grade": "B",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 75 | B | 83rd of 361",
        "question": "The fair multiple",
@@ -96142,13 +95862,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 47 | D | 234th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 54 | C | 183rd of 361",
        "question": "The fair multiple",
@@ -97241,13 +96954,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 52 | C | 117th of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "C",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 55 | C | 123rd of 361",
-       "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
       },
@@ -98574,13 +98280,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 21 | F | 343rd of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "F",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 24 | F | 355th of 361",
-       "question": "Position in the lifecycle",
        "grade": "F",
        "ras": []
       },
@@ -100328,13 +100027,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 59 | B | 85th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "B",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 77 | B | 54th of 361",
        "question": "The fair multiple",
@@ -101845,13 +101537,6 @@
        "label": "Riskiness and simplicity of forecasts | 45 | C- | 171st of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "C",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 46 | D | 252nd of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
        "ras": []
       },
       {
@@ -104847,13 +104532,6 @@
        "label": "Riskiness and simplicity of forecasts | 45 | C- | 171st of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "C",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 49 | D | 205th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
        "ras": []
       },
       {
@@ -110319,13 +109997,6 @@
        "label": "Riskiness and simplicity of forecasts | 40 | D | 205th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "D",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 33 | F | 331st of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
        "ras": []
       },
       {
@@ -119731,13 +119402,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 54 | C | 135th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 32 | D | 289th of 361",
        "question": "The fair multiple",
@@ -122348,13 +122012,6 @@
        "label": "Riskiness and simplicity of forecasts | 30 | F | 286th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "F",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 66 | A | 25th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "A",
        "ras": []
       },
       {
@@ -124982,13 +124639,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 50 | D | 189th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 36 | D | 269th of 361",
        "question": "The fair multiple",
@@ -126082,13 +125732,6 @@
        "label": "Riskiness and simplicity of forecasts | 28 | F | 305th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "F",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 48 | D | 218th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
        "ras": []
       },
       {
@@ -128027,13 +127670,6 @@
        "label": "Riskiness and simplicity of forecasts | 40 | D | 205th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "D",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 52 | C- | 167th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
        "ras": []
       },
       {
@@ -135513,13 +135149,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 48 | D | 218th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 79 | B | 39th of 361",
        "question": "The fair multiple",
@@ -136616,13 +136245,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 63 | B+ | 46th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "B",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 58 | C | 121st of 361",
        "question": "The fair multiple",
@@ -137716,13 +137338,6 @@
        "label": "Riskiness and simplicity of forecasts | 45 | C- | 171st of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "C",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 51 | D | 187th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
        "ras": []
       },
       {
@@ -140311,13 +139926,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 62 | B | 61st of 361",
-       "question": "Position in the lifecycle",
-       "grade": "B",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 75 | B | 83rd of 361",
        "question": "The fair multiple",
@@ -141831,13 +141439,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 68 | A | 16th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "A",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 60 | C | 112th of 361",
        "question": "The fair multiple",
@@ -142930,13 +142531,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 40 | D | 205th of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "D",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 48 | D | 218th of 361",
-       "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
       },
@@ -147532,13 +147126,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 60 | B | 73rd of 361",
-       "question": "Position in the lifecycle",
-       "grade": "B",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 84 | B | 26th of 361",
        "question": "The fair multiple",
@@ -148972,13 +148559,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 66 | A | 25th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "A",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 62 | C | 104th of 361",
        "question": "The fair multiple",
@@ -150075,13 +149655,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 32 | F | 337th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 30 | D | 297th of 361",
        "question": "The fair multiple",
@@ -151174,13 +150747,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 30 | F | 286th of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "F",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 44 | F | 268th of 361",
-       "question": "Position in the lifecycle",
        "grade": "F",
        "ras": []
       },
@@ -155478,13 +155044,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 24 | F | 320th of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "F",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 44 | F | 268th of 361",
-       "question": "Position in the lifecycle",
        "grade": "F",
        "ras": []
       },
@@ -162298,13 +161857,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 42 | F | 286th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 17 | F | 338th of 361",
        "question": "The fair multiple",
@@ -163397,13 +162949,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 50 | C | 131st of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "C",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 57 | C+ | 103rd of 361",
-       "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
       },
@@ -166997,13 +166542,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 53 | C- | 148th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 56 | C | 140th of 361",
        "question": "The fair multiple",
@@ -169948,13 +169486,6 @@
        "label": "Riskiness and simplicity of forecasts | 50 | C | 131st of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "C",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 44 | F | 268th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
        "ras": []
       },
       {
@@ -173970,13 +173501,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 49 | D | 205th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 51 | C | 225th of 361",
        "question": "The fair multiple",
@@ -176952,13 +176476,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 61 | B+ | 52nd of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "B",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 63 | B+ | 46th of 361",
-       "question": "Position in the lifecycle",
        "grade": "B",
        "ras": []
       },
@@ -180136,13 +179653,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 21 | F | 358th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 14 | F | 344th of 361",
        "question": "The fair multiple",
@@ -181239,13 +180749,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 62 | B | 61st of 361",
-       "question": "Position in the lifecycle",
-       "grade": "B",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 55 | C | 153rd of 361",
        "question": "The fair multiple",
@@ -182339,13 +181842,6 @@
        "label": "Riskiness and simplicity of forecasts | 26 | F | 315th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "F",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 46 | D | 252nd of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
        "ras": []
       },
       {
@@ -184230,13 +183726,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 57 | C+ | 103rd of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 79 | B | 39th of 361",
        "question": "The fair multiple",
@@ -185577,13 +185066,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 28 | F | 347th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 36 | D | 269th of 361",
        "question": "The fair multiple",
@@ -186676,13 +186158,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 24 | F | 320th of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "F",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 26 | F | 354th of 361",
-       "question": "Position in the lifecycle",
        "grade": "F",
        "ras": []
       },
@@ -188983,13 +188458,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 39 | F | 311th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 13 | F | 352nd of 361",
        "question": "The fair multiple",
@@ -190086,13 +189554,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 40 | F | 308th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 80 | B | 33rd of 361",
        "question": "The fair multiple",
@@ -191185,13 +190646,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 56 | C+ | 92nd of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "C",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 58 | C+ | 90th of 361",
-       "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
       },
@@ -194585,13 +194039,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 54 | C | 135th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 66 | C | 95th of 361",
        "question": "The fair multiple",
@@ -197212,13 +196659,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 52 | C- | 167th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 62 | C | 104th of 361",
        "question": "The fair multiple",
@@ -198311,13 +197751,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 37 | D | 249th of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "D",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 46 | D | 252nd of 361",
-       "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
       },
@@ -201374,13 +200807,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 52 | C- | 167th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 86 | B | 21st of 361",
        "question": "The fair multiple",
@@ -204218,13 +203644,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 47 | D | 234th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 90 | A | 11th of 361",
        "question": "The fair multiple",
@@ -206155,13 +205574,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 46 | D | 252nd of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 30 | D | 297th of 361",
        "question": "The fair multiple",
@@ -207255,13 +206667,6 @@
        "label": "Riskiness and simplicity of forecasts | 61 | B+ | 52nd of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "B",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 53 | C- | 148th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
        "ras": []
       },
       {
@@ -210231,13 +209636,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 42 | F | 286th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 55 | C | 153rd of 361",
        "question": "The fair multiple",
@@ -211743,13 +211141,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 69 | A | 10th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "A",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 58 | C | 121st of 361",
        "question": "The fair multiple",
@@ -213087,13 +212478,6 @@
        "label": "Riskiness and simplicity of forecasts | 35 | D | 263rd of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "D",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 32 | F | 337th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
        "ras": []
       },
       {
@@ -217223,13 +216607,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 42 | F | 286th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 28 | D | 311th of 361",
        "question": "The fair multiple",
@@ -220901,13 +220278,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 48 | D | 218th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 54 | C | 183rd of 361",
        "question": "The fair multiple",
@@ -222974,13 +222344,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 63 | B+ | 46th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "B",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 90 | A | 11th of 361",
        "question": "The fair multiple",
@@ -224494,13 +223857,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 41 | F | 301st of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 21 | F | 326th of 361",
        "question": "The fair multiple",
@@ -225594,13 +224950,6 @@
        "label": "Riskiness and simplicity of forecasts | 57 | B | 77th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "B",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 49 | D | 205th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
        "ras": []
       },
       {
@@ -226700,13 +226049,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 58 | C+ | 90th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 32 | D | 289th of 361",
        "question": "The fair multiple",
@@ -227690,13 +227032,6 @@
        "label": "Riskiness and simplicity of forecasts | 24 | F | 320th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "F",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 70 | A | 6th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "A",
        "ras": []
       },
       {
@@ -229185,13 +228520,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 64 | B+ | 35th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "B",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 46 | D | 228th of 361",
        "question": "The fair multiple",
@@ -230285,13 +229613,6 @@
        "label": "Riskiness and simplicity of forecasts | 58 | B | 66th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "B",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 68 | A | 16th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "A",
        "ras": []
       },
       {
@@ -231754,13 +231075,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 42 | D | 190th of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "D",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 47 | D | 234th of 361",
-       "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
       },
@@ -234813,13 +234127,6 @@
        "label": "Riskiness and simplicity of forecasts | 50 | C | 131st of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "C",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 64 | B+ | 35th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "B",
        "ras": []
       },
       {
@@ -239888,13 +239195,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 63 | B+ | 46th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "B",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 54 | C | 183rd of 361",
        "question": "The fair multiple",
@@ -241418,13 +240718,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 61 | B+ | 52nd of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "B",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 59 | B | 85th of 361",
-       "question": "Position in the lifecycle",
        "grade": "B",
        "ras": []
       },
@@ -243165,13 +242458,6 @@
        "label": "Riskiness and simplicity of forecasts | 46 | C- | 161st of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "C",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 74 | A | 1st of 361",
-       "question": "Position in the lifecycle",
-       "grade": "A",
        "ras": []
       },
       {
@@ -245416,13 +244702,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 41 | F | 301st of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 51 | C | 225th of 361",
        "question": "The fair multiple",
@@ -246515,13 +245794,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 55 | C+ | 108th of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "C",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 58 | C+ | 90th of 361",
-       "question": "Position in the lifecycle",
        "grade": "C",
        "ras": []
       },
@@ -247619,13 +246891,6 @@
        "label": "Riskiness and simplicity of forecasts | 28 | F | 305th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "F",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 60 | B | 73rd of 361",
-       "question": "Position in the lifecycle",
-       "grade": "B",
        "ras": []
       },
       {
@@ -249559,13 +248824,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 34 | F | 329th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 11 | F | 357th of 361",
        "question": "The fair multiple",
@@ -251108,13 +250366,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 53 | C- | 148th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 92 | A | 1st of 361",
        "question": "The fair multiple",
@@ -252208,13 +251459,6 @@
        "label": "Riskiness and simplicity of forecasts | 61 | B+ | 52nd of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "B",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 50 | D | 189th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
        "ras": []
       },
       {
@@ -253314,13 +252558,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 52 | C- | 167th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 57 | C | 131st of 361",
        "question": "The fair multiple",
@@ -254414,13 +253651,6 @@
        "label": "Riskiness and simplicity of forecasts | 36 | D | 253rd of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "D",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 57 | C+ | 103rd of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
        "ras": []
       },
       {
@@ -255898,13 +255128,6 @@
        "label": "Riskiness and simplicity of forecasts | 40 | D | 205th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "D",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 63 | B+ | 46th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "B",
        "ras": []
       },
       {
@@ -258896,13 +258119,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 44 | F | 268th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 55 | C | 153rd of 361",
        "question": "The fair multiple",
@@ -259996,13 +259212,6 @@
        "label": "Riskiness and simplicity of forecasts | 42 | D | 190th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "D",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 62 | B | 61st of 361",
-       "question": "Position in the lifecycle",
-       "grade": "B",
        "ras": []
       },
       {
@@ -261102,13 +260311,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 70 | A | 6th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "A",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 76 | B | 65th of 361",
        "question": "The fair multiple",
@@ -262202,13 +261404,6 @@
        "label": "Riskiness and simplicity of forecasts | 40 | D | 205th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "D",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 65 | A | 31st of 361",
-       "question": "Position in the lifecycle",
-       "grade": "A",
        "ras": []
       },
       {
@@ -263308,13 +262503,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 57 | C+ | 103rd of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 54 | C | 183rd of 361",
        "question": "The fair multiple",
@@ -264408,13 +263596,6 @@
        "label": "Riskiness and simplicity of forecasts | 40 | D | 205th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "D",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 44 | F | 268th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
        "ras": []
       },
       {
@@ -266966,13 +266147,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 54 | C | 135th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 34 | D | 280th of 361",
        "question": "The fair multiple",
@@ -269434,13 +268608,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 57 | C+ | 103rd of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 35 | D | 275th of 361",
        "question": "The fair multiple",
@@ -270533,13 +269700,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 34 | F | 277th of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "F",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 38 | F | 313th of 361",
-       "question": "Position in the lifecycle",
        "grade": "F",
        "ras": []
       },
@@ -271817,13 +270977,6 @@
        "label": "Riskiness and simplicity of forecasts | 42 | D | 190th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "D",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 63 | B+ | 46th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "B",
        "ras": []
       },
       {
@@ -273414,13 +272567,6 @@
        "label": "Riskiness and simplicity of forecasts | 42 | D | 190th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "D",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 57 | C+ | 103rd of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
        "ras": []
       },
       {
@@ -276663,13 +275809,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 48 | D | 218th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 90 | A | 11th of 361",
        "question": "The fair multiple",
@@ -278180,13 +277319,6 @@
        "label": "Riskiness and simplicity of forecasts | 63 | B+ | 37th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "B",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 48 | D | 218th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
        "ras": []
       },
       {
@@ -280787,13 +279919,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 28 | F | 347th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 29 | D | 308th of 361",
        "question": "The fair multiple",
@@ -283342,13 +282467,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 72 | A | 3rd of 361",
-       "question": "Position in the lifecycle",
-       "grade": "A",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 62 | C | 104th of 361",
        "question": "The fair multiple",
@@ -284445,13 +283563,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 57 | C+ | 103rd of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 60 | C | 112th of 361",
        "question": "The fair multiple",
@@ -285545,13 +284656,6 @@
        "label": "Riskiness and simplicity of forecasts | 55 | C+ | 108th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "C",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 42 | F | 286th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
        "ras": []
       },
       {
@@ -287941,13 +287045,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 28 | F | 347th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 28 | D | 311th of 361",
        "question": "The fair multiple",
@@ -289041,13 +288138,6 @@
        "label": "Riskiness and simplicity of forecasts | 35 | D | 263rd of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "D",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 63 | B+ | 46th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "B",
        "ras": []
       },
       {
@@ -290147,13 +289237,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 28 | F | 347th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 52 | C | 217th of 361",
        "question": "The fair multiple",
@@ -291246,13 +290329,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 44 | D | 181st of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "D",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 46 | D | 252nd of 361",
-       "question": "Position in the lifecycle",
        "grade": "D",
        "ras": []
       },
@@ -292350,13 +291426,6 @@
        "label": "Riskiness and simplicity of forecasts | 44 | D | 181st of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "D",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 52 | C- | 167th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
        "ras": []
       },
       {
@@ -293896,13 +292965,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 47 | D | 234th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 22 | F | 324th of 361",
        "question": "The fair multiple",
@@ -294999,13 +294061,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 33 | F | 331st of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 44 | D | 236th of 361",
        "question": "The fair multiple",
@@ -296098,13 +295153,6 @@
        "code": "T9",
        "label": "Riskiness and simplicity of forecasts | 16 | F | 354th of 361",
        "question": "Riskiness and simplicity of forecasts",
-       "grade": "F",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 44 | F | 268th of 361",
-       "question": "Position in the lifecycle",
        "grade": "F",
        "ras": []
       },
@@ -298701,13 +297749,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 40 | F | 308th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "F",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 22 | F | 324th of 361",
        "question": "The fair multiple",
@@ -300034,13 +299075,6 @@
        "ras": []
       },
       {
-       "code": "T10",
-       "label": "Position in the lifecycle | 52 | C- | 167th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "C",
-       "ras": []
-      },
-      {
        "code": "T11",
        "label": "The fair multiple | 76 | B | 65th of 361",
        "question": "The fair multiple",
@@ -301134,13 +300168,6 @@
        "label": "Riskiness and simplicity of forecasts | 23 | F | 330th of 361",
        "question": "Riskiness and simplicity of forecasts",
        "grade": "F",
-       "ras": []
-      },
-      {
-       "code": "T10",
-       "label": "Position in the lifecycle | 45 | D | 266th of 361",
-       "question": "Position in the lifecycle",
-       "grade": "D",
        "ras": []
       },
       {

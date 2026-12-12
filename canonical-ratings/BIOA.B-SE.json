@@ -1,7 +1,7 @@
 {
  "ticker": "BIOA.B-SE",
- "generated": "2026-12-12 07:46:11",
- "builder": "build-canonical-ratings.py 1.8",
+ "generated": "2026-12-12 07:54:05",
+ "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
   "rank": "percentile rank = (scores below + half the ties) / population size; the population of an item is every stock holding a score on that item from its registered run (or its published memo)",
@@ -376,45 +376,6 @@
     "C-": 45.0,
     "D": 35.0,
     "F": 2.0
-   }
-  },
-  "M:topic:10": {
-   "score": 55.0,
-   "grade": "C",
-   "letter": "C",
-   "rank": 123,
-   "n": 361,
-   "p": 0.6454,
-   "provisional": false,
-   "no_grade": false,
-   "model": "the Rater (opus)",
-   "scale_version": "the Rater v3.0, 2026-11-03: standing in the Universe of about 1,300 listed European companies (90 = better than about 9 in 10), every item scored after the memo is written, the case first on judgement topics, anchors from the corrected ordering of 75 companies, the question groups' keys (D-SQ-280)",
-   "memo_letter": null,
-   "letter_as_published": null,
-   "note": "set by the Rater; the Investment Analyst's own score was None",
-   "because": null,
-   "fixed_letter": null,
-   "measure": null,
-   "letter_rule": "rank within this item's population of the same scale (A top 10%, B next 15%, C, D and F quarters; B+, B, C+, C, C- sub-grades)",
-   "writer_grade": null,
-   "scale_tag": "rater-v3",
-   "writer_score": null,
-   "reason": "I side with the memo over the computed Bottoming, whose P/E compression is a denominator roll-forward: price, relative strength, targets and narrative are turning up and broadening from royalty to platform. But EPS estimates are still being cut, the shares already sit above the mean target near their high, and reinforcing needs the February cost guide and H1 2027 Eisai prints, so it is mid-move with stall risk, between Greggs and Solid State.",
-   "title": "Position in the lifecycle",
-   "kind": "memo topic",
-   "layer": "the memo",
-   "group": "the twelve topics",
-   "item_mean": 50.9,
-   "item_sd": 11.0,
-   "boundaries": {
-    "A": 65.0,
-    "B+": 63.0,
-    "B": 59.0,
-    "C+": 57.0,
-    "C": 54.0,
-    "C-": 52.0,
-    "D": 45.0,
-    "F": 17.0
    }
   },
   "M:topic:11": {
