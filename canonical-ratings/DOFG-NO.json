@@ -1,6 +1,6 @@
 {
  "ticker": "DOFG-NO",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally the owned fleet is a largely fixed cost base where an extra dollar of dayrate is nearly all profit, with real pricing power in tight segments (high-$200,000s Brazilian pipelay, stepped-up Canadian anchor-handler rates) and moderate floating financial leverage (1.6x, one point on rates about 2% of EPS); but revenue growth now comes through the 8-11% margin chartered-in subsea business, payroll and dry-docking costs inflate with no cost-out programme, and the leverage is to a cyclical rate the company sets only in its scarcest niches. So one strong gear (fixed-cost leverage to rates), with pricing partial and loops absent, sits above the ordinary mix but well short of 75.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

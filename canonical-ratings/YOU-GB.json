@@ -1,6 +1,6 @@
 {
  "ticker": "YOU-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has strong operating leverage (panel and platform near-fixed, 82% gross margin, 60-80% drop-through, one point of revenue worth 5-7% of EPS, proven on the way down in FY24) plus moderate financial leverage (a 10% move in operating profit is about 12.6% before tax) and cost-out scope in Research automation. But pay inflation absorbs growth below about 2.5%, price rises are untested and competitors are discounting, and the reinforcing loops are theory, so it is strong on one gear and weak on pricing, above the ordinary mix but short of 75.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "BEAN-CH",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Two gears are proven: pricing power (2-3% normally, 7.3% in H1 2026 without share loss) and local-currency operating leverage over a largely fixed Swiss cost base (29 centimes of EBIT per extra franc of 2025 sales), plus real loops (design reuse across hyperscaler sites, short device lives feeding replacement); but 88% of production cost is bought in, there is no financial leverage, the franc has been taking the leverage back (H1 EBIT +19% on revenue +20.5%), and forecast EPS grows only about 1.3 times revenue from 2025-29 (median about 2x). Strong on pricing, moderate on gearing.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

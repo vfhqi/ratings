@@ -1,6 +1,6 @@
 {
  "ticker": "GRG-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally high operating leverage (a fixed chain from factory to counter; 1 point of like-for-like is 7-8% of EPS, price drops through at 100%), a named GBP 44m cost-out pipeline, net cash making buybacks the financial lever, and loops (app frequency, B2B volume filling the new hubs); but pricing power is exhausted against supermarkets and the new hub costs currently make factory leverage run negative on falling volume. The forecast EPS/revenue ratio of about 1.7 is below the median's 2, which understates the structure, but gearing that works only once volume stops falling holds it below 75.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

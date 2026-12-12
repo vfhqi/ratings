@@ -1,6 +1,6 @@
 {
  "ticker": "DIGI-RO",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure is strongly geared. Network costs and the mobile agreement are fixed, and the gearing is proven in Spain (EBITDA +49% on revenue +15%; group EBITDA +19% on revenue +10.6% in the first half), with a fill-the-network loop where density lifts margin. In the forecasts 8.5% revenue growth becomes 30% EBIT growth and a swing from loss to profit. It falls short of 75 because the price gear runs backwards (Spanish revenue per customer is falling 10% a year and the pricing power is an unused option), and because the financial leverage (about 2.7-3.2x, with unhedged euro debt) amplifies losses as readily as gains.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "CARE-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has real fixed-cost and density gearing (centres and software fixed, Q3 incremental margin 27% against 10% reported, one point of margin is 13% of EPS, a density loop that wins the next tender) and named cost-out (licence fees, merged centres), and EPS grows about 14% a year on about 6% revenue after 2026, a ratio above the median. But pricing power is weak (tenders price-led, only Nordic indexation), the leverage showed only when costs were held (Q2 incremental margin 10%), UK wages lack pass-through, and financial gearing adds little, so it is somewhat above the ordinary mix but short of 75.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

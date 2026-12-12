@@ -1,6 +1,6 @@
 {
  "ticker": "CKN-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "There is no pricing power in the broking commission (price is the value transacted; only the 4%-of-revenue research arm raises prices), no financial leverage (net cash, with interest income about 14% of pre-tax profit falling with rates and deals), and an asymmetric operating gearing by design: the bonus pool took about 80p of each extra pound in 2026 for 1.4 times profit on revenue, while a 4.5% revenue fall in 2025 cut pre-tax profit 21% as sterling costs kept rising. The flow-information-talent loop is real but shows in market share rather than margin, and forecast EPS falls on near-flat revenue to 2030, so this is leverage that is asymmetric with no pricing power behind it, just below the ordinary mix.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

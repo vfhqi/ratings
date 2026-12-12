@@ -1,6 +1,6 @@
 {
  "ticker": "ADS-DE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally strong operating leverage: contribution after variable costs is about 42% of sales against fixed and contracted costs of 32-33%, so 1% of revenue moves EBIT about 4%, proven both ways (FY2024 EBIT five-fold on +10.5% sales; marketing cut 23% in 2020), plus buybacks adding about 3 points of EPS a year and EUR 300-400m of gross cost-out; EPS 14-16% on 5.5-6% revenue is about 2.5 times, above the Universe's 2 times. Held below 75 because management caps flow-through by reinvesting (realised 2-3 times), pricing power is mix and markdown discipline in a fashion brand rather than structural, and financial gearing adds little; coherent with Economic strength 60 and Financial forecasts 68.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

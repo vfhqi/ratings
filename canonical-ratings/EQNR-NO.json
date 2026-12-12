@@ -1,6 +1,6 @@
 {
  "ticker": "EQNR-NO",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating leverage is very high and proven in both directions (a cost base fixed against price, about 2.4x on EBIT and 2x on EPS in the FY2022-23 and FY2026-28 swings), which by Richard's note scores high in itself; but there is no pricing power (realised gas about 97% of the hub, unhedged), financial leverage adds nothing to EPS, cost-out reaches shareholders at 22 cents in the dollar and is eaten by the krone, and every feedback loop (tax lag, year-late state redemption, pro-cyclical buyback grid, depletion floor on capex) amplifies the coming decline. Extreme gearing to a price the company cannot set sits near Maersk (32) at the 25 level, lifted somewhat by the very low cost position.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

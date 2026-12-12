@@ -1,6 +1,6 @@
 {
  "ticker": "BONEX-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Two gears are proven together: pricing power (no discounts through committee reviews, a 5% rise taken in Europe, 92% gross margin) and operating leverage below the variable one-third agent commission (an incremental adjusted operating margin of 53% on Q3's extra sales, central costs growing slowly), plus a real reinforcing loop of listings, surgeons, evidence and payment. Financial leverage is nil (net cash) and trials, specialists and share-programme charges take back three to four points, so EPS grows about 1.5 times revenue over the forecast years (about 36% against 24%), strong at this growth rate but short of the 90 level.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

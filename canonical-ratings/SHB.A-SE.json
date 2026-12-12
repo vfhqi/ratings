@@ -1,6 +1,6 @@
 {
  "ticker": "SHB.A-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Costs are about 42% of income and largely fixed, so 1% of income moves pre-tax profit about 1.9% in both directions (nine-month 2026 NII -9% against costs -3%), and the unhedged balance sheet adds gearing to the policy rate (100bp about 9% of earnings); but pricing power is lopsided (price-taker on mortgages, eroding deposit power), cost-out is exhausted, no buybacks amplify EPS and the only loop is defensive. Profit growing about twice revenue is the ordinary Universe mix, so the structure sits just above 50.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

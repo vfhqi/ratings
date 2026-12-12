@@ -1,6 +1,6 @@
 {
  "ticker": "CLARI-FR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating gearing is high in structure (rent and most staffing fixed per site, so most of an extra resident's revenue becomes profit, and the H1 pre-IFRS 16 margin rose 0.9 points), and financial leverage multiplies it (1% of FY2027 EBITDA is 23% of EPS), with cost-out scope in the support functions. Two gears are weak: pricing power is absent on public tariffs and arrives a year late elsewhere, and the financial leverage is uncomfortable, with coupons of 6.9-7.9% locked in, so the loop to lower interest is slow and the gearing cuts equally hard on the way down. Strong leverage on one element, short of the 75 level.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

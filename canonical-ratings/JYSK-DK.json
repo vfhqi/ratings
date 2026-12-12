@@ -1,6 +1,6 @@
 {
  "ticker": "JYSK-DK",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Costs are held flat, so 1% of core income becomes about 1.9% of pre-tax profit, and rate-driven income has no cost attached. Deposit pricing power is strong today (about 30% pass-through), and a 5% annual buyback doubles net-profit growth into EPS growth: 3.7% a year becomes 8.8%. Pricing in mortgages and corporate lending is weak (the margin cut, the share given up), there is no scale loop, the gearing works equally in reverse (DKK 700-900m per 100bp) and the buyback leg depends on supervisors. Two gears work, but both rest on the rate, so it sits above the ordinary mix and short of 75.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

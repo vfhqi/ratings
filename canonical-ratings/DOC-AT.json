@@ -1,6 +1,6 @@
 {
  "ticker": "DOC-AT",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has little operating gearing by design: 80% of costs are variable and a third of contracts cost-plus, so each 10% of revenue adds only about 2 points of contribution, financial leverage is nil (net cash), and consensus EPS growth of about 13% on 8% revenue is about 1.6 times, below the Universe's typical two. Pricing power is real and improving as distressed rivals reprice and the hub-lounge-events loop and kitchen utilisation add some lift, but wage pass-through lags (personnel 35.4% of sales, up 1.2 points), so it sits just below the ordinary mix.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

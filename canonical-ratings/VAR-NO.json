@@ -1,6 +1,6 @@
 {
  "ticker": "VAR-NO",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has very high operating gearing to price (about USD 38/boe of cost ahead of EBIT, none of it moving with price, so a 10% price move changes EBIT by 16-21%, and a marginal barrel earns about USD 44/boe), but no pricing power, almost no cost-out scope after the state takes 78% of every saving, financial leverage that subtracts (finance costs and hybrid coupons take about 15% of 2027 EPS) and a valuation loop that reverses if the yield is doubted. Gearing to a price the company cannot set, now running in reverse (revenue -21%, EPS -56% from 2026 to 2028), places it between Maersk's extreme price gearing (32) and BP's high fixed-cost leverage (50), above the Financial forecasts group's 18 because that group scores the falling forecast path, not the structure.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

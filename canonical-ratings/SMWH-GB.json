@@ -1,6 +1,6 @@
 {
  "ticker": "SMWH-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating gearing is structurally high (thin profit residual under a 56% gross margin, so one point of like-for-like sales moves pre-tax profit about 7%) and a tax/minority layer amplifies EPS (consensus FY2028 EPS +23% on pre-tax profit +11.5% and revenue +2.5%), but turnover-linked rent caps drop-through on the way up while minimum guarantees bite on the way down, pricing power needs landlord approval and is being spent on US promotions, and 2.0 times leverage refinances at higher rates. Leverage that is real but asymmetric, with little pricing power behind it, is the 50 level.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

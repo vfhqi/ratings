@@ -1,6 +1,6 @@
 {
  "ticker": "TLV-RO",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "About two thirds of costs are fixed over twelve months, but they are indexed to wages and depreciation is rising about 10% a year, so 1% of operating income moves pre-provision profit only about 1.6%. Pricing power exists only on funding, and financial leverage works backwards as equity outgrows profit; in 2027-28 costs (+7.4%, +4.8%) grow at least as fast as income (+5.6%, +3.7%), so EPS grows more slowly than revenue. The RON 300-400m hiring-freeze reserve is a shock absorber, not upside, and the only large lever (the tax) is the state's to pull.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "ODET-FR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally the usual gears are missing or reversed: 88% of revenue is fuel with pass-through pricing at a 2% margin, so revenue growth carries no profit (2026's +21% revenue comes with lower operating income); pricing power exists only inside UMG and reaches Odet as an equity share after rising artist costs; and financial leverage is inverted (net cash, so lower rates cut income). Two levers do work and keep it above the bottom quartile: cost-out scope of about EUR 57m of operating income (the Industry loss and holding costs) and a reinforcing loop in discounted buy-ins, though that loop builds asset value far more than earnings.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

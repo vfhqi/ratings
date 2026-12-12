@@ -1,6 +1,6 @@
 {
  "ticker": "COLR-BE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": 25,
    "reason": "The structure has no pricing power (prices matched to rivals, a 5% catchment premium at risk), a rigid, law-indexed wage base that makes 0.1 point of gross margin 2.4% of operating profit, so the gearing is to a cost spread Colruyt does not set and in the memo's normal year 2% revenue growth gives flat operating profit; cost-out only fills the hole and the density loop is turning backwards. The one real gear is an unused balance sheet (about EUR 600m of room, 13% of market value), which lifts EPS only through buybacks, so little useful gearing at best, like Maersk's extreme gearing to a price it cannot set.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

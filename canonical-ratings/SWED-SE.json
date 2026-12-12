@@ -1,6 +1,6 @@
 {
  "ticker": "SWED-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure gives real but one-channel gearing: largely fixed costs at about 38% of income make 1% more income worth about 1.6% more operating profit, and 0% transaction-account deposits give pricing power on the deposit side, but there is none on mortgages. The gearing is asymmetric (-SEK 4.3bn for 50bp down against +3.0bn for 50bp up), financial leverage is being run down and the cost-out is only 3.4% of costs. Forecast EPS grows only about 1.3 times income, against the Universe median of about 2, so it sits at the ordinary mix, slightly above it.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

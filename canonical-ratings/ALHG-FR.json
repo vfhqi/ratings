@@ -1,6 +1,6 @@
 {
  "ticker": "ALHG-FR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally the gearing is large: books carry pricing power (fixed French retail price, cover-price rises absorbed paper inflation) and high marginal profit once set-up is paid, travel stores have fixed hours and minimum rents, cost-out is in hand at Prisma, China and Lagardere Live, and about EUR 800m of depreciation, EUR 240m of interest and the JV partners' share make 1% of EBITDA about 4.3% of EPS (the memo's 3% revenue growth becomes 8-10% EPS growth, a ratio of about three, consensus EPS growth at the 89th percentile on sales at the 27th). Held below 75 because pricing in travel retail is shared with landlords who re-take the leverage at each tender, financial leverage of 3.4x is amplifying but not comfortable, and recurring restructuring absorbs part of the cost-out.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

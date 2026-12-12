@@ -1,6 +1,6 @@
 {
  "ticker": "AFX-DE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating gearing is high in structure: a 50.6% gross margin with about half of costs fixed and in euros (revenue -2.4% took adjusted EBITA -32%), plus large cost-out scope, nearly equal to current profit. But pricing power is limited to private-pay refractive packs, incremental margin on growth is only about 35% because equipment carries little, financial leverage is absent and the installed-base loop is slow. The forecast EPS-to-revenue ratio of about 5x comes from cost, not structure-led growth, and gearing has just bitten on the way down. That is strong on two elements but missing pricing and financial leverage, so it sits below the 75 level.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

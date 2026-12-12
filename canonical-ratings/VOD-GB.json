@@ -1,6 +1,6 @@
 {
  "ticker": "VOD-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has material, two-sided operating leverage (largely fixed network costs, about 70% flow-through on service revenue, incremental EBITDAaL margin about 44%), cost-out scope beyond the EUR 1bn net programme, and heavy financial leverage (1% of EBITDAaL is about 4.5% of EPS), but there is no European real pricing power before FY29, the leverage runs in reverse on wholly owned German revenue, rising depreciation absorbs a third of the EBITDAaL gain, and the strongest loop (M-Pesa) leaks to minorities, so revenue growth gives outsized EBITDAaL and no attributable profit growth. Leverage that is asymmetric with no pricing power behind it is the levels' 50; the leaks below the operating line take it a little lower, coherent with the Economic strength (27) and Financial forecasts (35) groups lifted by the genuine gearing at EBITDAaL.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "REY-IT",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure barely amplifies: no pricing power (revenue per head flat while pay rises 3.5%), about 80% of costs flex within a year so two points of growth move the margin only 0.3 to 0.6 point, faster growth is staffed by lower-margin contractors, and net cash means no financial leverage, so profit grows about one for one with revenue and only the buyback (about 1.6% of EPS per €100m) adds; consensus EPS growth of 7.9% against sales growth of 7.3% (32nd and 75th percentiles) confirms the low ratio. The economic-strength group's 75 reflects returns and cash, not gearing; I place it above the 25 level only for the buyback optionality from net cash and the latent fixed-price AI productivity the memo cannot yet evidence.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

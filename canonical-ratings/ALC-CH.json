@@ -1,6 +1,6 @@
 {
  "ticker": "ALC-CH",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "A largely fixed cost base gives 38-45% drop-through in normal years (79% on the way down in 2020), so a point of revenue is about 2% of operating profit, with slow positive installed-base loops and 200-300bp of identified cost scope; but price is absorbed by inflation (and negative in premium lenses), gearing is too low to amplify EPS, and management reinvests about half the leverage, so EPS grows about twice revenue, the ordinary ratio. Above the ordinary mix because the gross leverage and unused cost lever are structural, short of 75 because only one gear works and it is capped by choice; coherent with the groups' 55 and 53.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

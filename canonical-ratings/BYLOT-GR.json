@@ -1,6 +1,6 @@
 {
  "ticker": "BYLOT-GR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": 42,
    "reason": "Operating leverage is modest (incremental BII flow-through about 40-45% with 55-60% of the post-duty cost base variable, so 5% BII growth adds only about 4% to EBITDA), pricing power is only tax pass-through, and the legacy B2B fixed cost base runs in reverse on falling revenue (revenue -6.5%, EBITDA -13.6% in H1 2026) inside a negative renewal-capex loop; what the model has is heavy but uncomfortable financial gearing (EBITDA to EPS 3.6:1 at 4x leverage, so the forecast EPS-to-revenue ratio of about 4x reflects falling interest, not structure) and a large Evoke cost-out pool that is conditional. Below the ordinary 50 because the gears that work are financial and two-way, above 25 because the cost-out scope and gearing are real; coherent with the Financial forecasts group's 25 and Economic strength's 15 being lower, since those also weigh returns and the margin reset.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

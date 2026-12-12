@@ -1,6 +1,6 @@
 {
  "ticker": "TTG-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": 64.0,
    "reason": "Structurally ordinary-plus: materials are 55-60% of revenue and variable, about a third of costs is semi-fixed or fixed, giving a 25-30% blended drop-through (three times the 8% margin) that was proven hard on the way down (88% in 2024) but weak on the way up (FY2022 profit +19% on revenue +30%); there is no real pricing power (pass-through with a lag, price-downs in EMS and Components) and little further cost-out once the 6m GBP programme is eaten by inflation. Falling interest adds mild financial leverage and the tax sheltering is a below-the-line mechanic rather than business-model gearing, so the forecast ratio (EPS growing about four times revenue to FY2028) overstates the structure; it sits between the Economic strength group (37) and the Financial forecasts group (70).",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

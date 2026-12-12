@@ -1,6 +1,6 @@
 {
  "ticker": "EMBLA-DK",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure is geared: a largely fixed clinic cost base (about 50% drop-through on recovered volume), pricing power in bionics (4-6% price/mix, 8% ASP CAGR in mechatronic knees), 1% of revenue moving EPS about 5%, moderate financial leverage (2.1x, interest about 10% of EBIT) with deleveraging and buybacks adding 2-3% a year, and identified cost-out (manufacturing consolidation, Streifeneder, Bracing Simplified); EPS growth of 13-15% on 6% revenue is about 2.3x, above the Universe's typical 2x. It stops short of 75 because pricing power is absent in half the sales (clinics, bracing, German cut shows prices can fall), the gearing has worked against the company for two years, and the clinic-ownership loop can run backward.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "HELN-CH",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Two gears work. Swiss retail took and held 5-7% price rises without losing retention, and the cost-out scope is large (the programme addresses about 60% of the combined cost base, and one point of combined ratio moves EPS about 7%). Volume gearing is absent (revenue about 2%), financial leverage is spent (debt near its ceiling, no buyback), pricing with corporate buyers and in specialty is weak, and loops are modest (claims purchasing, pricing data). EPS growing about five times revenue to 2028 is a one-off step in the cost base, not a self-reinforcing model, so above the ordinary mix but short of 75.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

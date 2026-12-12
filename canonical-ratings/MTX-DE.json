@@ -1,6 +1,6 @@
 {
  "ticker": "MTX-DE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Pricing power is real and proven (catalog prices held in 2020 and through the GTF crisis; EUR 100m of spare-parts price drops 80-90% to EBIT) and spare-parts volume gears hard (2020: revenue -14%, EBIT -55%), but that gear sits on only about 15% of revenue, while growing 8%-margin MRO, falling spare engines and the hedge-rate drift cancel it, so EPS grows about 7% against 8% revenue, well below the Universe's usual two-to-one. Financial leverage is unused and cost-out is EUR 50-80m late in the plan, so one strong gear in an otherwise ordinary, mix-diluted structure sits just above typical, between the Financial forecasts group's 44 and Economic strength's 62.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

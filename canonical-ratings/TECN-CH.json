@@ -1,6 +1,6 @@
 {
  "ticker": "TECN-CH",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally the model has one strong gear, cost-out (net savings of about CHF 26m, worth 2.6 points of margin by FY2028), moderate operating leverage (about 40% drop-through on volume, steeper on the way down at the largest customer's sites), weak pricing power (price +1-1.5%, fixed-price OEM contracts, pass-through at Paramit), no financial leverage (net cash) and mostly balancing loops (working capital, price-cost lag, OEM claw-back). The forecast gearing of about 2.5x EPS to revenue through FY2028 is above the median 2x but is manufactured by the programme and fades to ordinary after, so just above typical; above the Economic strength group's 36 because the cost-out scope is real, in line with the Financial forecasts group.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

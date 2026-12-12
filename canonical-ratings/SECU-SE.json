@@ -1,6 +1,6 @@
 {
  "ticker": "SECU-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally a pass-through model: labour is about 82% of cost and varies with hours, indexation recovers wages without widening margin and efficiency gains pass to the client, the incremental margin is only 10-12% against 7.8%, cost-out (USD 20m) is small against SEK 140bn+ of cost, the financial-leverage tailwind from falling interest is ending and the one feedback loop runs the wrong way in Europe. Forecast EPS grows about 7% against revenue about 4%, under the Universe's typical two times; technology monitoring and an uncommitted buyback lift it slightly above the pure cost-plus 25-level cases (Hilton Food, Maersk 32).",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

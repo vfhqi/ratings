@@ -1,6 +1,6 @@
 {
  "ticker": "CSU-CA",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Pricing power is strong at the unit (20% or more after purchase) but is spent defending a 2% organic total, so it does not accelerate profit. Operating leverage is modest by design because overhead sits in the units, and each new cohort resets the margin. Financial leverage is unused at 0.8 times EBITDA, and AI cost-out is an option, not a forecast. The reinvestment loop and the fixed share count turn 16% revenue growth into about 18% EPS growth, a ratio near 1.1 times against the Universe's typical 2 times. That is ordinary gearing, kept from the 40s only by the latent balance-sheet lever and the quick repair of acquired margins.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

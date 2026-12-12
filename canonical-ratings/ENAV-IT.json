@@ -1,6 +1,6 @@
 {
  "ticker": "ENAV-IT",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Gross operating gearing is high (about 85% of costs fixed, personnel 82% of opex). But regulation points that gearing at costs, not volume: the collar returns 70% of above-band traffic, commercial pricing power is nil, financial leverage is irrelevant to EPS, and cost-out is slow. The within-period loops (indexed revenue against fixed wages) give EBITDA +7.5% a year on revenue +3.5%, but they all reverse at the 2029-30 reset. This is the levels' asymmetric gearing with no pricing power behind it: a little below the ordinary mix, coherent with Economic strength at 58 and Financial forecasts at 52.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "BIOA.B-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure is very geared: royalties carry ~87% margin and milestones ~100% against a largely fixed, discretionary R&D and SG&A base, Iqlik's 30-40% net price premium lifts royalty per patient at no cost, and once royalties pass opex each extra krona is ~70% to net income, so EPS goes 3.5 to 6.4 to 11.0 as revenue grows ~30% a year. Held below 75 because the pricing power is Eisai's not BioArctic's, financial leverage is nil (net cash), FX acts as negative leverage, and management chooses to reinvest upside into R&D, deferring the gearing to 2028.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

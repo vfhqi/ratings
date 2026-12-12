@@ -1,6 +1,6 @@
 {
  "ticker": "ICOS-IT",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has little that turns revenue into outsized profit. Drop-through is 18-21% at stable mix but only about 12% over growth phases, because low-margin filling growth dilutes the margin, plants are run at 45% utilisation by policy, and about five points of personnel cost is temporary labour that flexes with volume. Pricing is pass-through and has never been used to widen the margin, and financial leverage is currency noise rather than debt. The cost-out reservoir of 1-1.5 points is real but untapped, and FY27's absorption gain is a one-off. The consensus EPS-to-sales ratio of about 2x (54th percentile) is median, helped by below-the-line items, so I place it in the low 40s, below the groups' 50/52 because six years of 6.6% revenue growth produced about 1% EPS growth.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

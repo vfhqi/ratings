@@ -1,6 +1,6 @@
 {
  "ticker": "CCEP-US",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Revenue of about 4% becomes operating profit of 6-7% (1.6x) and EPS of about 8% (about 2x, the Universe median ratio), with pricing power proven in level through 2022-25 and comfortable financial leverage plus a buyback adding about 2 points; but concentrate is tied to revenue per case so about a fifth of every price gain goes to The Coca-Cola Company, the gross margin is falling as cost per case outruns price, and the operating leverage is manufactured by a finite cost programme rather than a fixed cost base, so it is moderate gearing with one real gear (price) rather than strong leverage, about Carlsberg's level.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

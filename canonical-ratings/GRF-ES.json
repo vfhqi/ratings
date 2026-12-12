@@ -1,6 +1,6 @@
 {
  "ticker": "GRF-ES",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Two gears are strong: a fixed collection base (400-plus centres on long leases) giving incremental EBITDA margins of 30-50%, and about EUR 1.05bn of D&A, interest and minorities below EBITDA, so 5% revenue growth becomes about 20% EPS growth (four times revenue against a median of two), with EUR 300-400m of gross cost-out mostly landing in 2027-28. Held well below 75 because pricing only covers inflation and sits below peers, the albumin co-product caps volume, the financial gear is stretched (5x lease-inclusive) with interest relief largely cancelled by the 2028 refinancing, and the 2019-23 precedent shows the gearing biting hard in reverse; between the Economic strength (32) and Financial forecasts (67) groups.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

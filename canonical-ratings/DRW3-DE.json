@@ -1,6 +1,6 @@
 {
  "ticker": "DRW3-DE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating leverage is structurally high and proven both ways: a largely fixed euro cost base (EUR 1.4bn of German-heavy personnel, R&D 9.6% of sales), a 46% gross margin and about 30% drop-through, so plus or minus 2% of volume moves EPS about 20% (EBIT tripled in H1 2026 on 7.7% growth with costs +3.6%; 2022 produced a loss). Pricing power is real in Safety and was used in 2023 (7% rises held) but is weak in Medical, financial leverage is absent and the service loop is slow, while wage rounds set by IG Metall erode the gearing on the way up, so two gears work and two do not.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

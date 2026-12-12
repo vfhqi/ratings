@@ -1,6 +1,6 @@
 {
  "ticker": "TRE-ES",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Most cost is bought-in equipment and subcontracted labour (gross margin 8.8%, percentile 9), so the fixed block is overhead of about 4% of revenue: drop-through near the gross margin gives roughly two times operating gearing on volume (2025: revenue +45%, EBIT +61%), and the thin margin makes EPS move 10% per half-point of execution margin in both directions. Pricing is improving with contractor scarcity but capped by concentrated customers, there is no financial leverage (net cash, loan benefit used up), cost-out is unquantified and the feedback loops cut both ways, so an ordinary mix; the large forecast EPS-to-revenue ratio comes from mix and absent one-offs, not structure.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

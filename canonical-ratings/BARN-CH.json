@@ -1,6 +1,6 @@
 {
  "ticker": "BARN-CH",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has two strong gears: operating leverage on volume through a largely fixed network of 58 plants (2 points of volume is about 4-5% of EPS), and very high financial leverage (net finance costs are half of EBIT, so EBIT gears to EPS about 3-4 to 1). Feedback loops through cocoa, working capital, interest and volume are powerful. But they run both ways on a price the company cannot set, pricing power is only pass-through (the Gourmet price lists had to be cut), and cost-out has been downgraded to flat fixed costs. That leaves gearing that is large but asymmetric and uncontrolled, above the ordinary mix but well short of a 75.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

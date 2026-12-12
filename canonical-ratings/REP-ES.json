@@ -1,6 +1,6 @@
 {
  "ticker": "REP-ES",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating gearing is extreme and proven both ways (EBITDA 2.7x on revenue +52% in Q3 2026; EUR 240m EBIT per $1 of indicator), but it is gearing to a price Repsol cannot set: pricing power is nil in fuels and politically capped in retail, financial leverage is near zero, the chemicals cost base is structurally uncompetitive, and over the forecast horizon the gearing works against it (a one-third EPS fall on a 12% revenue decline). The buyback loop (3-4% a year of EPS) and capex cost-out are the only one-way gears, so it sits near Maersk's 32 in the 25 level: extreme gearing without pricing power.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

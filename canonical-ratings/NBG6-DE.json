@@ -1,6 +1,6 @@
 {
  "ticker": "NBG6-DE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has real gearing but it is running backwards: each combined-ratio point is EUR 6.8m before tax (about 5-6% of pre-tax profit) and the expense base is largely fixed, yet pricing is lagged and only matches claims inflation, the pruned property book (premiums -12.6%) spreads fixed costs over less revenue (expense ratio 33.6%), and first-half claims deterioration (EUR 18m) outran the EUR 12.9m of cost savings. Cost-out scope is proven and financial leverage low, and the forecast ratio is high (about 13% earnings growth on flat revenue), but that comes from repair, not from a model that turns revenue growth into outsized profit, so it sits between the 25 and 50 levels.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

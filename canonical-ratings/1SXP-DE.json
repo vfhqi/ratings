@@ -1,6 +1,6 @@
 {
  "ticker": "1SXP-DE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has plant-level drop-through of 45-55 cents per euro but has realised only about 32 cents since FY2022 as each new site adds fixed cost first, with EBIT leverage near nil as depreciation rose to 8.5% of sales; pricing is index pass-through with no real price taken (gross margin down from 36%), financial leverage is negligible, cost-out is small, and the DCS absorption loop is offset by a balancing capacity loop in DDS syringes. EPS grows about 1.5 times revenue, below the median company's twice, and the gearing is asymmetric (downside about 1.5 times upside) with no pricing power behind it, so just below ordinary, coherent with the groups (56, 47).",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

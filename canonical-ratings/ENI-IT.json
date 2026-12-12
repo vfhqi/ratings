@@ -1,6 +1,6 @@
 {
  "ticker": "ENI-IT",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has very high operating leverage to a price Eni cannot set ($9.20/boe opex, $35 breakeven, $1 Brent = 260m EBIT) but no pricing power, and volume-led growth carries proportional cost and D&A so it adds to EPS about one for one; financial leverage is modest (9% pro-forma, 25% all-in). Real gears lift it from the 30s: a mechanical buyback loop that cuts the share count 4-5% a year, 0.5-0.8bn of Versalis cost-out and 1.4bn of capex freed by Plenitude's exit, with PSCs damping the downside, so an ordinary mix rather than a strong one.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

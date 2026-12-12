@@ -1,6 +1,6 @@
 {
  "ticker": "OEM.B-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Pricing is pass-through only with a one-to-two-quarter lag, the contribution margin on organic sales of 25-30% against a 16% EBITA margin gives only moderate operating gearing that the central build spent in 2026 (EBITA 1.5x sales growth against 2.5x in 2021), cost-out is a downside defence and no financial leverage is in use; from 2028 EBITA grows about 1.1x revenue and EPS about 1.1x, below the median company's ratio of about two. The cash-funded deal flywheel and the unused balance sheet are real loops that lift it above the AQ Group and Bravida examples, but the structure today converts growth into proportionate rather than outsized profit, below the Economic strength group's 72, which rewards returns rather than gearing.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

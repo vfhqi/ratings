@@ -1,6 +1,6 @@
 {
  "ticker": "GMAB-DK",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally the gearing is large: a 90%+ gross margin, a largely fixed R&D and selling base and near-100%-margin royalties give a 52% incremental margin in 2028, and 2.4x debt adds financial gearing (a 10% change in operating profit is 13% in pre-tax). But it works in a hump that changes sign three times (against EPS in 2026-27, for it in 2028-29, against again in 2030 as royalties leave), pricing power is limited (contractual royalty rates, US penalties on price rises, Epkinly split with AbbVie), cost control is mostly timing, and the forecast EPS-to-revenue ratio over four years is only about 1.1 times against a Universe median near 2.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

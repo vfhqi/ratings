@@ -1,6 +1,6 @@
 {
  "ticker": "SOBI-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "In structure there is real gearing: a fixed specialist sales network lifted the margin from 35% to 40% as launches arrived, the Beyfortus royalty steps up at close to a 100% margin, and net debt of 1.1x leaves financial leverage unused. But prices are set by the state and are being clawed back, and the leverage runs both ways. Replacement revenue carries supply costs and royalties, while the Doptelet sales being lost fall about 85% to profit, so in 2027-28 EBITDA grows about 5.5% against revenue at 8.5%, and earnings per share grow only about 1.1 times revenue over four years, against about 2 times for the median company. Ordinary-to-slightly-better gearing that is asymmetric for now.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

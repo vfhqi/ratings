@@ -1,6 +1,6 @@
 {
  "ticker": "PLNW-FR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally a largely fixed-cost software model: gross margin 73-74%, incremental EBITDA margin of 55-65% once implementation normalises, proven by +220bp of margin on 10% growth in FY25, with an installed-base cross-sell loop (two-thirds of enterprise customers use one pillar of four). Two gears are missing as drivers: pricing power exists but is deliberately unused (inflation-linked only), and net cash means no financial leverage, so the forecast EPS-to-revenue ratio is only about 1.2x against a Universe median near 2x.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "INSTAL-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": 48.0,
    "reason": "No demonstrated pricing power (margin 8.2% to 5.9% through the inflation, public buyers on lowest price, indexed share undisclosed) and a mostly flexible cost base (about 42% fully and 47% semi-flexible), so the 10-20% incremental margins on Swedish revenue are a utilisation catch-up that fades from 2028 as hiring catches the backlog; cost-out is largely used, the acquisition loop is broken until leverage falls, and floating-rate financial leverage at 3.3x amplifies a downturn (a 17% EBITA shortfall becomes 29% at EPS) more than it helps the upturn, with EPS growing only about 1.4x revenue in our base against a median of about 2x. Placed with Bravida's installer structure, a point higher for the near-term utilisation drop-through, consistent with the Economic strength group's 35.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

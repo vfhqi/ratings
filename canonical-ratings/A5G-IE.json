@@ -1,6 +1,6 @@
 {
  "ticker": "A5G-IE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Two gears work: real pricing power on the liability side (a 20% deposit beta against a 42% Eurozone average, EUR 60bn paying nothing) and a buyback that turns about 6% net income growth into 11% EPS growth in 2027, on top of moderate operating leverage (1% of income is about 2% of pre-tax profit). But there is no cost-out, no revenue loop, the buyback gear slows as surplus capital runs down, and the gearing bites hard in reverse (2025 NII -9%); forecast EPS growth of about 8% against revenue of about 3.5% is a little above the median ratio, so above the ordinary mix and short of 75.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

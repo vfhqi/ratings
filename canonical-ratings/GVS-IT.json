@@ -1,6 +1,6 @@
 {
  "ticker": "GVS-IT",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating leverage is high in structure (71% gross margin on a cleanroom-heavy plant network, ~50% incremental EBITDA margin in 9M 2026, a 1% price move worth 3.5% of EBITDA) and financial leverage adds a mechanical 2-3 points a year to EPS growth as floating-rate debt falls from 2.2x to 1.0x. It is held below 75 because pricing is negative in real terms in the plan (1.5% against 2.5% inflation), most cost-out is already banked, and the forecast EPS-to-revenue ratio of about 2x from 2027 is only the Universe median.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

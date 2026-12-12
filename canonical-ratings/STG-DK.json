@@ -1,6 +1,6 @@
 {
  "ticker": "STG-DK",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally the gearing is real but points the wrong way: about half of costs are fixed (1% of volume moves EBIT 3.5-4%) on revenue that falls about 2% a year with no pricing power (price only matches inflation, a French price rise lost volume), so operating leverage is a built-in headwind of about 5% a year to EBIT that the DKK 350m cost-out exists to offset. What lifts it above the 25 level is sizeable cost-out scope and financial leverage turned into a self-stabilising buyback loop that converts flat net income into about 10% EPS growth from 2028; coherent with the Economic strength (36) and Financial forecasts (37) groups.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

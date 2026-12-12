@@ -1,6 +1,6 @@
 {
  "ticker": "MB-IT",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally a bank's largely fixed cost base gives operating leverage (2026: revenue +8.9%, costs -0.5%, pre-provision profit +15.9%) and Compass and advisory hold pricing, but that gear is mostly used, wealth needs fee concessions with a negative adviser loop, provisions and a higher tax rate absorb drop-through, and financial leverage is nil by policy (full payout, no buyback); forecast EPS grows about one-for-one with 5% revenue against the median company's two-to-one, so slightly below the ordinary mix.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

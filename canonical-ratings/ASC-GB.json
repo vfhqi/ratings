@@ -1,6 +1,6 @@
 {
  "ticker": "ASC-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating leverage is strong in structure (about 27p of each extra £1 of revenue reaches EBITDA against a 7.6% margin, and depreciation plus interest exceed EBITDA, so 10% more EBITDA roughly doubles operating profit) and falling interest adds financial gearing, with the forecast EPS-to-revenue ratio enormous from a near-zero base. But pricing power is weak (the lowest price tier conceded), cost-out is mostly used, two feedback loops run against it, and FY26 showed the gearing absorbed by marketing and cost to serve (+120bp) while it has bitten hard on the way down, so one strong gear rather than several proven together.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

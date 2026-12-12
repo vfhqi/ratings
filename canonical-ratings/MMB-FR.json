@@ -1,6 +1,6 @@
 {
  "ticker": "MMB-FR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Pricing power is proven in Publishing but shared with landlords in Travel Retail, operating leverage is modest (H1 2026 revenue +2.0%, EBIT +3.6%), and the fixed claims above the shareholder (lease and debt interest about €250m, minority dividends about €55m, rents indexed to sales) captured most of the gains: FY2023-FY2025 EBIT rose €121m but net income only about €31m. From here EPS grows only a little faster than EBIT (4-5% against 3.5%, about 1.5x revenue, below the Universe's typical 2x), with little cost-out scope left after China, so the structure gears the downside more than the upside.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

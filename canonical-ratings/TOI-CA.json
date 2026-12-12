@@ -1,6 +1,6 @@
 {
  "ticker": "TOI-CA",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Pricing power is real and held (indexation plus 15-20% second-year increases), and cost-out inside acquired units is proven, but price and wages index together and each year's deals arrive at 10-15% margins, so the group EBITDA margin has sat in a 27-32.5% band for seven years and forecast EPS growth (~15-16%) barely exceeds revenue growth (~14%), a ratio near 1.1 against the Universe median of about 2; financial leverage is unused and vanishing. One strong gear in a structure that converts revenue to profit proportionally, so just below the ordinary mix; the latent balance-sheet lever is an option, not structure, and the groups (70, 67) reward quality and cash more than gearing.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

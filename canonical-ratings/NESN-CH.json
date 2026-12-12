@@ -1,6 +1,6 @@
 {
  "ticker": "NESN-CH",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has little gearing that reaches shareholders: pricing power is cost pass-through with a lag outside pockets (Nespresso, Pro Plan, medical nutrition, EM soluble), truly fixed costs are only 25-30% of sales with an incremental margin of 22-27% that cost inflation absorbs (2%+ RIG adds 10-15bp a year), financial leverage of about 3x does not amplify EPS (no buybacks, 46% of debt refinancing at about 4% against 2.3%), and only about a quarter of the large cost-out reaches the margin. The cost-out scope after 2027 and the advertising-volume and pet-capacity loops keep it above the 25 level; organic growth of 3.6% gives about 5% engine EPS growth (a ratio near 1.4 against the Universe's usual 2), between the Economic strength (48) and Financial forecasts (30) groups.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

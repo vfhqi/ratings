@@ -1,6 +1,6 @@
 {
  "ticker": "CMBT-BE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally the gearing is extreme (almost every cost fixed per ship-day, floating debt at 3.4-4x EBITDA, revenue -23% becomes EPS -60%), but there is no pricing power (realisation at or below index), cost-out is small (20-40 from leaseback refinancing, about 50 only after losses), financial leverage is uncomfortable rather than amplifying, and the fastest feedback loops (tanker friction unwinding, profit-to-orderbook deliveries, lagging ship values) point down; the forecast ratio of EPS to revenue change is strongly adverse. Extreme gearing to a price the company cannot set, like Maersk (32), with a little more fixed-cost and financial gearing; coherent with Economic strength (28) and Financial forecasts (10).",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

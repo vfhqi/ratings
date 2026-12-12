@@ -1,6 +1,6 @@
 {
  "ticker": "AMBEA-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally geared: staff (75%) and rent (10%) are largely fixed per home, incremental margins on occupancy are about 35%, net financial items are a third of EBITA, and in 9M 2026 sales +10% became EBITA +22% and EPS +42%; but 1% of revenue is only about 1.6% of EPS, pricing power is partial (indexation lags a year), mature homes are full so the next leg depends on new homes and Humana, and financial leverage at 3.5x is less comfortable. The forecast EPS growth below revenue growth reflects Humana's dilution rather than the structure, so I place it above the ordinary mix but short of the proven multi-gear 75s.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

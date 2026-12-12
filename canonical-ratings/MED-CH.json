@@ -1,6 +1,6 @@
 {
  "ticker": "MED-CH",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has real gearing: a 60-65% contribution margin and largely committed cost base, a shrinking fixed financing cost (27% of operating profit in FY2027, 15% in FY2030) that amplifies EPS, three to five points of defensive cost-out, and a reinforcing training-TOUCH-plates-distributor loop; the model turns 14% revenue growth into about 35% EPS growth. But it is unproven and asymmetric: incremental EBITDA margins of 15-21.5% because beats are reinvested while shortfalls drop through at 50-60%, plating price flat to down (pricing power only on TOUCH in the US), and a negative loop where the working-capital build abroad absorbs cash and inflates tax. Above the asymmetric 50s on the fixed-cost structure and financial leverage, short of the 75s where two gears are proven.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

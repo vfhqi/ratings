@@ -1,6 +1,6 @@
 {
  "ticker": "BALY-US",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has real operating gearing at property level (Casinos & Resorts flow-through about 55%) and extreme financial gearing (equity about eight times geared to EV), but the gears point the wrong way: fixed charges rise from USD 725m to 884m in FY2027 while EBITDAR barely moves, Chicago's USD 80m rent lands before its earnings, B2C's incremental margin fell from about 50% to 30% under the duty, there is no pricing power at the parent, the cuttable pool is USD 30m to 60m, and the dominant loop is a debt-funded deficit adding USD 40m to 60m of interest a year so that revenue growth gives wider losses through FY2028. The forecast ratio is meaningless (losses throughout); this is close to the 10 level (leverage stretched and running in reverse, no cost-out that matters), held a little above it because the same gearing would amplify a strong Chicago ramp and USD 85m a year of the interest is non-cash accretion.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

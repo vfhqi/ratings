@@ -1,6 +1,6 @@
 {
  "ticker": "HFG-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": 32,
    "reason": "No pricing power (raw material passed through on indices, conversion costs reset annually, the fee set by audit and benchmarking), and the operating leverage from 40-60% of conversion cost being fixed is asymmetric: volume losses hit in the half while efficiency gains are given back at the next reset; the only retained leverage is in new fixed-fee plants (Canada's incremental margin about 8%). A finance charge of about 28% of operating profit gears EPS mostly against the company (neutral FY2027, favourable only from FY2028), cost-out is GBP 8-9m and late, and the loops are balancing, so the forecast EPS-to-revenue ratio of about 1.9 (7.5% EPS against 3.9% revenue a year) is about the median only through trough recovery; a structure with little favourable gearing, coherent with the group's 32.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

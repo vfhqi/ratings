@@ -1,6 +1,6 @@
 {
  "ticker": "VIT.B-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Pricing power is proven but modestly used (about 1.5 points of price, 3-6% above index taken without churn in the past), and the acquisition cash loop is real but geared low at 9.5x EBITA; operating leverage is small unless headcount falls (personnel 48% of sales, about a quarter-point of margin a year on flat headcount), and 2.15x partly floating debt currently works against EPS (Q3 EBITA +16%, EPS +6%). Forecast EPS growth of 12-14% on revenue growth of 6-7% is about the Universe's normal two-times ratio, so this is the ordinary mix with an upside option on attrition.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

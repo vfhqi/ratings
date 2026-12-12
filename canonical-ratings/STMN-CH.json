@@ -1,6 +1,6 @@
 {
  "ticker": "STMN-CH",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally the cost base is about 90% fixed in the short run (a 55-60% decremental margin in 2020) and CHF 110-150m of identifiable cost-out and loss removal plus training and iEXCEL switching loops are real, but price is close to zero net, financial leverage is negative (net cash earning 0.3%) and management reinvests about half of each incremental franc, so the realised incremental margin is about 32% and EPS grows only 1.4 times revenue (10% against 7%), below the Universe median of about 2. Richard's note on fixed costs lifts it above the ordinary 50, but the gearing is asymmetric to the downside and time-limited, so it sits in the low 60s, coherent with Economic strength (66) and Financial forecasts (54).",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

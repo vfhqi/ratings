@@ -1,6 +1,6 @@
 {
  "ticker": "ALIF.B-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally the gearing is weak. Real pricing power is about nil (tenders, 2-3% like-for-like erosion offset by mix). Operating leverage is low: costs are 61-62% variable and about 30% semi-fixed people costs, with incremental margins of 7-16% in 2026. Cost-out is largely done. What remains is a near-fixed amortisation charge, which makes reported EPS grow 1.4-1.9x EBITA (hence consensus EPS growth of 15.4% on 6.5% sales growth), and one reinforcing loop (cash funding high-margin deals), offset by four balancing loops. Adjusted EPS grows only at EBITA's pace, so the model sits between the ordinary mix and little gearing.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

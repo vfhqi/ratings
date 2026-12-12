@@ -1,6 +1,6 @@
 {
  "ticker": "INPST-NL",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has strong operating leverage and a proven density loop: a mature locker earns about 70% contribution before fixed costs, one point of group margin moves EPS by about 22%, and the Eurozone shows the loop (EBITDA +40% on volume +30%); the forecast EPS-to-revenue growth ratio from the FY2026 trough is above three. But pricing power is now capped for the largest customer to 2031 with part of the 12.8% increases returned, wage-driven price rises must fall on smaller merchants or margin, financial leverage (2.5 times, 5-6 times expected under the buyers) is stretched rather than comfortable, and the gearing is currently running backwards (revenue +14%, EBITDA -5%, EPS -60%), so two gears proven, pricing and comfortable financial leverage missing.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

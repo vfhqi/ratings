@@ -1,6 +1,6 @@
 {
  "ticker": "ART-ES",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": 55.0,
    "reason": "Pricing power is proven but scarcity-dependent (direct margin 29.7% to 40.9%, about half of it scarcity price that capacity can take back), operating leverage is real but moderate (about 40% contribution margin, degree of leverage about 2.2x at EBITDA, incremental margin falling from 34-43% to about 21% as overheads, plants and SEG are added ahead of volume), financial leverage adds nothing at 0.5x and cost-out scope is small; the forecast EPS-to-revenue ratio of about 1.4x is below the Universe's typical 2x, so this is the 50-level case of pricing power proven only in a scarcity cycle, placed a little above it for the reinforcing scarcity-to-share loop to FY2027.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

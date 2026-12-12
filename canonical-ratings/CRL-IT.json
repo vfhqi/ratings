@@ -1,6 +1,6 @@
 {
  "ticker": "CRL-IT",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating leverage is the strong, proven gear: R&D and 15 plants largely fixed, about 40% of each extra euro reaching EBITDA on a 23% margin (37% up in 2026, 45% down in 2024), so a point of volume is about 2% of EPS; but pricing only defends (2022 pass-through, reactive 2027 rises), financial leverage is unused, there is no cost-out programme, and the forecast EPS-to-revenue ratio is only about 1.25x with 2027 EBITDA growing slower than revenue as the plant adds fixed cost, so one strong gear and the rest ordinary.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

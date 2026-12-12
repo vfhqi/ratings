@@ -1,6 +1,6 @@
 {
  "ticker": "SCT-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "In structure there is little operating leverage. Pay is largely variable (account managers earn about 18% of gross profit, uncapped), incremental margin is close to the average, and in FY2026 costs (+27.7%) outgrew gross profit (+24.7%). Pricing power is pass-through only, and gross profit per £1 invoiced has fallen two years running, so operating profit tracks gross profit in both directions. It sits above the 25 level for three reasons: real feedback loops (account tenure raises gross profit per customer, and scale raises discounts), some productivity scope from the new systems, and modest new financial leverage (1% of EBITDA moves EPS about 1.1%). Rebate tiers are the only gearing that bites on the way down.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "ITRK-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating leverage is real and proven (laboratories and people mostly fixed in the short run, staff 43% of revenue, a 34% incremental margin in H1 2026 against a 17.5% margin, and the margin up from 15.5% to 18.1% over a decade), and mix from the 10%- to the 25%-margin half adds a little; but pricing power is narrower than management says (price is about a third of like-for-like growth, recovers only half of wage inflation and faces 10-15% audit discounts), cost-out is ending with the restructuring, and financial leverage is unused at about 1.0x. Forecast EPS growth of about 7% on 5% revenue (about 1.4x against the Universe's 2x median) confirms one proven gear rather than several, so moderately above the ordinary mix.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "REL-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Pricing power is proven and rare: price adds 3.5-4 points of the 7% growth, covers all of the 3-3.5% cost inflation and funds roughly the whole margin gain, and it held through 2009 and 2020. Reinforcing loops work in Risk's contributory data network and in STM gatekeeping. The other gears are ordinary: operating leverage is managed rather than mechanical (an incremental margin of about 45%, two-sided only in Exhibitions), cost-out is continuous with no programme left to run, and the buyback adds little net of a rising interest bill, so EPS grows about 1.5 times revenue, below the Universe's twice; strong on two elements with evidence puts it at the 75 level, trimmed because the one-time Legal tier uplift fades from 2028.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

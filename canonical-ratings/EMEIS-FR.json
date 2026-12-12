@@ -1,6 +1,6 @@
 {
  "ticker": "EMEIS-FR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating leverage is strong and proven: rent and property are fixed, more than half of incremental revenue drops through, and H1 pre-IFRS 16 EBITDA rose 44% on 5.9% organic growth. Reinforcing loops are turning (occupancy lifts pricing and cuts agency staff; deleveraging cuts interest). Three things hold it below 75: financial leverage of 3.4 times EV to equity amplifies uncomfortably in both directions, pricing is capped in France, and cost-out is modest (Boost about EUR 8m a year). A half-point adverse wage-price spread erases a point of occupancy.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

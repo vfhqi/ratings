@@ -1,6 +1,6 @@
 {
  "ticker": "SDIP.B-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": 50.0,
    "reason": "Operating gearing is weak for a 60% gross-margin model: about 35 units each staff to a two-month order book, so drop-through is only 20-25% (close to the average margin) and volume adds 0.1-0.2 points a year; pricing is real in product niches but lags in service and project units and adds about nothing to group margin. A roughly fixed finance line (27% falling to 14% of EBITA) and the free-cash-flow-funded acquisition loop amplify EPS, so EPS compounds about 1.4 times revenue (16.3% against 11.5%), below the Universe's typical twice, but the downside decremental is moderate (25-35%); an ordinary mix slightly below typical, coherent with Economic strength at 50.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

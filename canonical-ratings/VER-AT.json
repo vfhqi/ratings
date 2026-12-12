@@ -1,6 +1,6 @@
 {
  "ticker": "VER-AT",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has very high fixed-cost leverage (hydro costs almost entirely fixed; generation -24% in 2025 took Hydro EBITDA down 32%) but it works in one direction until 2030: below about EUR105/MWh each EUR1 is about EUR28m, above it Verbund keeps about 5%. There is no pricing power, cost-out scope is near zero, and the reinforcing loop that dominates is the downside one (hedged drought forcing buybacks at spot). Financial leverage is low but rising into a drag that turns flat EBITDA into EPS down about 4% a year. This is the level's 'asymmetric leverage with no pricing power', lifted from the 25 level only by the real volume leverage that powers 2027.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

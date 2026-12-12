@@ -1,6 +1,6 @@
 {
  "ticker": "BEIJ.B-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally little gearing: incremental margins of about 10-12.5% sit at the average margin, organic drop-through is 15-20% (8.3% organic growth brought a lower underlying margin), price is pass-through of about 2% with a 5-10bp wage squeeze, cost-out is SEK 25-30m, and debt-funded deals add 2.5-3.5% a year to EPS while rising interest takes back 2-3%, so EPS grows about 1.2 times revenue against the Universe's typical 2 times. Above the distributor floor (Bravida, MITIE) because private-label mix has a proven EMEA record (7.4% to 11% margin) and acquisitions feed a density and purchasing loop, but that loop is governed by working capital and the leverage ceiling; coherent with the Economic strength (48) and Financial forecasts (53) groups, held lower because neither describes gearing.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

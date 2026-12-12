@@ -1,6 +1,6 @@
 {
  "ticker": "IDL-FR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has little gearing. Contracts are open-book and indexed with productivity shared, so there is no real pricing power; 41% of staff are temporary and leases are matched to contracts, so fixed site costs are only about 15% and incremental EBIT margins have run at 4-4.7%, close to the average. Two levers lift it off the 25 level: launch-intensity mix as growth slows (EBIT 1.3-1.4x revenue in 2027) and a lease-interest slab that gears EPS about 1.7x to EBIT, though that slab hurt in 2022-2025 and keeps free cash flow near zero. Forecast EPS growth is about 1.5x revenue growth, below the Universe median of about 2x.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

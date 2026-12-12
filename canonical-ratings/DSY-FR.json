@@ -1,6 +1,6 @@
 {
  "ticker": "DSY-FR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Two gears work: real enterprise pricing power (renewals expand contract value 20-22%, price rises of 15-25% on modules) and a mostly fixed cost base behind a 92% software gross margin, with about 55% drop-through (1% of revenue moves operating profit about 1.7%). Against that, the mid-market is discounted, opex is deliberately capped by reinvestment, the cloud mix eats part of the margin, and there is no financial leverage (net cash; ArisGlobal costs EUR 38m of interest income). The forecast EPS-to-revenue ratio is only about 1.2x and the feedback loop is still strategic, so this sits between the ordinary mix and the 75 level.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

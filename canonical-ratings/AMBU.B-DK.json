@@ -1,6 +1,6 @@
 {
  "ticker": "AMBU.B-DK",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Two gears are proven: a largely fixed cost base under a 60% gross margin (profit +21.5% on 12% revenue growth in 2024/25; 1% of revenue moves EPS about 3.5%) and dated cost-out from tariffs and Mexican distribution, plus modest installed-base loops and unused balance-sheet capacity funding buybacks; the forecast EPS-to-revenue ratio is about 2.3 times against a median of about 2. Pricing power is weak (the 2024 legacy price rises lost contracts, gross margin flat at 60% for three years despite mix), so the leverage is volume-dependent and two-sided, which holds it below the 75 level.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

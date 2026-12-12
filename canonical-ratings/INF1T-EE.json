@@ -1,6 +1,6 @@
 {
  "ticker": "INF1T-EE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating leverage is high and proven both ways (first-half revenue flat with EBITDA +31% and operating profit +94%; third-quarter revenue -2% with EBITDA -17%), and extra profit carries little tax until paid out, but pricing power is limited (capped tariffs, price-sensitive ferry passengers, fuel and carbon not passed on), about EUR 1bn of floating-rate debt amplifies cost shocks as much as gains, and 31.6% of ferry upside and about EUR 23m of dividend tax leak away. Forecast EPS growth of about 6-8% on revenue of about 3% is roughly the median ratio, so asymmetric gearing without pricing power sits just above typical, 54.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

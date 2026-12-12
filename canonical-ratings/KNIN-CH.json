@@ -1,6 +1,6 @@
 {
  "ticker": "KNIN-CH",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Personnel are about 70% of a CHF 7.5bn cost base whose costs follow shipment counts at an elasticity of about 0.5 with a lag, so there is real operating gearing, proven both ways (Q3 2026: gross profit +13.3%, EBIT +52.6%; Q1 2024: Sea unit gross profit -28%, EBIT -40%). But that gearing runs to an externally set yield, not to pricing power the company holds; incremental conversion on volume is only 28-54% of new gross profit. Financial leverage is negligible (interest 2-3% of EBIT), cost-out scope is real but gross and partly competed away, and the balancing loops dominate 2027-2028. This is the level's 'pricing power proven only in a scarcity cycle', like Indus Holding's 52 on an external price.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "TEQ-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally there is real operating gearing (variable costs 55-65%, so a 35-40% contribution margin on a 12-14% EBITA margin: a 5% organic swing moves EBITA 13-14%, proven on the way down in 2024 when -3% organic gave EBITA -12%, unproven on the way up) and a genuine reinforcing acquisition-funding loop (cash plus about 100 MSEK of debt buys EBITDA that keeps leverage flat at 1.8-1.9x) plus UK mix of about +0.3 points a year; but pricing only defends the margin with a lag, financial leverage amplifies little (EBITA to PBT about 1.19x), cost-out scope is largely spent and the earn-out write-backs are a masking loop. The forecast EPS-to-revenue ratio of about 1.25x (below the Universe's 2x) understates the volume gearing because forecast organic growth is near zero; placed level with Hexatronic-type real but one-directionally proven gearing, consistent with the groups' 53 and 64.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

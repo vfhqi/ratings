@@ -1,6 +1,6 @@
 {
  "ticker": "PGE-PL",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure works against the equity: no commercial pricing power (every price administered, the household tariff below cost), revenue mostly pass-through, real operating leverage only in lignite where fixed mine and plant costs stay when the fixed capacity revenue stops (coal EBITDA from +PLN 1.85bn to -1.40bn), wages contracted up 5-6% a year with little cost-out by choice, and rising depreciation (+40%) and tripling interest turning flat EBITDA into halving EPS. The one reinforcing loop (asset base lifts debt capacity) feeds the grid, not EPS, before 2030, and the gearing to coal support is gearing to a price PGE cannot set, so it sits between the 25 and 10 levels, coherent with Economic strength (28) and Financial forecasts (15).",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

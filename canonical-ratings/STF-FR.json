@@ -1,6 +1,6 @@
 {
  "ticker": "STF-FR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "A fixed-cost network (25-30% of revenue fixed, 20-25% incremental margin on pure volume) but no offensive pricing power (fuel and inflation passed through at zero margin, no real price rise since 2023), depreciation rising about EUR 11m a year, Italian internalisation turning variable cost into fixed payroll so the gearing is now larger on the downside, a moderate 1.15-1.2x financial amplifier that is also a structural EUR 2-3 EPS drag, and modest, undated cost-out (EUR 20-30m gross). The forecast EPS-to-revenue ratio looks high only because of the trough base and tax normalisation; the realised incremental margin forecast is 7-12%, so leverage that is asymmetric with no pricing power, between the 50 and 25 levels and coherent with the Economic strength (23) and Financial forecasts (37) groups.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

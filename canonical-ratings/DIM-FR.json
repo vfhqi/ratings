@@ -1,6 +1,6 @@
 {
  "ticker": "DIM-FR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Several gears are present: 2-3% annual pricing accepted by locked-in customers, a largely fixed cleanroom cost base (gross margin still six points below its old level until volume fills the plants), financial leverage where depreciation and interest take a third of EBITDA and barely grow, and a razor-and-blade loop from each placed bioreactor; the 2023 collapse showed the gearing bites hard on the way down. The forecast ratio (EPS about 17% on revenue about 10%, under 2 times) is ordinary, and drop-through was only 35% in 2026 with cost-out done, so the operating gear is unproven on the way up and pricing is diluted by package discounts, which holds it below 75.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

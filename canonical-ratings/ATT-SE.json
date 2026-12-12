@@ -1,6 +1,6 @@
 {
  "ticker": "ATT-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating leverage on occupancy in existing homes is real (staff 64% and rent 12% of revenue largely fixed per home, one point of margin is about 13% of EPS, four points of occupancy to target worth about 12% of EPS), but pricing power is only partial (indexed to wages with up to a year's lag, set by buyers who clawed back part of the staffing saving), new-home revenue brings its own rent and staff, cost-out is mostly banked, and financial leverage on debt is small (about 1.5% of EPS from re-gearing). Forward EPS growth of about 10-13% on revenue of about 5% is roughly the median twice, of which about 4 points is buybacks, so the structure is moderate gearing with one strong but buyer-capped element: a little above typical.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

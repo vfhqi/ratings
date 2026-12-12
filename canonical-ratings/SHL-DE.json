@@ -1,6 +1,6 @@
 {
  "ticker": "SHL-DE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating gearing is moderate and dependable (22-25% drop-through on a 15-16% margin, so 1% of revenue is about 1.5% of EBIT), pricing power in the oligopoly is real but slow (1-2% a year, lagging cost shocks by 3-18 months), the violent gearing of the past leaves with Diagnostics, and the financial lever turns from a drag of EUR 0.08 in FY27 (the Varian refinancing) to a help from FY29 via lower interest and buybacks, with installed-base loops working slowly. That is the ordinary mix the 50 level describes, nudged up by the balance-sheet torque and the defended Western pricing; consistent with the groups' Economic strength 46 and Financial forecasts 46 only in that none of the gears is yet strong.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

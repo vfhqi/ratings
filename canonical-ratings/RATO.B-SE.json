@@ -1,6 +1,6 @@
 {
  "ticker": "RATO.B-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Pricing power is real only in the indexed or specified-in niches (Presis, HL Display, Diab, LEDiL) and absent in the service third; the 2026 conversion (sales +3%, EBITA +19%, EPS +70%) was a margin recovery plus one-off falls in finance cost and tax, and from a 14% margin the model gives ordinary drop-through (sales +5%, EBITA +6-7%, EPS +7-8%, a ratio near 1.5 against the Universe's typical 2). Financial leverage is unused (1.0x falling towards 0.4x) and the HL Display add-on loop works on one platform only, so the structure is moderate gearing with no strong gear, just under the typical company.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

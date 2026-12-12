@@ -1,6 +1,6 @@
 {
  "ticker": "MTEC-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Cost of sales is about 70% of revenue and variable people cost, and pricing power is absent (gross margin down 1.6 to 2.2 points a year as wage inflation outruns rate cards), so the only working gear is overheads: a 17% to 19% incremental EBITDA margin against 10% average, and forecast EPS growth about 1.7 times revenue growth, below the Universe median of about 2. Financial leverage is nil by choice and the reference loop (£19m then £40m awards) is modest, while the bench makes the gearing bite harder on the way down: asymmetric leverage without pricing power, below the 50 level.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "SENS-CH",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Two gears are proven: a high fixed cost base in one Stafa cleanroom (gross margin swung 46.6% to 61.9% on utilisation, 52% drop-through in the 2025 recovery, 1% of revenue is about 4% of EPS) and pricing power from a sub-1% cost share, with design-in and competitor-exit loops; but there is no financial leverage, and policy R&D at 16-18% of sales, module mix and the cleanroom absorb the gearing on the way up (consensus 2027 incremental margin 23%, EPS growth only about 1.1 times revenue) while it bites in full on the way down. Structure above typical, held below 75 because the leverage is largely reinvested.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

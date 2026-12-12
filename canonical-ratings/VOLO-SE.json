@@ -1,6 +1,6 @@
 {
  "ticker": "VOLO-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally there is no real pricing power (price adds about 1% a year and nothing to margin), operating leverage is real but asymmetric (EBITA fell about 40% on sales down 4%; the 2027 lift comes from fixed-cost removal, volume leverage of 30-35% incremental margins at S:t Eriks only from 2028, Ettiketto little), and financial leverage is the decisive amplifier (EPS elasticity to EBITA about 2.1x falling to 1.4x) but it is stretched rather than comfortable, with a deleveraging-and-bolt-on loop about to flip. Revenue growth of 4-5% becomes EPS growth of 29-50% from the trough (about five times revenue against the median twice), so the gearing is above ordinary, but held near the middle by no pricing, a stretched balance sheet and the Economic strength group's 22; the Financial forecasts group's 60 is closer.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

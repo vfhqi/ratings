@@ -1,6 +1,6 @@
 {
  "ticker": "EVK-DE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating leverage is high in both directions: personnel costs of EUR 3.35bn and depreciation of about EUR 1bn are fixed against EUR 14bn of sales, Q2 2026 turned 14% organic growth into +24% EBITDA, and revenue changes move EBITDA two to three times as much. Cost-out scope is the largest in the sector, though only about half of it has historically reached the bottom line. Pricing power holds only in the oligopoly products, financial leverage is moderate, and RAG-Stiftung's dividend needs cap capex, a negative loop. Strong fixed-cost and cost-out gears with only partial pricing power put it in the mid-60s.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "SRT3-DE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Two gears are proven in both directions: a largely fixed plant base giving about 40% incremental EBITDA margin (42% in the nine months) and a 57% decremental margin in 2023, plus fixed depreciation and interest of about 35% of EBITDA that make EPS move about 1.5 times EBITDA; pricing of 3-7% on validated consumables is real but nets only 2.5 points, and the installed base of validated processes is a reinforcing loop. Held off 75 because financial leverage is uncomfortable rather than helpful (3.3x, non-callable bonds so deleveraging saves little before 2029), the 28% minority share leaks the gain, cost-out is only EUR 20-40m, and the forecast EPS-to-revenue ratio of about 1.8x is just under the Universe median; between the groups' 42 and 64, weighted to the structure.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

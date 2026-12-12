@@ -1,6 +1,6 @@
 {
  "ticker": "ASML-NL",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Three gears are proven: pricing power (EUV ASPs about +5% a year with no hardware discounts through two downturns, 3800F priced 20-30% higher for 13% more throughput, Korean parts +10% accepted), fixed operating expenses with a 57-61% drop-through, and reinforcing loops (installed-base service, near-100%-margin upgrades, prepayments funding capacity and buybacks), lifting EBIT margin from 34.6% to about 47% by FY2028. The forecast EPS-to-revenue ratio is only about 1.4x on FY2026-30 because the margin is already high and FY2029 pauses, there is no financial leverage, cost-out is small and the gearing is asymmetric (65-75% decremental margin in a fall), so it is held below the 90 level, which needs financial leverage too; level with the strongest scored model (Helios Towers 80).",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

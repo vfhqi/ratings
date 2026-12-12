@@ -1,6 +1,6 @@
 {
  "ticker": "KINV-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The holdings have real operating leverage (combined EBITDA margin +6 points, Perk's gross margin 40% to over 70%), but the structure Kinnevik's shareholders own has little useful gearing: value leaks through investee dilution, cash burn and liquidation preferences and multiple fade, so Q3 conversion of portfolio growth into NAV was close to nil; there is no financial leverage, the cost-out is done and the cost base is only 0.7% of NAV, and the only strong gearing is to peer multiples and the dollar, prices it cannot set. Fading burn as the last fifth of the book reaches breakeven is the one mechanical improvement, which lifts it slightly off the 25 level.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

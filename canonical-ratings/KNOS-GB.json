@@ -1,6 +1,6 @@
 {
  "ticker": "KNOS-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally the model has little gearing on the way up: no pricing power in services, only about 16% of costs fixed within a year, no financial leverage, and a staffing rule that staffs growth above 20% with contractors at a quarter to two-thirds of employee margin, so incremental PBT margins were 2% and 13%; the forecast EPS-to-revenue growth ratio (about 14% on about 8%, roughly 1.7x) is below the Universe's median 2x, while the downside bites (a 4% revenue fall cut PBT 15%). Strong cost-out scope (contractors releasable in weeks, the 2025 restructuring) and Products' revenue outgrowing its own largely fixed cost base lift it above the 25 level, but this is below the ordinary mix, and below the Economic strength group's 70, which rests on returns and cash rather than gearing.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

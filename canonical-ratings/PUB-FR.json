@@ -1,6 +1,6 @@
 {
  "ticker": "PUB-FR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating leverage is low by design (a 1-point revenue beat gives only about a 1% profit uplift because excess is reinvested, staff costs 65.6% of net revenue), financial leverage is low and pricing power is selective, so EPS grows about 1.1 times revenue over 2026-30 (about 6.5% against 5.8%) against a Universe median of about 2, and EPS lagged revenue in 2024-25. Real cost control (automation, offshore centres) and a data-accounts-cash flywheel lift it above the pass-through cases at 25-30.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

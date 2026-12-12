@@ -1,6 +1,6 @@
 {
  "ticker": "APOTEA-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating leverage is strong and proven in both directions: depreciation of about SEK 210m is now fixed, capacity of 150,000 orders a day is 60% used, and the incremental EBIT margin of 15-25% against a 5% reported margin turned 12.5% revenue growth into 23% EBIT growth in Q3, with a reinforcing scale-price-volume loop and supplier fees growing with traffic. But pricing power is nil to negative (the model is to be cheapest, Rx mix takes 0.3-0.4 points of gross margin a year), there is no financial leverage, and the forecast EPS growth of about twice revenue is only the median ratio, so it sits between the 50 and 75 levels.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

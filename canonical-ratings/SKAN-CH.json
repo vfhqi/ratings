@@ -1,6 +1,6 @@
 {
  "ticker": "SKAN-CH",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Only materials (about a quarter of sales) flex within a year, so roughly 70% of costs are fixed and the leverage is proven both ways (the 2025 downturn cost 66% of lost sales at EBITDA; H1 2026 kept 48% of extra sales), with an installed-base annuity as a reinforcing loop and aftermarket prices rising 2-4% a year; forecast EPS grows about 1.6 to 2 times revenue in the outer years. It is held below 75 because there is no pricing power in equipment, financial leverage is negligible, there is no cost-out programme and the turnkey loop works against it; I sit well above the Economic strength (40) and Financial forecasts (52) groups because they grade the profile, not the gearing of the structure.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

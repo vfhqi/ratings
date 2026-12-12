@@ -1,6 +1,6 @@
 {
  "ticker": "ENX-FR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Costs are largely fixed and covered 1.65x by non-volume revenue, so trading revenue drops through at about 90% and the gearing is proven both ways (2023-25 revenue +24%, EBITDA +32%; Q3 2026 revenue +25%, costs +13.5%, EBITDA +32%), with firm pricing in trading (0.50-0.52bp held) and data and a liquidity-plus-collateral loop. One gear is weak (settlement pricing falling), financial leverage is unused though available, and with the margin near a 65% ceiling the forecast EPS-to-revenue ratio is only about 1.4x against a 2x median; strong fixed-cost leverage plus pricing on most lines sits just below the 75 level.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

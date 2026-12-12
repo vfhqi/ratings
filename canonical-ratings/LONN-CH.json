@@ -1,6 +1,6 @@
 {
  "ticker": "LONN-CH",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Two gears are proven: a largely fixed, utilisation-driven cost base (H1 2026 16% CER growth gave 27% core EBITDA growth; 2 points of volume moves EPS 3.4%) and improving contracted pricing (value-based terms, market-rate reviews, Vacaville from CHF 5.5m to 9.7m per kL), with credible cost-out (SG&A to 13-14%, 20% more batches from existing assets) and lock-in loops from integrated contracts; financial leverage is modest and not a driver, Swiss labour caps the margin, and the same gearing bit hard in 2023, so the forecast EPS-to-revenue ratio of about 1.6 understates the structure but the top level is not reached.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "SREN-CH",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure is highly geared but to a price Swiss Re cannot set: pricing power is negative, operating leverage that lifted EPS by half in 2023-25 is now in reverse (new-business margin falling three times as fast as revenue, each combined-ratio point about 3% of EPS), and the investment portfolio at about four times equity gives financial leverage to yield; against that, USD 500m of cost-out and buybacks are real controllable levers and the reserve-release loop steadies earnings, while the harmful loop (buyers retaining more, volume shrinking, cost ratio rising) works the other way. Forecast EPS is flat on slowly recovering revenue, so this is extreme gearing without pricing power, lifted above the 25 level by the cost-out and capital-return levers.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

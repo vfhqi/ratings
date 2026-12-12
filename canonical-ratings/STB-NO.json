@@ -1,6 +1,6 @@
 {
  "ticker": "STB-NO",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Pricing power is two-sided (strong in non-life, with rate rises up to 40% and share still rising; negative in pensions, where the fee margin falls every year), the 2026 operating leverage came from the claims line rather than scale, and a quarter of group profit (the NOK 1.8bn financial result) does not grow, so 7-8% income growth becomes about 10% operating profit, 7% group profit and 9% EPS. Three real loops (members to retail, the life/non-life capital discount, run-off capital funding buybacks) and buyback gearing lift it a little above the ordinary mix, but savings-arm operating leverage is not yet shown.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

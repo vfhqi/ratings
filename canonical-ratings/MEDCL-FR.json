@@ -1,6 +1,6 @@
 {
  "ticker": "MEDCL-FR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally the gearing is exceptional: royalties carry about 100% gross margin on a near-fixed cost base (EUR 48m to 56m), so the model drops 89% of each extra euro to EBITDA from FY2027 to FY2031, the royalty tiers act as a contracted price that rises with volume, and loops reinforce (Uzedy prescribers feed Weltruza, each approval improves the next deal), with EUR 10-15m of cost-out scope. It stays below the 75s because none of it is proven (drop-through was about nil from FY2022 to FY2026 as costs rose with revenue), the tiers have never shown in a reported rate, MedinCell sets no prices and financial leverage is small, and balancing loops (cost growth, Medicaid rebates, the EIB revenue share) are already in the numbers.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

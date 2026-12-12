@@ -1,6 +1,6 @@
 {
  "ticker": "OPTIMA-GR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally the gears are mostly spent or reversing: with costs at 21% of income the fixed block is small, so the 85% drop-through of 2026 cannot recur and staff costs rise 23%; pricing power on loans is modest (about 50 basis points for speed) and spreads are narrowing, while deposits are bought at a premium; financial leverage (assets about ten times equity) amplifies earnings but falls as equity builds and gears the bank to rate cuts (an 18% earnings fall in Eurobank Equities' case). Forecast EPS grows a little slower than income (18%, 11%, 10%, 8% against 20%, 13%, 11%, 9%), against about twice in the median company, so it sits below the 50 level's moderate mix but above a pure pass-through model.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "VPK-NL",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally geared: costs are largely fixed so occupancy and renewal price drop almost wholly to profit, 60-72% of revenue is inflation-indexed, financial leverage roughly doubles EBITDA growth into EPS growth (consensus EPS growth 16.8% on 4.6% sales next year), and the sell-at-6-12x, build-at-5-7x, buy-back-at-8x loop adds value per share. Held below the 80s because tanks are already 91% full so the volume lever has little left, pricing power is conditional on occupancy above about 80%, cost-out is largely done, leverage sits at the top of its range and bites both ways, and the network effect is weak.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

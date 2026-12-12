@@ -1,6 +1,6 @@
 {
  "ticker": "BBVA-ES",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has one real gear and several ordinary ones: free deposits give pricing power that is a call on rates (asymmetric, not price rises taken at will), a customer-primacy loop feeds deposits and lending, and bank balance-sheet leverage is inherent but held at a 12% capital target that caps buybacks; operating leverage is modest because costs sit in the same inflating currencies as revenue (nine-month costs +17.4% against revenue +18.2%), and the cost-out to 35% is an unproven option. Forecast EPS grows about 1.6 times revenue (9.2% against about 5.6% a year), below the Universe median of about two, with the excess coming from buybacks, so this is the ordinary mix.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

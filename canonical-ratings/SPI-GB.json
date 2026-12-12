@@ -1,6 +1,6 @@
 {
  "ticker": "SPI-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure is heavily geared: 50-60% of costs fixed with a drop-through of 40-50% on new revenue, fixed charges below EBITDA (depreciation, lease and bank interest) of about 14.5% of revenue against a 16-18% EBITDA margin, and proven cost-out of about GBP 30m a year, so 2027 revenue growth of 4.3% doubles EPS and the four-year EPS growth is over three times revenue growth; but pricing power is held only on the self-pay fifth (limited with insurers, absent with the NHS), wages outrun price, feedback loops are small, and the financial leverage is uncomfortable, as the first half of 2026 showed (revenue -0.5%, pre-tax profit to a loss). Two strong gears with pricing missing and the gearing cutting both ways places it above the ordinary mix but below the proven multi-gear 75s.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

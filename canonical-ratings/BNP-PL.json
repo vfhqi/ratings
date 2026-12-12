@@ -1,6 +1,6 @@
 {
  "ticker": "BNP-PL",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has real operating gearing (1% of revenue is about 2.2% of pre-tax profit on a largely fixed bank cost base), plus an unusual tax gearing: PLN 765-930m of fixed non-deductible levies mean 6.9% revenue growth becomes 15% pre-tax and 26% EPS growth in 2027. But pricing power is weak in loans and borrowed from sector liquidity in deposits, cost-out is small (400 jobs, offset by tech inflation), loops are modest, the gearing fades after 2028 as credit costs normalise, and it bites in reverse on rate cuts. This is asymmetric leverage without pricing power, a little above the ordinary mix.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

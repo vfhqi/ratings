@@ -1,6 +1,6 @@
 {
  "ticker": "SINCH-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Two gears are proven: operating leverage on gross profit (organic opex growing about 1%, so 60-80% of incremental gross profit reaches EBITDA and 5% gross profit growth gives about 9% EBITDA growth) and per-share amplification from buybacks retiring about 6% of shares a year, with voice and IT cost-out still to come, so EPS grows about 2.5-3 times revenue; but pricing power is weak to negative (fees passed through at zero margin, 3-4% annual price erosion) and the gearing is asymmetric, a point of gross margin lost costing about 10% of EPS. Strong on two elements with the pricing gear missing and a negative loop that has bitten every two or three years places it in the mid-60s rather than the 75 band.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

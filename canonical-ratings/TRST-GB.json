@@ -1,6 +1,6 @@
 {
  "ticker": "TRST-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Three gears are proven together: an 83% gross margin on a largely fixed people cost base with 29-33% incremental EBITDA margins demonstrated over three years and G&A and technology falling as shares of revenue; real pricing power in the enterprise book (ACV +13% cc, repackaging +10-15%, escalators to 5%, 111% enterprise NDR); and two reinforcing loops (reviews to traffic to merchant claims to widgets, plus AI citation), so consensus EPS grows about 2.7 times revenue. Held off 90 by the absence of financial leverage (net cash, only buybacks adding c.2%), pricing limits in the SMB tail and the still-unproven step from 30% to 40% incremental margins.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

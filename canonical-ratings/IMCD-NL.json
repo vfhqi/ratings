@@ -1,6 +1,6 @@
 {
  "ticker": "IMCD-NL",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": 28,
    "reason": "Operating leverage is real and proven both ways (EBITA moves about 2.3x gross profit, with volume dropping through at 75-80% because 22% of costs are outsourced logistics and variable pay), but pricing is a pass-through spread that reverses rather than real price, financial leverage at 2.8x amplifies little and constrains deals, cost-out is small and spent, and the reinforcing loops (outsourcing, a cheap deal market) arrive only from 2028; the forecast EPS-to-revenue ratio of about 1.2x is below the Universe's 2x, partly because acquisitions and inflation dilute revenue, so I place it in the ordinary-plus band near Arteche and Hexatronic.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

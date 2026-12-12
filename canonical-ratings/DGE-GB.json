@@ -1,6 +1,6 @@
 {
  "ticker": "DGE-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally the operating gearing is ordinary (about 43.5c contribution per sales dollar against a 29% margin, so one point of sales moves profit about 1.5%, more on the way down) and pricing power is negative in North America and only latent elsewhere, while cost-out scope is large (overheads from 14.6% towards 11.8% of sales) and financial leverage works for EPS as net debt falls from $20bn to $14bn. EPS growing 5-6% on 1-2% organic sales is mostly finite cost and interest removal with a negative commercial loop, so it sits just above the typical mix, coherent with Economic strength 45 and Financial forecasts 35 lifted by the cost-out lever.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

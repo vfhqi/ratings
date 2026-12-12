@@ -1,6 +1,6 @@
 {
  "ticker": "VITR-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has real gears that are mostly neutralised at the growth the business can deliver. About 55-60% of costs are fixed, with a roughly 52% incremental margin (65% in Consumables), but SEK 60-70m of annual inflation absorbs it below about 4% organic growth. Net group price is about zero (core +1.5-2%, Genetics -2-3%) and the first buyer pushback is visible. Financial leverage is low and falling, and the installed-base pull-through loop is real but unproven. EPS outgrows revenue about two to one through buybacks, interest and PPA rather than operating leverage, which is the ordinary mix, a touch above it on fixed-cost structure and consistent with the groups' 47.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

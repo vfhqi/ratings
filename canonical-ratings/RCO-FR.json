@@ -1,6 +1,6 @@
 {
  "ticker": "RCO-FR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4183,7 +4183,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally the operating gearing is high (gross margin about 66%, structure costs about 28% of sales largely fixed, 46-66 cents of each extra euro to COP) and cost-out scope is real (overheads down 4 points by FY29), but pricing power is absent in the volume tiers (price-mix negative), realised drop-through has been only 30-50% because A&P and price absorb it, and financial leverage amplifies (financing about 27% of COP) from an uncomfortable 3x. Forecast EPS growth of about 2.3 times revenue is near the Universe median, so the strong fixed-cost gear without pricing behind it puts this just above the ordinary mix, above the groups' 27 and 38 which weigh returns rather than structure.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "CHEMM-DK",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Three gears are proven: pricing power (a 5-10% general rise in 2024 without volume loss, the NC-203 premium, +39% price and mix on legacy counters), an almost fixed kroner cost base with 84-89% drop-through on extra revenue, and a reinforcing placement-service-consumables-revalidation loop; it bites both ways (an 11% revenue cut became a 22-34% EPS cut in 2026). Held off 90 because there is no financial leverage (net cash, buybacks retire only about 2%), the leverage currently runs through the lumpy instrument line, and the price step on the captive base may be one-off; the forecast EPS-to-revenue ratio of about 1.4 understates the structure.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

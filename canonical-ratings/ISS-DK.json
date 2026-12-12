@@ -1,6 +1,6 @@
 {
  "ticker": "ISS-DK",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally, labour is two-thirds of cost and largely variable, and pricing is indexation that keeps profit in DKK whole rather than real price power (where clients refuse, ISS cuts scope). The gearing comes from fixed overhead, cost-out scope (hours, Gdansk), mix and a thin margin on which small absolute gains are large percentages, plus buybacks funded at a comfortable 2.3-2.5x. Consensus EPS growth of 17% on 5% sales is about 3.5 times revenue, well above the median twice, but much of that is buyback and self-help rather than model structure, and the same thinness cuts both ways. That is strong on two gears, with pricing missing.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

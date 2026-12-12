@@ -1,6 +1,6 @@
 {
  "ticker": "PETS-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Several gears work, structurally. Each 100bp of retail gross margin is about £13.7m, almost all drop-through (about 12% of PBT). Vet PBT has grown at about 2x fee growth on fixed central costs. Buybacks add 4-5 points of EPS a year, with unused balance-sheet capacity on top, and JV maturity and subscriptions are reinforcing loops. Revenue of +3% converts to about +10% PBT and +15% EPS. Held below 75 because there is no pricing power in retail, the cost-out is spent, and the gearing is proven mainly in reverse (FY26 retail PBT -£42m on revenue -1%).",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

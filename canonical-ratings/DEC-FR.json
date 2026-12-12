@@ -1,6 +1,6 @@
 {
  "ticker": "DEC-FR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structure is strongly geared: rent and upkeep are largely fixed, H1 2026 converted 60% of extra revenue into operating margin (programmatic up to 75%), real price is taken on digital (a converted panel earns 4-5x a poster, programmatic a 25-30% premium) and a screens-buyers-yield loop is at work, so 1 point of revenue moves EPS about 6% and FY2027 gearing is about 3x. Proven in both directions (2009 margin 25% to 19%), but financial leverage is unused and traditional pricing only nominal, so two gears plus a loop rather than all four: in the 75 band beside Helios Towers and D'Ieteren.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

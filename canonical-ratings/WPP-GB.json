@@ -1,6 +1,6 @@
 {
  "ticker": "WPP-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": 54,
    "reason": "Pricing power is negative (clients set the price, about 75% time-based fees) and the feedback loop has run downhill, but the structure has large cost-out scope with a proven ability to remove staff cost (GBP 500m of salaries out in 2024-25, a further GBP 500m programme), moderate two-sided operating leverage (1 point of net sales about 2% of EPS) and financial leverage that adds about a quarter (finance costs a quarter of operating profit). The forecast EPS-to-revenue ratio is very high only because revenue is near flat and earnings come from cost-out that clients contest at renewal, so this is asymmetric gearing without pricing power, a little above the ordinary mix because the cost-out lever is real.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

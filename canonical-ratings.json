@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "clock": "the computer that ran the builder (UK time on Richard's PC)",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
@@ -5104,7 +5104,7 @@
    "layer": "the memo",
    "id": "topic 5",
    "group": "the twelve topics",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "scale_version": "the Rater v3.0, 2026-11-03: standing in the Universe of about 1,300 listed European companies (90 = better than about 9 in 10), every item scored after the memo is written, the case first on judgement topics, anchors from the corrected ordering of 75 companies, the question groups' keys (D-SQ-280)",
    "n": 362,
    "populations": {

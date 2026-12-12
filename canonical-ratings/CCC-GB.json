@@ -1,6 +1,6 @@
 {
  "ticker": "CCC-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The gearing sits on gross profit, not revenue: H1 incremental drop-through of 46% against an average conversion of about 29% gives roughly 1.6 times leverage on gross profit, cushioned by variable pay in both directions; pricing is cost-plus pass-through with no real power against hyperscalers or in tenders, the supply-allocation loop is cyclical, and the one clean latent lever is unused net cash (about 10% of market value). Consensus EPS growth of 4.7% against sales growth of 5.3% shows no outsized conversion ahead, so this is the ordinary mix at about 50.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

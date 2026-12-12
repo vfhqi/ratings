@@ -1,6 +1,6 @@
 {
  "ticker": "CPR-IT",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Moderate, two-sided gearing: incremental sales drop through at 30-40% after A&P with SG&A about 21% of sales fixed, so a point of organic growth adds about 2% of EBIT, but gross margin is the swing factor (organic growth of 2.4-2.7% gave EBIT from -2.5% to +8.5%) and swings against in 2027; pricing power in aperitifs is real but used only to hold list price, and absent in about half the portfolio; financial leverage is modest and falling, the cost-out leaves about EUR 19m and no programme after 2027. The forecast EPS growth of about 7% on 3.3-3.5% reported revenue (about 2x) is only the median ratio, and the strongest loop is the mechanical capex-debt-buyback one, so this is ordinary gearing with downside asymmetry, a little below the 50 level and well above Pernod's 30 because aperitif pricing holds.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "ENTRA-NO",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has heavy gearing: costs largely fixed so 80-90% of extra rent reaches EBITDA, 98% contractual indexation held, and financial leverage that turns 1% on EBITDA into 2.3% on pre-tax profit; but pricing beyond indexation is unproven outside prime space, there is no cost-out, the leverage is stretched (highest LTV in coverage) and is currently working backwards as interest grows 8.8% against EBITDA 1.8% in 2027. Strong gears that the balance sheet turns against shareholders until rates stop rising sit just above typical, not in the 75 band.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "MAERSK.B-DK",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has extreme operating leverage (Ocean cost largely fixed per sailing, two-thirds of added revenue reaching operating profit in 2026, USD 100 per FFE worth about USD 1.4bn of EBITDA and nearly USD 100 of EPS, fixed tax and depreciation amplifying further), which on its own would score well above 50; but there is no pricing power (the realised rate follows spot at 0.4-0.5 of its move and green premiums were refused), cost moves only about a third as much as the rate, and the industry loop turns profits into ships, so the gearing works against the company as revenue falls 13% and EPS 82% in 2027 and earns below its cost of capital through the cycle. Placed between the levels' 25 (extreme gearing to a price it cannot set) and BP's 50, consistent with the Economic strength group's 20 being dragged down by the downturn.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

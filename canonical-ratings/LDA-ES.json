@@ -1,6 +1,6 @@
 {
  "ticker": "LDA-ES",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has little upside gearing. About 55% of the expense base is fixed, but expenses are only about 20 points of a 92% combined ratio, so drop-through is about 0.1 point of ratio per 1% of growth, and most of that is reinvested in price. Pricing power is relative: the company follows the market up at a churn cost and cannot lead it. It has no financial leverage, cost-out is gradual (EUR 12m to 15m pre-tax by FY28) and the cost-price-volume loop is weakening. Forecast EPS grows about 1.1 times revenue against a typical 2 times. The large combined-ratio sensitivity is symmetric and external, so it is a risk (topic 9), not a gear. Profit grows roughly with revenue, which is the 25 to 50 level description, beside Bravida (36) and AQ Group (34).",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "GALD-CH",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating leverage is strong and proven: a largely fixed commercial and training cost base gave a 36% incremental EBITDA margin and 1.6x EBITDA-to-sales growth in H1 2026, with Nemluvio past contribution breakeven so more of its sales drop through; financial leverage amplified EPS a further 1.5x but is now nearly spent. Pricing power is modest (volume won partly with rebates, Nemluvio royalty and gross-to-net deductions grow with it) and the forecast EPS-to-sales ratio of about 1.5-1.8x is below the Universe median of about 2x, so two gears proven with pricing missing sits just under the 75 level.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

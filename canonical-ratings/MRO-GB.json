@@ -1,6 +1,6 @@
 {
  "ticker": "MRO-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": 72,
    "reason": "Two gears are proven: Engines carries inflation protection on 75% of contracts and passes engine-makers' list-price rises straight through, and mix plus a site base cut by over a third gave visible operating leverage in H1 2026 (revenue +10%, operating profit +16%, EPS +22%), with the forecast EPS-to-revenue ratio about 2.5x against the Universe's 2x and a reinforcing loop in which each delivered engine adds decades of aftermarket income. Held below 75 because Airframes has no pricing power (fixed four-year agreements, 1-1.5% indexation), financial leverage of about 1.8x is deleveraging rather than amplifying, and the loop converts to cash only with a lag.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

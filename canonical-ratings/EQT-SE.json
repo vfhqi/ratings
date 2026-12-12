@@ -1,6 +1,6 @@
 {
  "ticker": "EQT-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating leverage is strong in structure: activation fees land on a largely fixed, people-based cost base with about 85% drop-through on the flagships (66% blended), and carry carries no cost, so FY2027 operating profit rises 48% on revenue +36%. Pricing power shows only in fund size while the blended fee rate falls (154bp to about 140bp), there is no financial gearing, and the fee margin has fallen three periods while assets grew, so the leverage is not yet proven and the four-year EPS-to-revenue growth ratio is only about 1.15: strong on one gear, limited on the others.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

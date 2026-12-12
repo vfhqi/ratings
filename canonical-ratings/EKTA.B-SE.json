@@ -1,6 +1,6 @@
 {
  "ticker": "EKTA.B-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Within a year the structure has real gearing (a gross margin near 40% on short-run fixed operating costs, so 1% of revenue moves EBIT about 3%), pricing power proven on the installed base (service about 4% a year, software conversions at 50-80% uplifts) and now asserted in hardware with Evo, plus a slow installed-base repricing loop and interest falling by about a point of EPS growth a year. It is held near the ordinary mix because operating costs will grow about 3.5% a year, cost-out is spent, a hardware-led recovery dilutes the gross margin, the gearing has run in reverse before (gross margin 45.9% to 37.1%) and EPS grows only about twice revenue after FY27, the median ratio; above the Economic strength group's 45 because the leverage is structural, near the Financial forecasts group's 55.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

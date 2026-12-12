@@ -1,6 +1,6 @@
 {
  "ticker": "ADEN-CH",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating gearing is strong and proven: 64% of incremental gross profit reached EBITA in two quarters, 0.1pt of gross margin is about 3% of EBITA, and EUR 75m of further cost-out is in hand, while financial leverage (net finance cost about 10% of EBITA) adds to it and deleveraging is a favourable loop; but pricing power is nil (only wage pass-through), financial leverage is uncomfortable (2.5x, negative Moody's outlook, scrip), and tax and share dilution cut 2027 EPS growth to about 7% on 3% revenue. Two gears working with pricing absent and gearing that bites harder down (2020: revenue -16.5%, operating profit -38%) puts it above the ordinary mix but short of 75.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

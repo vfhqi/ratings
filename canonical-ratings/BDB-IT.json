@@ -1,6 +1,6 @@
 {
  "ticker": "BDB-IT",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Costs are rigid (1% of revenue moves pre-tax profit about 2.9%), but provisions, legal charges and tax absorb it (9M revenue +EUR 35m, net profit +EUR 4m; 2026-2030 revenue +21%, net income +22%, an EPS-to-revenue ratio near 1 against a Universe median near 2); deposit pricing power is only the sector's, financial leverage is small (buybacks about 1% of EPS a year), cost-out is 3-4% against annual cost inflation, and balancing loops (credit lag, deposit migration, regulator refunds, bank taxes) dominate, so below the ordinary mix.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

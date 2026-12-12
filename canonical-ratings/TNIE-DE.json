@@ -1,6 +1,6 @@
 {
  "ticker": "TNIE-DE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has strong, proven operating leverage. Contribution is about 37% against overheads growing more slowly than sales, and the margin rose from 0.3% to 7.7% in three years; the Analyst's 2027 has revenue +18.5% turning into EPS +53%, about three times. On top of that are a working installed-base loop (base, licensor interest, content and shelf, more boxes), figurine mix and own-content levers, and one held US price rise. Financial leverage is absent (net cash), pricing power is untested in a downturn, the loop runs equally hard in reverse when box flow slows, and working capital absorbs cash, so it sits just below the 75 level of two gears proven with one missing.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

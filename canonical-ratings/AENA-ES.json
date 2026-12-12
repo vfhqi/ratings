@@ -1,6 +1,6 @@
 {
  "ticker": "AENA-ES",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has strong operating leverage on volume (c. 85% drop-through per traffic point, commercial at 82% margin, a mostly fixed built-out cost base) and a real reinforcing loop in the re-tenders (more traffic, more spend, higher floors), but the aeronautical price is fixed so every point of cost inflation above the allowance is lost, the 2028-31 allowance is tight, and financial leverage mainly funds the dividend. Over this capex cycle D&A and interest absorb the gearing, so forecast EPS grows slower than revenue (about 0.5x against the Universe's c. 2x): strong gearing on one element offset by two negative loops, above ordinary but well short of 75.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

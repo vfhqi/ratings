@@ -1,6 +1,6 @@
 {
  "ticker": "BME-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has high operating gearing (a fixed stack of about GBP 255m of lease cash, store wages and DCs whose unit cost falls with throughput; 0.5pt of EBIT margin moves EPS about 9%), real cost-out scope and a working value-footfall-buying loop, and forecast EPS growth of 11-14% on 4-5% revenue is over twice revenue; but pricing power is deliberately nil, financial leverage is modest and falling, and the gearing has not yet shown on the way up (H1 opex +5.4% against revenue +3.6%) while it bit hard on the way down in FY26. Strong operating leverage on one gear without price or financial leverage puts it in the low 60s, above the ordinary mix but short of 75.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

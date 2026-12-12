@@ -1,6 +1,6 @@
 {
  "ticker": "WAWI-NO",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has real fixed-cost gearing (about USD 860m of depreciation and finance cost fixed, each 1% of EBITDA about 1.9% of EPS, EBITDA from 571 to 1,901 on revenue +77% in 2019-2024) and a 2020 cost-out playbook, but pricing power is cyclical scarcity released one contract tranche at a time, only 35-50% of rate gains reached EBITDA in 2024-2025, financial leverage adds little, and the main loops are balancing (orders, stored capacity) or pro-cyclical; over the four forecast years the gearing gives one year of 20% EPS on 5.5% revenue and then runs mildly backwards, so it sits just above the ordinary mix, between the groups' 56 and 28 but nearer the structural reading.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

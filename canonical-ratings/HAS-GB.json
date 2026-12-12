@@ -1,6 +1,6 @@
 {
  "ticker": "HAS-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating leverage is very high and proven both ways: consultant capacity flexes only with a lag, so fee growth drops through at 60-70% (1% of fees is 2.5% of EPS; 50bp of conversion is 15% of EPS), FY25 showed -56% EBIT on -11% fees, and the base has been cut £115m with £50m more of cost-out scope. Pricing power is modest and volume-driven (perm fee rate +3%, 65% of temp clients price-led), financial leverage low, and rehiring plus 4% salary inflation will trim drop-through on the way up, so strong on two gears (operating leverage, cost-out) but not on pricing or financial leverage.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

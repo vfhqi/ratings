@@ -1,6 +1,6 @@
 {
  "ticker": "DHL-DE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Express, 60% of EBIT, has three proven gears: a largely fixed network (about four-fifths of aircraft capacity fixed, EUR 80-100m of EBIT per load-factor point), real pricing (net price 2.8% ahead, a EUR 200-300m peak surcharge) and a weight-to-load-factor loop, proven in both directions with 2026 revenue +8% turning into EBIT +17%. The group is diluted by open-book contract logistics, variable-cost forwarding and a post whose gearing runs in reverse (Q3 revenue flat, EBIT -30%), with modest financial leverage (2x EBITDA, buybacks about 1.5% of shares a year) and a forecast EPS-to-revenue ratio of about 2x, the Universe median, so strong in the dominant unit but not group-wide.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

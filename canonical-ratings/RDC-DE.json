@@ -1,6 +1,6 @@
 {
  "ticker": "RDC-DE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure is strongly geared: charges below EBITDA are close to fixed at about EUR 83m (a 2.1% margin hurdle against a 3.55% forecast), each extra euro of revenue brings 9-10 cents of contribution, so 13% revenue growth becomes 39% EBITDA growth and EPS nearly tripling in FY27, with specific cost-out (Sevenum EUR 8-22m) and a reinforcing repeat-order loop; the gearing has been shown in both directions in the margin's past swings. It is held below 75 because the gear is a thin margin over fixed charges rather than pricing power (the state sets prescription prices, Redcare undercuts on non-prescription), the repeatable margin gain is about 40-45bp a year rather than 2026's 100bp, financial leverage is modest and fading, and the rival's and state's responses cap the margin; between the groups' 32 and 72.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

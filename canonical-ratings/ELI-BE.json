@@ -1,6 +1,6 @@
 {
  "ticker": "ELI-BE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Profit is RAB times an allowed return: cost-plus pass-through with regulated rather than market pricing, little operating leverage or cost-out scope (~EUR 10m by 2030), and financial leverage (75% gearing at 50Hertz against a 60% notional, a positive rate loop) that amplifies ROE but rests on the sector's weakest credit metrics; EPS growth of 11-13% trails RAB growth of 17-20% and revenue growth, as hybrid coupons, reversing capitalised interest and dilution leak away. Gearing that is mostly financial and can be clawed back puts it a little below the ordinary mix.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

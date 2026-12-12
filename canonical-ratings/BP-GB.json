@@ -1,6 +1,6 @@
 {
  "ticker": "BP-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has very high operating leverage to price (about $21bn of fixed operating cost plus $17bn of depreciation against price-set revenue; $340m per $1 Brent, $450m per $1 RIM) but no pricing power at all, balancing loops at the top of the account (supply response, refinery restarts, the LNG wave) and only small net cost-out ($0.4-0.9bn a year); the one reinforcing loop, deleveraging turning into buybacks, is real and worth 10-15 points of EPS. Gearing that runs entirely on an exogenous price and is now running in reverse (revenue -24%, EPS -53% FY2026-28) is not a model where growth reliably converts into outsized profit, so the ordinary middle, coherent with the economic-strength group's 32 lifted by the financial-leverage engine; no anchors.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

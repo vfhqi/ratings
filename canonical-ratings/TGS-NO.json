@@ -1,6 +1,6 @@
 {
  "ticker": "TGS-NO",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure is strongly geared. About USD 670m of expensed cost is largely fixed, late sales carry close to 100% incremental margin, and the gearing is proven both ways: an operating loss in Q2 2025, and in Q3 2026 a ten-point utilisation miss cut EBITDA by 13. EPS grows about 2.5 times revenue over the forecast (11.6% against about 4.6%), and consensus has EPS +39% on revenue +11% for 2027. Held below 75 because pricing power is only latent (2026 prices flat, rivals undercutting), financial leverage is modest, cost-out is done, and one feedback loop (vessels pushed onto own surveys) consumes cash.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

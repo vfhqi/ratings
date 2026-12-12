@@ -1,6 +1,6 @@
 {
  "ticker": "ALSYDB-DK",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "A bank's cost base is largely fixed, so the merger's DKK 1.2-1.4bn of cost-out plus the 240m fee turn 10% income growth into 32% operating and 38% EPS growth over two years, deposit pricing power is real (about 30% pass-through) and a capital-light buyback loop shrinks the share count 2.3% a year; it is held below 75 because the cost-out is one-off and fades after 2028, loans have no pricing power, fees are set by suppliers and the largest gear is the policy rate the bank cannot set.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

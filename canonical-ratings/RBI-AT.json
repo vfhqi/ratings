@@ -1,6 +1,6 @@
 {
  "ticker": "RBI-AT",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "About 90% of core costs are fixed over twelve months and the core jaws turn positive (+3.0 points in 2027, +4.4 in 2028), roughly two-times gearing, proven in reverse in 2024-25; but there is no pricing power (the margin is a rate forecast), no financial-leverage lever (flat share count, capital at its floor), cost-out is mostly one-offs ending, and balancing loops (capital, state extraction on scale) cap the upside, while at group level operating leverage stays negative to 2028 as high-margin Russia shrinks. Strong fixed-cost gearing alone, borrowed from rates and charges ceasing, puts it a little above the ordinary mix, above the Economic strength group's 30 because that group weighs returns rather than gearing.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "BT.A-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has real gearing: depreciation of about GBP4.7bn (larger than operating profit) and GBP1.1bn of interest are fixed, so 1% of service revenue moves EPS 4-6%; Openreach takes and holds CPI-linked price rises (+7% per line); financial leverage of 2.6x amplifies EPS; and the cost-out scope is large, with fibre loops lowering faults. It sits below the levels' 75 because retail pricing is nominal, three years of GBP1.7bn gross savings left EBITDA flat (only about a fifth is modelled to reach it), the inputs are about 1% revenue growth and the same gearing cuts as hard on the way down; above the groups' 33/39 because those weigh returns and growth, not structure.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

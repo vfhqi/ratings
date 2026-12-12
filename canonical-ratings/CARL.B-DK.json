@@ -1,6 +1,6 @@
 {
  "ticker": "CARL.B-DK",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": 57,
    "reason": "The structure has moderate gearing on several elements but no strong one: about 35-40% of costs are fixed within a year (1% of revenue moves EBIT about 1.5%), proven managed rather than suffered (2020 revenue -8.4%, EBIT -3.1%), real earmarked cost-out of DKK 1.2-1.4bn over FY2026-28 of which about two-thirds reaches EBIT, comfortable fixed-rate financial leverage whose interest saving is largely absorbed by the hybrid coupon, and a buyback loop limited by free cash flow; pricing is nominal (price follows cost with a lag), not real. Forecast EPS growth of about 8% on 3% revenue (a ratio near 2.7 against the Universe's typical 2) overstates the structure because much of it is named self-help and share count, so I sit a little above the ordinary mix and above the Economic strength (45) and Financial forecasts (44) groups, which weigh returns and growth level rather than gearing.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

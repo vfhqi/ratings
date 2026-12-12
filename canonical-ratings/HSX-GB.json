@@ -1,6 +1,6 @@
 {
  "ticker": "HSX-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has two real gears and one missing. Cost-out scope is large and quantified (about 3 points on the combined ratio, worth about $0.45 a share), and investment leverage is large (invested assets about 2.4x equity, repricing fast on a two-year duration, but rate-dependent and quick to reverse). Buybacks of about 3.6% a year add per-share gearing, and the Retail brand-scale and third-party-capital loops are real but small. Pricing power is weak (Retail +1%, big-ticket a price-taker), and operating gearing runs in reverse in a shrinking big-ticket book. The Analyst's EPS growth of about 11% a year on 6-7% premium growth (about 1.7x) is near the Universe norm, so this is a moderate-plus mix with no proven pricing gear.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

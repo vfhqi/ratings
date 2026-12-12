@@ -1,6 +1,6 @@
 {
  "ticker": "DSV-DK",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Several gears work together: cost-out synergies that need no revenue (gross profit +7% against EBIT +26% to 2028), high drop-through on gross profit (about 60% of lost or gained gross profit and 80% of yield reaching EBIT, with staff and Road terminals largely fixed in the short run), a scale-buying loop, and financial levers (interest DKK 4.2bn to 3.5bn, tax 30% to 26%, buybacks) that turn 26% EBIT growth into 47% EPS growth. Pricing power is only moderate (pass-through surcharges, no say over freight rates, smaller customers buy on price) and the gearing bit hard in reverse in Road, so strong leverage on cost-out and conversion rather than a 90.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "PUUILO-FI",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally there is real store-level operating leverage (about 35% drop-through on like-for-like sales, because rent and staff are committed) and a genuine reinforcing loop, in which scale buys better terms and more own-brand volume, which builds price image, which brings traffic and funds more stores. But pricing power shows only as cost pass-through, financial leverage is unused, cost-out scope is small in the leanest cost base in the peer group, and Q3 costs outgrew sales. Forecast EPS growth of about 11% a year against 11-12% revenue growth means the outsized phase of FY2027 (28% against 14%) is not expected to repeat, so this is the ordinary mix with one real loop.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

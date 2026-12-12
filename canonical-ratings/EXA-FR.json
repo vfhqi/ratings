@@ -1,6 +1,6 @@
 {
  "ticker": "EXA-FR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Several gears are proven together. There is operating leverage on a largely fixed base (2025: revenue +28%, EBITDA +40%, adjusted EBIT +55%; H1 2026: +25%, +43%, +61%), value-based pricing with indexation clauses used more often, an installed-base loop (10-15% of contract value a year in support and consumables for 15-20 years, plus each win serving as a reference), and a fixed EUR 48-50m financing charge that gears EPS. The financial leverage is heavy rather than comfortable, and the gearing cuts both ways (one margin point is 7% of 2028 EPS), so it sits in the low 80s rather than at 90.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

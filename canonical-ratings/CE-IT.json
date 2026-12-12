@@ -1,6 +1,6 @@
 {
  "ticker": "CE-IT",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Two gears exist: a cost base that is largely fixed in the short run (1% of revenue is about 2.3% of pre-tax profit, as 2026's +8% revenue to +13% operating profit showed) and real deposit pricing power (customer spread held at 3.06% by repricing loans), plus a client-to-managed-assets loop that is partly self-cannibalising; but costs creep up about 4% a year so leverage only works above 4% revenue growth, cost-out is ruled out by choice and financial leverage is deliberately unused (EUR878m surplus). Forecast EPS grows below revenue (about 3% vs 3.5%, partly tax), so this is moderate gearing above the ordinary mix only through the fixed-cost element.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

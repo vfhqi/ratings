@@ -1,6 +1,6 @@
 {
  "ticker": "VETO-FR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Pricing power is proven (2.5%+ in H1 2026, 3-5% normal, one point of price worth about 6% of operating profit) and there is a mix loop (each point of sales moved to Essentials adds about 0.15 points of gross margin) plus some cost-out (formulas cut from 678 to 586, parasiticide production in-house); the structural operating gearing of a 77% gross margin is real but the company spends gains on research and people (the memo assumes 30% drop-through), and there is no financial leverage, with net cash diluting returns. The forecast EPS-to-revenue ratio of about 1.5 times sits below the Universe median of about 2, so this is an ordinary-to-modestly-better mix in the high 50s, short of the 75 band because operating and financial leverage are both missing as working gears.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

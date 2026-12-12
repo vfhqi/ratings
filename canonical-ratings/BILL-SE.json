@@ -1,6 +1,6 @@
 {
  "ticker": "BILL-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating leverage is very high in structure: fixed depreciation of about 7% of sales leaves operating profit at about 4%, the incremental margin on price and wood is about 100%, and mill curtailments make volume losses worse than proportional, so 2027 EPS roughly quadruples on under 3% revenue growth. But pricing power is real only in scarce grades and behind US tariffs (about 60% of sales at best), the 2021-25 wood doubling could not be passed on, financial leverage is small (interest 4-5% of EBITDA), the easy fixed costs are already out, and balancing loops dominate, so the gearing is to a spread the company does not set and is symmetric; that is the levels' asymmetric-leverage-without-pricing-power case at about 50, above Maersk's pure price gearing and level with BP, and coherent with the Economic strength (26) and Financial forecasts (40) groups only once the structure, not today's margin, is judged.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

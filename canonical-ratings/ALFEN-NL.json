@@ -1,6 +1,6 @@
 {
  "ticker": "ALFEN-NL",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": 62,
    "reason": "This scores the structure. Operating leverage is real and proven both ways: a 26-27% contribution margin on about EUR 100m of largely personnel opex, plus EUR 23-24m of fixed charges below EBITDA, so 10% more or less revenue moves EBITDA 40-50% (the same EUR 440m of revenue gave 18% EBITDA in FY22 and 5.9% in FY25). The other gears are absent or negative: prices fall in charging, follow cells in storage and are capped in grid; there is no financial leverage; the big cost-out is already in the base; and the feedback loops run mostly negative. Opex inflation also eats about a third of the drop-through, so the forecast EPS-to-revenue ratio from a near-zero base overstates the gearing. That is above the level-50 mix on gearing alone, but well short of Judges Scientific's 72-type proven leverage with stable pricing.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

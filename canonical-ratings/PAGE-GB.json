@@ -1,6 +1,6 @@
 {
  "ticker": "PAGE-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "About £650m of a £735m cost base is fixed, management expects 70% of incremental gross profit to reach operating profit, and the gearing is proven both ways (2021: £268m of extra gross profit gave £153m of profit; profit fell 70-85% in each downturn), with real but narrow pricing power in record fee rates priced as a share of rising salaries and a conversion loop on offer acceptance; consensus EPS growth of 56% against 6% sales growth (97th pct) reflects a trough base, not the measure. Held below the high 70s because there is no financial leverage, cost inflation of 2-3% sets a growth threshold before profit rises, and flow-through falls short in slow recoveries.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "SPM-IT",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating leverage at EBIT is high (fixed costs including D&A of 18-21% of revenue against a 4-5% EBIT margin, about 5-6x falling to 3x by FY2028; one ABS point is 9% of FY2027 EBIT) and on a full fleet price drops through near fully, but pricing power is modest and cyclical (only partial pass-through of the Gulf cost, Petrobras pushing back), the EUR 360m of cost-out is mostly one-time, financial leverage dilutes per share (net cash, convertible), and the loops turn balancing after 2028. The EPS-to-revenue ratio is huge but mechanical (only 38% of the FY2027 net income rise is operations), so it sits above the ordinary mix for one real gear, not at 75.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

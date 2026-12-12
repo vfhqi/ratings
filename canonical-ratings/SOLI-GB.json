@@ -1,6 +1,6 @@
 {
  "ticker": "SOLI-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": 58.0,
    "reason": "Operating leverage is large and proven both ways. A £42m fixed overhead on a 33.5% gross margin puts break-even at about £110m to £115m; FY25's 23% revenue fall cut operating profit 65%, and each £10m of Systems revenue now adds about £3m of operating profit. The base case has EPS growing about 2.5 times as fast as revenue. It stays below 75 because the other gears are missing: pricing is only cost recovery, financial leverage is immaterial, cost-out is small and the loops are slow. And, as Richard warns, the gearing disappointed on the way up in FY26, when 70% of the gross-profit gain was reinvested in overhead.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "BAYN-DE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Several gears are present but not all proven. Pricing power holds in seeds and traits (+4-5% a year) and in on-patent pharma, and pharma shows operating leverage (+350bp of margin on +6.4% sales). Cost-out scope is large (€2bn from DSO, €1bn in Crop), and with €31bn of net debt the falling interest bill amplifies EPS (about 3x revenue growth over 2027-30 on the memo's model). But crop chemicals are a price-taker whose gearing cuts both ways (Q3 EBITDA -41% on sales -2.4%; 2023 core EPS -20%), and the financial leverage is stretched rather than comfortable. So the structure is better than typical, short of the 75 band.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

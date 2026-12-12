@@ -1,6 +1,6 @@
 {
  "ticker": "PHIA-NL",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating leverage is real and evidenced (c.35% incremental margins against a 12-13% average, so 4% revenue growth gives 8-10% EPS growth), cost-out scope is large (2.7% of sales a year gross) and mix loops (installed base into service, consumables, enterprise contracts, high-margin royalties) work; pricing power is only partial (strong in monitoring and IGT, absent in Chinese CT, constrained by GPOs and retailers) and financial leverage is modest and falling. The forecast EPS-to-revenue ratio of about two is the Universe median, and the negative quality loop is present, so it is above the ordinary mix but short of two proven gears including pricing.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

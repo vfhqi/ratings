@@ -1,6 +1,6 @@
 {
  "ticker": "FAGR-BE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Real volume-driven operating leverage in fixed-cost sterile plants (about 45% incremental margin on North American Compounding Services; 2% volume is about EUR 8m of operating profit, roughly 2x gearing; proven in reverse in H1 2026 when -6 to -8% volume cost 250bp of regional margin), plus procurement and packaging synergies from the bolt-ons, moderate financial leverage (2.1x at 4.9%) and a capacity-reliability loop that wins GPO share. Pricing power is weak in Compounding Services and the forecast EPS/revenue ratio (about 2x in 2027-28) is only median, so it is above the ordinary mix but short of 75 because the pricing gear is missing and fixed cost is being added ahead of volume.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

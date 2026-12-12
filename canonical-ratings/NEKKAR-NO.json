@@ -1,6 +1,6 @@
 {
  "ticker": "NEKKAR-NO",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating leverage is the dominant, proven gear: Syncrolift's largely fixed cost base gives about a 30% incremental margin, proven in both directions (EBITDA 92 to 2 when projects ran out; EBITDA forecast up 5.6 times on revenue doubling), with pricing power at the point of tender, pure software leverage at Intellilift and a references-win-tenders loop. Held below 75 because financial leverage is absent by choice, the price is fixed once signed so cost inflation is Nekkar's, and half of revenue now comes from units earning 6-20%, which dilutes the gearing.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

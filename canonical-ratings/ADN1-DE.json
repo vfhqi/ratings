@@ -1,6 +1,6 @@
 {
  "ticker": "ADN1-DE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally two gears work and one is missing: salaries fixed in the short run make utilisation very highly geared (one point is 0.6-0.8 point of margin, about a fifth of EPS), fixed blocks below EBITDA (79m D&A, 12.5m interest, about 10m non-deductible tax) turn EBITDA +15% into EPS +36-43%, and offshore hiring is a real cost-out lever; but pricing power is nil (rates only match wage inflation and AI could make price negative), revenue needs near-linear headcount so scale leverage is low, and the subcontractor loop dilutes margin. The forecast EPS-to-revenue ratio of roughly 2.5-3x overstates the structure because part comes from a falling tax rate and the gearing cuts both ways, so above the ordinary mix but short of the 75 band.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

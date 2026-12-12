@@ -1,6 +1,6 @@
 {
  "ticker": "OMV-AT",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Operating leverage is very high in structure (refineries at 90-100% utilisation, USD 1/bbl = EUR 110mn, Q3 Fuels result EUR 413mn to 1,124mn) but it is gearing to four benchmark prices OMV cannot set, it works in reverse as the windfall unwinds (EPS falls faster than revenue over FY26-28), and the offsetting Hormuz loop, 40-60% tax and levy take and Romanian caps dilute it. Pricing power exists only in BGI's premiums, financial leverage is deliberately low (17% gearing) and cost-out is modest (EUR 500mn CFFO programme), so this is the extreme-gearing-without-pricing case of the 25 level, lifted above Maersk by a fixed-cost refining base that converts any normalised improvement and a low-cost Neptun barrel.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

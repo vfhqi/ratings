@@ -1,6 +1,6 @@
 {
  "ticker": "AIA-GR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally the Air till (three-quarters of revenue) has nil operating leverage by design, since traffic and costs both pass through charges to hold the 15% return, and expansion interest is also passed through, so financial leverage adds little; cost-out scope is small with 879 staff and an outsourced model. The 80%-margin Non-Air quarter and the scrip loop give some gearing, but forecast EPS grows about 5% against revenue 5-7% (a ratio below one against the median two), so this is a pass-through model near the 25 level, lifted a little by Non-Air.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

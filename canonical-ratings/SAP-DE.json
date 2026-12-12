@@ -1,6 +1,6 @@
 {
  "ticker": "SAP-DE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure gears revenue into profit through selling costs that grow at under half of revenue (a migration is sold to an existing customer), giving a 39% incremental margin against a 29% average, plus a real loop from clean core to platform and AI attachment to larger deals; pricing power is real but contested (conversion uplift 2-3x but discounts of 25%+ on strategic deals, 37% of resellers seeing heavier discounting), there is no debt leverage and the buyback adds only about 2% a year, partly offsetting staff shares. EPS growth of about 1.5 times revenue growth is below the Universe median of about two, so this is one proven gear plus a partial loop: above the ordinary mix, short of the 75 level where several gears are proven together.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

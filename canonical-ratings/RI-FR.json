@@ -1,6 +1,6 @@
 {
  "ticker": "RI-FR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Pricing power is nil in developed markets and negative in the US, so real price is negative in FY27-28; gross drop-through of about 42% (1.6-1.8x the average margin) shrinks to about 30% net over FY28-29 as A&P normalises, the savings programme ends and aged-liquid costs lag, and FY26 showed none of EUR 500m of savings reaching ROC growth. Financial leverage works against the shareholder (the hybrid coupon, the scrip and the tax rate take about 3.4 points a year off EPS growth), remaining cost-out mostly holds the margin flat, and the feedback loops are net negative (A&P cut to share loss to discounting; a reflexive scrip). Profit grows roughly in line with sales and EPS lags it, in line with the Economic strength (35) and Financial forecasts (20) groups.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

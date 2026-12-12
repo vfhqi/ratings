@@ -1,6 +1,6 @@
 {
  "ticker": "BC-IT",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The gears exist but are deliberately disengaged: pricing power is proven (3-4% a year, tariff pass-through with no volume loss, knitwear 16% below mega-brands) and retail mix adds gross margin, but the gain is spent on artisan pay, leases and service, so EBIT margin rises only about 10 bp a year and forecast EPS grows about 1.1-1.2 times revenue against a Universe median near 2 times. Financial leverage is negligible and the fixed payroll and leases (27% of sales, inflating 10-14%) make the gearing sharper on the way down than up, so below the ordinary mix despite real pricing power.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

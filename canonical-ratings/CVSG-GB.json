@@ -1,6 +1,6 @@
 {
  "ticker": "CVSG-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -3793,7 +3793,7 @@
    "scale_tag": "rater-v3",
    "writer_score": 44,
    "reason": "Price rises of 4-5% a year are taken and held (and the CMA no longer restrains them), staff are about two-thirds of the UK cost base so lost or regained volume drops through at about 50-75%, the laboratories show 64% incremental margins, and financial leverage (buyback, deals at a 6-7x spread over 6% debt) adds 1.5-3 points to EPS growth a year; but price passes cost through at the expense of volume rather than expanding margin, operating leverage is dormant until UK volume turns, and the forecast EPS-to-revenue ratio is about 1.5, below the Universe's typical 2. The structure is a little better than the ordinary mix, above the groups' 38-48 because the semi-fixed staff base gives real latent gearing.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

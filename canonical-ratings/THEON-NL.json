@@ -1,6 +1,6 @@
 {
  "ticker": "THEON-NL",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": 32,
    "reason": "The structure has little gearing: tubes are 60-65% of night-vision cost and assembly labour flexes with volume, so the fixed block is only 9-11% of revenue and a 10% revenue move is an 11-13% EBIT move; pricing power is latent and deliberately unused under fixed-price OCCAR to 2029, there is no cost-out scope, and the only amplifier is financial leverage, which taxes EPS to 2027 before reversing. Forecast EPS grows about 17% a year against revenue about 21% (a ratio near 0.8 against the Universe's typical 2), so it sits near the 25 level, lifted slightly by the arithmetic deleveraging from FY2028.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

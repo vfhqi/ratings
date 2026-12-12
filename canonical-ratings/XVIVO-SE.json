@@ -1,6 +1,6 @@
 {
  "ticker": "XVIVO-SE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": 58.0,
    "reason": "The structure has large operating gearing: a 70-74% gross margin over a largely fixed, people-based cost base of about half of sales, proven both ways (a 44% incremental EBITDA margin in 2024; the margin fell to 13% on Q2 2025's 15% revenue fall and rose to 25% on Q4 2025's pause), and two reinforcing loops (lung hub-and-spoke, the heart clinical network). It is held below 75 because real price is zero in lung and negative in abdominal, there is no financial leverage, and about a fifth of the gearing is absorbed by rising amortisation, so the forecast EPS-to-revenue ratio is only about 1.4 (EPS x3.1 on revenue x2.3, FY2026-30), below the median of 2. This sits between the groups' 38 (economic strength) and 62 (forecasts), weighted to the structure as Richard's note asks.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

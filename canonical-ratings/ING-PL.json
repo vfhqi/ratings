@@ -1,6 +1,6 @@
 {
  "ticker": "ING-PL",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally the gearing is modest: nine-month income +7.5% against costs +5.9% gives operating gearing of about 1.1x, pricing power is weak in lending and deposits (present only in fees), the payout ceiling and capital leave no financial gearing to add, provisions are a negative gear from a quarter of their normal level, and the rate gear is asymmetric against the bank (a 100bp cut costs over PLN 300m, a rise adds about 200m). Underlying pre-tax profit grows about 5% on 6-7% revenue; the only outsized growth is the one-off tax step (counted in topic 1, not here), so this sits between the ordinary mix and little useful gearing.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

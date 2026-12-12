@@ -1,6 +1,6 @@
 {
  "ticker": "VLX-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "No real pricing power (materials and copper pass through, data-centre price-downs at each renewal), labour scaling with volume (22.6% to 23.1% of revenue as revenue tripled) and incremental operating margins of only 10% to 14% against a 10% average mean little operating gearing; cost-out nets to 10bp to 20bp and the near-term loops are balancing. Financial leverage is low and the EPS outsizing (EPS about 13% to 15% on revenue about 9%, about 1.5 times against the Universe's typical 2) comes from flat interest, a lower tax rate and a flat share count rather than structure, so it sits just above the level-25 description, near MITIE's 38 and below the group's 56 and 62, which also weigh returns and forecasts.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

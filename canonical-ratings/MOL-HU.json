@@ -1,6 +1,6 @@
 {
  "ticker": "MOL-HU",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Revenue is a price index with no pricing power (refining a price-taker, retail capped, petrochemicals set by importers); the large fixed D&A block (about 45% of FY2028 EBITDA) gives big operating gearing to a price MOL cannot set, now running in reverse (EBITDA -24%, EBITA -37% FY2026-28), financial leverage is absent, cost-out is a net USD 150m, and the loops that dominate are balancing ones (supply response, taxes and caps on high profits, a forint that strengthens as oil falls). Extreme gearing without pricing power and with the state truncating the upside sits at the 25-level, just below Maersk's 32.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

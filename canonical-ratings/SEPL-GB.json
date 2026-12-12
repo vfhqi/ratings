@@ -1,6 +1,6 @@
 {
  "ticker": "SEPL-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Pre-tax the upstream cost base is largely fixed, but the fiscal regime keeps 60-85% of every oil price, volume or cost-out dollar ($1/boe of cost-out is only $0.02 a share), so the gearing that reaches shareholders lies mainly in contracted, dollar-indexed gas (70 cents kept per dollar) and in any tax change; financial leverage is nil and no pricing power exists in oil. The 2026 jump in profit (+174% on +27% revenue) was a one-time combination of price, onshore tax and interest, and forecast EPS tracks flat revenue, so this sits below the ordinary mix.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

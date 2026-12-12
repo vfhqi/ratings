@@ -1,6 +1,6 @@
 {
  "ticker": "SGSN-CH",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The lab network is fixed cost and gears volume about 2.5x both ways, and complex-work pricing recovers labour inflation, but forward price of 1-1.5% runs below 4-5% wage inflation, staff are 40-50% of revenue, cost-out left is small (CHF 35m plus ATS synergies) and financial leverage adds only about 1% a year of EPS. The forecast conversion of about 1.6x revenue growth into EPS sits below the Universe's typical 2x, so this is moderate gearing on several elements with the AI-productivity loop unproven: the ordinary mix, a little above it.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

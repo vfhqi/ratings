@@ -1,6 +1,6 @@
 {
  "ticker": "COLO.B-DK",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally the operating gearing is large (variable costs about 22% of sales, incremental margin 35-45% above about 5% growth), but it is spent by policy into selling and R&D with the margin fixed at about 25%, the fixed base itself inflates 4-5% a year, like-for-like price is negative every year against public payers, financial leverage is mild and the dividend absorbs the cash, and balancing loops (payer cuts, distributor consolidation, Convatec) offset the reinforcing ones. The model's EPS grows about 5% a year against revenue about 6% (well below the median company's two times), so despite Richard's point that a high fixed-cost share is real leverage, gearing with no pricing power that is deliberately not converted sits a little below the ordinary 50, between the Economic strength (55) and Financial forecasts (35) groups.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

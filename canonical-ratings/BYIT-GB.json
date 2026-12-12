@@ -1,6 +1,6 @@
 {
  "ticker": "BYIT-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "There is no pricing power upstream (Bytes passes through vendor price rises without owning them) and no financial leverage beyond net-cash buybacks and float income (one point on rates is about 2% of EPS); operating gearing is asymmetric: in the short run about three-quarters of a gross-profit shortfall falls to operating profit, and FY26 showed it biting on the way down, but on the way up conversion has held at about 40% for years because commissions, bonuses and hiring rise with gross profit. Consensus EPS grows roughly in line with revenue (FY28 about 11.6% against 9.5%, below the Universe's typical two times), and the tenure-curve and scale-threshold loops are real but unproven, so asymmetric gearing with no pricing power sits just below the ordinary mix.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

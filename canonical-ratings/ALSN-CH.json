@@ -1,6 +1,6 @@
 {
  "ticker": "ALSN-CH",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": 66,
    "reason": "The structure has three working gears but no pricing power. First, a largely fixed EUR 210m cost base under EUR 497m of gross profit gives high operating leverage in both directions: Q3 EBITDA rose 42% on +10% organic revenue, partly helped by price inflation, while FY2024's revenue fall cut EBITDA 5%. Second, mix moves towards cloud and Services at 6-8% margins. Third, financial leverage is falling: interest takes a fifth of EBIT and declines as debt is repaid. Cost-out adds EUR 6-12m a year. The forecast EPS-to-revenue growth ratio of about 3.5 times (EPS 11-13% on revenue 3-4%) is well above the Universe's roughly two times. It is held off the 75 level because prices are passed through rather than set, take-rates are set by vendors, and the gearing works against it as well when hardware volumes fall in 2027.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

@@ -1,6 +1,6 @@
 {
  "ticker": "DCC-GB",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Pricing power is proven (Energy Products gross margin 11.5p to 13.7p per litre and Mobility 6.6p to 7.6p while volumes fell) and costs are largely fixed against litres, with a density loop from bolt-ons and unused financial leverage (0.9x against a 2.0x ceiling); but the gross gains were spent on overheads, so unit operating margin moved only 1.9p to 2.0p, revenue is pass-through noise, and the fixed cost base bites on warm winters. Two real gears with weak proven drop-through and the third left unused gives the ordinary-to-slightly-better mix, not the two-gears-proven 75.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

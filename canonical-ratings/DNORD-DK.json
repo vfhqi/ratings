@@ -1,6 +1,6 @@
 {
  "ticker": "DNORD-DK",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "There is no pricing power, cost-out is only USD 10-20m and financial leverage is low but rising because distributions are borrowed; the gearing that exists is to a charter spread and to ship values the company cannot set (USD 100 a day on about 138,000 dry ship-days is USD 14m, 13% of FY2027 profit), and revenue says little about profit (revenue +9% in FY2024 while EBIT excluding gains fell 69%). The reinforcing loop of values, options, gains and buybacks has turned down for the next 18 months, so this is the 25 level's extreme gearing to a price the company cannot set, a little below Maersk's 32 because the loops now subtract from per-share growth.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

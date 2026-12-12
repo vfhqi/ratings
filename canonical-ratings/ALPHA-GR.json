@@ -1,6 +1,6 @@
 {
  "ticker": "ALPHA-GR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Two gears are present: a largely fixed cost base (now with EUR 220m a year of committed technology spend) giving about 1.8 times operating drop-through, proven by the cost ratio falling from 55% to 38%, and financial gearing turned up on purpose (core capital 14.5% to 13% and buybacks adding about 2% a year to EPS), plus a modest share-of-wallet loop and liability-side pricing power in a low deposit beta; but there is no pricing power on loans, where spreads are competed away, cost-out is modest, and EPS growth runs only about 1.8 times revenue growth against a Universe median near 2. Above the ordinary mix, short of the 75 where pricing power joins the gears.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

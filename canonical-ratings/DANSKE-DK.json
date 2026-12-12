@@ -1,6 +1,6 @@
 {
  "ticker": "DANSKE-DK",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has real gearing. Costs are largely fixed (65% staff under collective agreements, guided flat), so each 1% of income adds about 1.8% to pre-tax profit, and 9M 2026 income of +4% became EPS of +12%. The deposit base gives low-beta pricing power, AI and compliance cost-out is about 8% of costs, and buybacks retire about 2% of shares a year, with fees and corporate mandates as modest loops. But pricing is weak in mortgages and fierce in corporate lending, and the leverage runs almost entirely on policy rates, so it cuts symmetrically when rates fall. Forecast EPS growth is only about twice revenue growth, the Universe median. Two gears are proven with pricing tied to rates, so it sits in the upper 60s.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

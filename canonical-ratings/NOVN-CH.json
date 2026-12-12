@@ -1,6 +1,6 @@
 {
  "ticker": "NOVN-CH",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Structurally the operating gearing is large (about 70% contribution on new volume, 75%+ gross margin) and there is real cost-out in selling and administration, but there is no pricing power (net price about -2 points a year), the gearing bites in reverse on expiries (85% of lost sales), financial leverage is modest and rising interest already cut EPS growth below operating profit growth in Q3, and an adverse failed-trial-to-deal loop dilutes margin. EPS grows about 1.5 times sales over the forecast years (6.7% against 4.4%), below the typical twice, so strong operating leverage alone places it in the upper 50s.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

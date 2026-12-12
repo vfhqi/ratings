@@ -1,6 +1,6 @@
 {
  "ticker": "HTO-GR",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -4651,7 +4651,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "The structure has real gearing: 61-66% of cash costs are fixed, price drops through at about 95% (the 2.6% step was worth EUR 20-24m) and 1% of core service revenue is about 2.1% of EPS, with a reinforcing capital-return loop (cancelled buybacks) and an unused leverage option (1.5x would add about 23% to EPS). But pricing is nominal catch-up proven once in mobile and contradicted in fixed, and negative leverage on high-margin wholesale and a filling rival venture now roughly match the positive, so the gears show up as margin mix and per-share mechanics rather than outsized profit growth; above the ordinary mix, below the 75 level of operating leverage proven in both directions.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

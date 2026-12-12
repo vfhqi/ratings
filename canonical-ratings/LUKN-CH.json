@@ -1,6 +1,6 @@
 {
  "ticker": "LUKN-CH",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Costs are about 51% of income and largely fixed within a year, so the arithmetic gearing is about 2x, but the record shows it absent: 2021-25 costs grew 6.0% a year against income 4.4% and the cost-income ratio rose from 42.9% to 46.1%, with Q3 2026 costs catching up again. Financial leverage is capped by the owner (the 2023 equity issue turned 17% profit growth into 2.5% EPS growth), pricing power is moderate and the one feedback loop (fees hedging the spread) stabilises rather than amplifies, so forecast EPS grows roughly in line with income (about 4% on 4%): below the ordinary mix, above a model with no fixed block.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",

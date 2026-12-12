@@ -1,6 +1,6 @@
 {
  "ticker": "SPG-DE",
- "generated": "2026-12-12 09:16:31",
+ "generated": "2026-12-12 17:46:10",
  "builder": "build-canonical-ratings.py 1.9",
  "rule": {
   "bands": "A above 90%; B+ above 82.5% to 90%; B above 75% to 82.5%; C+ above 66.67% to 75%; C above 58.33% to 66.67%; C- above 50% to 58.33%; D above 25% to 50%; F up to 25%",
@@ -205,7 +205,7 @@
    "scale_tag": "rater-v3",
    "writer_score": null,
    "reason": "Several gears are present: real price rises held on transformative agreements (3% to 5% against 1% to 2% on subscriptions), a largely fixed, digital cost base with free content, a defined cost-out programme (ACDCx EUR 37m) and falling interest from deleveraging, plus reinforcing loops (volume lifts impact factors, scale funds verification). But the proven conversion is modest (6% revenue to about 8% operating profit and 10% EPS, below the Universe's typical 2x), pricing is capped where library budgets bind, and the dollar-revenue, sterling-cost mismatch works against margin, so it sits between the ordinary mix and the two-gear 75.",
-   "title": "Pricing power, leverage, cost control, feedback loops",
+   "title": "Down-the-P&L Sales-to-EPS Leverage: pricing power, operating leverage, financial leverage, cost-out scope, feedback loops",
    "kind": "memo topic",
    "layer": "the memo",
    "group": "the twelve topics",
