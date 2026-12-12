@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 07:22:10",
+ "generated": "2026-12-12 07:46:11",
  "clock": "the computer that ran the builder (UK time on Richard's PC)",
  "builder": "build-canonical-ratings.py 1.8",
  "rule": {
@@ -26,10 +26,7 @@
   "stocks_from_triaging_memos": 222,
   "graded_cells": 23070
  },
- "problems": [
-  "unreadable card C:\\Users\\richb\\Documents\\COWORK\\briefings\\new-memo-conveyor\\cards\\2026-12-11-224749-ate-fr-tri.json",
-  "unreadable card C:\\Users\\richb\\Documents\\COWORK\\briefings\\new-memo-conveyor\\in-hand\\2026-12-11-055138-cfr-ch-tri.json"
- ],
+ "problems": [],
  "items": {
   "Q:1:C-01": {
    "kind": "question",
