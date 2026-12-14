@@ -3,7 +3,7 @@
  "files": {
   "AZA-SE": {
    "file": "AZA-SE.json",
-   "bytes": 551130,
+   "bytes": 551131,
    "warnings": []
   },
   "CARL.B-DK": {
@@ -13,17 +13,17 @@
   },
   "CVSG-GB": {
    "file": "CVSG-GB.json",
-   "bytes": 631530,
+   "bytes": 631529,
    "warnings": []
   },
   "FEVR-GB": {
    "file": "FEVR-GB.json",
-   "bytes": 630557,
+   "bytes": 630559,
    "warnings": []
   },
   "HTWS-GB": {
    "file": "HTWS-GB.json",
-   "bytes": 571024,
+   "bytes": 571032,
    "warnings": [
     "sell-side eps: not joined: no monthly value within 40 days before the first daily reading",
     "sell-side ebitda: not joined: no monthly value within 40 days before the first daily reading",
@@ -32,12 +32,12 @@
   },
   "IMCD-NL": {
    "file": "IMCD-NL.json",
-   "bytes": 679367,
+   "bytes": 679371,
    "warnings": []
   },
   "EKTA.B-SE": {
    "file": "EKTA_B-SE.json",
-   "bytes": 671884,
+   "bytes": 671901,
    "warnings": [
     "sell-side eps: not joined: the daily file's value a month earlier (4.3327) differs from the 2026-08-31 month-end (4.4044) by -1.6%, so the two are on different bases",
     "sell-side tp: not joined: the daily file's value a month earlier (57.6063) differs from the 2026-08-31 month-end (58.5133) by -1.6%, so the two are on different bases"
@@ -45,22 +45,22 @@
   },
   "HTRO-SE": {
    "file": "HTRO-SE.json",
-   "bytes": 560332,
+   "bytes": 560328,
    "warnings": []
   },
   "SDIP.B-SE": {
    "file": "SDIP_B-SE.json",
-   "bytes": 568664,
+   "bytes": 568662,
    "warnings": []
   },
   "HFG-GB": {
    "file": "HFG-GB.json",
-   "bytes": 565448,
+   "bytes": 565463,
    "warnings": []
   },
   "IDL-FR": {
    "file": "IDL-FR.json",
-   "bytes": 602842,
+   "bytes": 602846,
    "warnings": []
   },
   "ART-ES": {
@@ -77,5 +77,5 @@
   "EKTA.B-SE: sell-side eps: not joined: the daily file's value a month earlier (4.3327) differs from the 2026-08-31 month-end (4.4044) by -1.6%, so the two are on different bases",
   "EKTA.B-SE: sell-side tp: not joined: the daily file's value a month earlier (57.6063) differs from the 2026-08-31 month-end (58.5133) by -1.6%, so the two are on different bases"
  ],
- "seconds": 473.4
+ "seconds": 67.5
 }
