@@ -3,41 +3,55 @@
  "files": {
   "AZA-SE": {
    "file": "AZA-SE.json",
-   "bytes": 551534,
+   "bytes": 551635,
    "warnings": []
   },
   "CARL.B-DK": {
    "file": "CARL_B-DK.json",
-   "bytes": 554545,
+   "bytes": 554649,
    "warnings": []
   },
   "CVSG-GB": {
    "file": "CVSG-GB.json",
-   "bytes": 633485,
+   "bytes": 633586,
    "warnings": []
+  },
+  "MILDEF-SE": {
+   "file": "MILDEF-SE.json",
+   "bytes": 542844,
+   "warnings": [
+    "no block for this holding in the APM PMS Q&A SOP note APM-PMS-QA-SOP-2026-12-15-the-session-run-on-monday-on-the-14-dec-close.md"
+   ]
   },
   "FEVR-GB": {
    "file": "FEVR-GB.json",
-   "bytes": 632220,
+   "bytes": 632324,
    "warnings": []
   },
   "HTWS-GB": {
    "file": "HTWS-GB.json",
-   "bytes": 571822,
+   "bytes": 571924,
    "warnings": [
     "sell-side eps: not joined: no monthly value within 40 days before the first daily reading",
     "sell-side ebitda: not joined: no monthly value within 40 days before the first daily reading",
     "sell-side sales: not joined: no monthly value within 40 days before the first daily reading"
    ]
   },
+  "KNOS-GB": {
+   "file": "KNOS-GB.json",
+   "bytes": 609998,
+   "warnings": [
+    "no block for this holding in the APM PMS Q&A SOP note APM-PMS-QA-SOP-2026-12-15-the-session-run-on-monday-on-the-14-dec-close.md"
+   ]
+  },
   "IMCD-NL": {
    "file": "IMCD-NL.json",
-   "bytes": 681122,
+   "bytes": 681225,
    "warnings": []
   },
   "EKTA.B-SE": {
    "file": "EKTA_B-SE.json",
-   "bytes": 672570,
+   "bytes": 672672,
    "warnings": [
     "sell-side eps: not joined: the daily file's value a month earlier (4.3327) differs from the 2026-08-31 month-end (4.4044) by -1.6%, so the two are on different bases",
     "sell-side tp: not joined: the daily file's value a month earlier (57.6063) differs from the 2026-08-31 month-end (58.5133) by -1.6%, so the two are on different bases"
@@ -45,37 +59,39 @@
   },
   "HTRO-SE": {
    "file": "HTRO-SE.json",
-   "bytes": 559782,
+   "bytes": 559890,
    "warnings": []
   },
   "SDIP.B-SE": {
    "file": "SDIP_B-SE.json",
-   "bytes": 569237,
+   "bytes": 569337,
    "warnings": []
   },
   "HFG-GB": {
    "file": "HFG-GB.json",
-   "bytes": 566000,
+   "bytes": 566101,
    "warnings": []
   },
   "IDL-FR": {
    "file": "IDL-FR.json",
-   "bytes": 603996,
+   "bytes": 603983,
    "warnings": []
   },
   "ART-ES": {
    "file": "ART-ES.json",
-   "bytes": 600459,
+   "bytes": 600561,
    "warnings": []
   }
  },
  "failed": [],
  "warnings": [
+  "MILDEF-SE: no block for this holding in the APM PMS Q&A SOP note APM-PMS-QA-SOP-2026-12-15-the-session-run-on-monday-on-the-14-dec-close.md",
   "HTWS-GB: sell-side eps: not joined: no monthly value within 40 days before the first daily reading",
   "HTWS-GB: sell-side ebitda: not joined: no monthly value within 40 days before the first daily reading",
   "HTWS-GB: sell-side sales: not joined: no monthly value within 40 days before the first daily reading",
+  "KNOS-GB: no block for this holding in the APM PMS Q&A SOP note APM-PMS-QA-SOP-2026-12-15-the-session-run-on-monday-on-the-14-dec-close.md",
   "EKTA.B-SE: sell-side eps: not joined: the daily file's value a month earlier (4.3327) differs from the 2026-08-31 month-end (4.4044) by -1.6%, so the two are on different bases",
   "EKTA.B-SE: sell-side tp: not joined: the daily file's value a month earlier (57.6063) differs from the 2026-08-31 month-end (58.5133) by -1.6%, so the two are on different bases"
  ],
- "seconds": 111.0
+ "seconds": 84.6
 }
