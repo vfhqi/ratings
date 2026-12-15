@@ -1,6 +1,6 @@
 {
  "source": "rs-dashboard.html",
- "current_week": "2026-12-14",
+ "current_week": "2026-12-15",
  "prior_week": "2026-10-16",
  "industry": {
   "A. Consumer staples": {
@@ -24,7 +24,7 @@
    "prior": "D"
   },
   "F. Defence": {
-   "current": "C",
+   "current": "B",
    "prior": "F"
   },
   "G. Financials": {
@@ -36,7 +36,7 @@
    "prior": "D"
   },
   "I. Transportation": {
-   "current": "B",
+   "current": "C",
    "prior": "A"
   },
   "J. Technology": {
@@ -74,7 +74,7 @@
    "prior": "B"
   },
   "A.2. Tobacco": {
-   "current": "C",
+   "current": "B",
    "prior": "C"
   },
   "A.4. Household products": {
@@ -82,7 +82,7 @@
    "prior": "C"
   },
   "A.5. Food retail": {
-   "current": "B",
+   "current": "C",
    "prior": "C"
   },
   "A.6. Food production": {
@@ -94,7 +94,7 @@
    "prior": "D"
   },
   "B.11. Biotech - clinical stage": {
-   "current": "D",
+   "current": "C",
    "prior": "F"
   },
   "B.3. Hospitals, clinics and care homes": {
@@ -118,7 +118,7 @@
    "prior": "D"
   },
   "B.8. Healthcare distribution and retail": {
-   "current": "C",
+   "current": "B",
    "prior": "D"
   },
   "C.1. Telecoms - MNOs": {
@@ -178,7 +178,7 @@
    "prior": "D"
   },
   "G.5. Digital investment and trading platforms": {
-   "current": "D",
+   "current": "F",
    "prior": "D"
   },
   "H.1. Luxury goods": {
@@ -190,7 +190,7 @@
    "prior": "F"
   },
   "H.12. Online classifieds/platforms": {
-   "current": "C",
+   "current": "B",
    "prior": "D"
   },
   "H.14. Automotive - retail, aftermarket, leasing and rental": {
@@ -214,7 +214,7 @@
    "prior": "C"
   },
   "H.3. Retail - general/physical": {
-   "current": "B",
+   "current": "A",
    "prior": "C"
   },
   "H.4. Retail - online and delivery platforms": {
@@ -222,7 +222,7 @@
    "prior": "A"
   },
   "H.6. Gambling - operators and B2B suppliers": {
-   "current": "F",
+   "current": "D",
    "prior": "F"
   },
   "H.9. Hotels, leisure and hospitality": {
@@ -230,7 +230,7 @@
    "prior": "C"
   },
   "I.1. Logistics": {
-   "current": "B",
+   "current": "C",
    "prior": "A"
   },
   "J.1. IT services - consulting": {
@@ -238,7 +238,7 @@
    "prior": "B"
   },
   "J.2. IT services - reselling": {
-   "current": "F",
+   "current": "D",
    "prior": "C"
   },
   "J.3. Fintech/payment processing": {
@@ -246,11 +246,11 @@
    "prior": "F"
   },
   "J.4. Software - B2B Enterprise": {
-   "current": "B",
+   "current": "C",
    "prior": "A"
   },
   "J.5. Software - VMS": {
-   "current": "C",
+   "current": "B",
    "prior": "C"
   },
   "J.7. Software - Computer games": {
@@ -270,7 +270,7 @@
    "prior": "C"
   },
   "K.11. Information services": {
-   "current": "B",
+   "current": "C",
    "prior": "C"
   },
   "K.3. Testing and inspection services": {
@@ -338,7 +338,7 @@
    "prior": "F"
   },
   "N.6. Real estate - developers and services": {
-   "current": "D",
+   "current": "F",
    "prior": "F"
   },
   "O.1. Industrial services": {
@@ -358,7 +358,7 @@
    "prior": "C"
   },
   "O.17. Engineered components, polymers and electronics manufacturing": {
-   "current": "C",
+   "current": "D",
    "prior": "B"
   },
   "O.18. Test, measurement, sensing and safety technology": {
@@ -386,7 +386,7 @@
    "prior": "C"
   },
   "P.1. Energy - downstream distribution": {
-   "current": "A",
+   "current": "B",
    "prior": "A"
   },
   "P.2. Energy - upstream E&P": {
