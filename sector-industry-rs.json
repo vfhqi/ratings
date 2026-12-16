@@ -1,6 +1,6 @@
 {
  "source": "rs-dashboard.html",
- "current_week": "2026-12-15",
+ "current_week": "2026-12-16",
  "prior_week": "2026-10-16",
  "industry": {
   "A. Consumer staples": {
@@ -24,7 +24,7 @@
    "prior": "D"
   },
   "F. Defence": {
-   "current": "B",
+   "current": "C",
    "prior": "F"
   },
   "G. Financials": {
@@ -36,7 +36,7 @@
    "prior": "D"
   },
   "I. Transportation": {
-   "current": "C",
+   "current": "B",
    "prior": "A"
   },
   "J. Technology": {
@@ -186,11 +186,11 @@
    "prior": "F"
   },
   "H.11. Airlines and travel": {
-   "current": "C",
+   "current": "D",
    "prior": "F"
   },
   "H.12. Online classifieds/platforms": {
-   "current": "B",
+   "current": "C",
    "prior": "D"
   },
   "H.14. Automotive - retail, aftermarket, leasing and rental": {
@@ -234,7 +234,7 @@
    "prior": "A"
   },
   "J.1. IT services - consulting": {
-   "current": "A",
+   "current": "B",
    "prior": "B"
   },
   "J.2. IT services - reselling": {
@@ -270,7 +270,7 @@
    "prior": "C"
   },
   "K.11. Information services": {
-   "current": "C",
+   "current": "B",
    "prior": "C"
   },
   "K.3. Testing and inspection services": {
@@ -294,7 +294,7 @@
    "prior": "A"
   },
   "M.10. Building materials - cement and aggregates": {
-   "current": "D",
+   "current": "F",
    "prior": "F"
   },
   "M.3. Chemicals - Specialty and industrial gases": {
@@ -322,7 +322,7 @@
    "prior": "F"
   },
   "N.2. Real estate - commercial landlords (offices and diversified)": {
-   "current": "F",
+   "current": "D",
    "prior": "F"
   },
   "N.3. Real estate - retail property": {
@@ -362,7 +362,7 @@
    "prior": "B"
   },
   "O.18. Test, measurement, sensing and safety technology": {
-   "current": "D",
+   "current": "C",
    "prior": "B"
   },
   "O.19. Diversified industrial groups": {
@@ -386,7 +386,7 @@
    "prior": "C"
   },
   "P.1. Energy - downstream distribution": {
-   "current": "B",
+   "current": "A",
    "prior": "A"
   },
   "P.2. Energy - upstream E&P": {
