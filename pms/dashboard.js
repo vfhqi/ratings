@@ -725,12 +725,16 @@
        non-Core classifications); m.betLines = it holds Speculative Bet tranches whose own lines are drawn. Before this one flag did both, so the
        Sell Criteria of Avanza, Carlsberg, Helios Towers and Hilton Food were greyed as information only although they sell those Core Investments. */
     m.betLines = !!Hd.probing; m.probing = (Hd.sell_info_only === undefined || Hd.sell_info_only === null) ? !!Hd.probing : !!Hd.sell_info_only;
-    m.status = (R.held_classification && R.held_classification.name) || classOf(R, m.probing).label;   /* Richard's six names first; D-PMS-V4-175 fallback from the tranches */ m.oneOff = !!R.one_off_in_out_link; m.order = R.order_state || '';
+    m.chartDesc = (R.held_classification && R.held_classification.name) || '';   /* FOUR-TYPES: the six names are descriptions of the chart */
+    m.status = (Hd.system && Hd.system.category) ? Hd.system.category : ((R.held_classification && R.held_classification.name) || classOf(R, m.probing).label);   /* Richard's six names first; D-PMS-V4-175 fallback from the tranches */ m.oneOff = !!R.one_off_in_out_link; m.order = R.order_state || '';
     /* 28-Oct-2026 (Richard: "I want to be able to per-stock dashboard for any stock in our universe"; Watson's Q2 = A, D-PMS-V4-102): a stock
        we do not hold has Sell Criteria 1 to 5 read as if held (the Master Dashboard's own readings), and no tranche, MA SL, 30% or item 10 rows */
     m.notHeld = !!R.not_held;
     /* AL-2026-12-07 (Part A, Investment Approach, Signed Off Dec-26): m.core = a Core Investment; m.partA = Part A's three Sell Criteria are the ones shown (a Core Investment, or a stock not held, which would be bought as one) */
-    m.core = !!(Hd.system && Hd.system.category === 'Core Investment'); m.plan = (Hd.system && Hd.system.plan) || null; m.partA = m.core || m.notHeld;
+    /* FOUR-TYPES-2026-12-16 (Position Entry and Exit Rules, section A2): every Type of Investment (and a holding awaiting Richard's type) is sold on the
+       three Sell Criteria, so every held stock takes the view that was a Core Investment's; m.typeKey picks the type's colour; m.betLines = extra stop-losses */
+    m.typeKey = (Hd.system && Hd.system.type_key) || (Hd.system && Hd.system.category ? 'awaiting' : null);
+    m.core = !m.notHeld && !!(Hd.system && Hd.system.category); m.plan = (Hd.system && Hd.system.plan) || null; m.partA = m.core || m.notHeld;
     m.asof = Hd._meta.asof; window.__PMS_ASOF = m.asof; m.lastFriday = Hd._meta.last_friday; m.lastME = Hd._meta.last_month_end;
     m.daily = Hd.daily; m.rs = Hd.rs; m.nub = Hd.nub; m.tranches = R.tranches || [];
     m.e = Hd.at_entry.length ? Hd.at_entry[0] : null;
@@ -869,8 +873,9 @@
   /* ------------------------------------------------------------------ text pieces */
   function stateWords(m) {
     if (m.core) { var po = (m.plan && m.plan.order_state) || '';
+      var xw = m.betLines && maWords(m) ? ' Extra stop-loss: ' + maWords(m).replace(/^./, function (c) { return c.toLowerCase(); }) : '';   /* FOUR-TYPES-2026-12-16 (rule 8) */
       if (/^SELL/.test(po)) return po;
-      return m.ahead && m.ahead.length ? 'No sell signal yet at the last readings of the three Sell Criteria. ' + m.earlyText : 'No sell signal from the three Sell Criteria of the Investment Approach, Signed Off Dec-26.'; }
+      return (m.ahead && m.ahead.length ? 'No sell signal yet at the last readings of the three Sell Criteria. ' + m.earlyText : 'No sell signal from the three Sell Criteria of the Investment Approach, Signed Off Dec-26.') + xw; }
     if (m.probing) return m.status + ': the 10-day stop-loss rule decides the sale. ' + maWords(m) + ' The six Sell Criteria are shown for information.';
     var ma = (m.betLines && !m.probing && maWords(m)) ? ' Its Speculative Bet tranches, each also on its own line under the 10-day stop-loss rule: ' + maWords(m).replace(/^./, function (c) { return c.toLowerCase(); }) : '';   /* 2-Nov-2026: MA SLs are retired for a full Core tranche; BET-IN-CORE-2026-11-19: a Bet tranche inside a Core Investment keeps its own line */
     var o = m.R.order_state_criteria != null ? m.R.order_state_criteria : m.order;
@@ -952,7 +957,7 @@
   window.PMS_LIST_WORDS = listWords;
   function renderHeader(el_, m) {
     var R = m.R, e = m.e, now = m.H.at_now || null;
-    var pill = m.probing ? 'blue' : /^AWAITING|^SELL|^MA SL/.test(m.order) || m.metCount || (m.ahead && m.ahead.length) ? 'red' : 'grey';
+    var pill = m.typeKey ? 't-' + m.typeKey : m.probing ? 'blue' : /^AWAITING|^SELL|^MA SL/.test(m.order) || m.metCount || (m.ahead && m.ahead.length) ? 'red' : 'grey';
     var c3 = m.c('C3'), c1 = m.c('C1'), c5 = m.c('C5');
     var add = R.add_rule || {};
     el_.innerHTML =
@@ -960,7 +965,7 @@
       '<div class="sub">' + esc(m.ind) + ' &middot; ' + esc(m.sec) + '</div>' +
       (listWords(m.H.system) ? '<div class="sub" style="font-weight:600;color:#1d4f3a">' + listWords(m.H.system) + '</div>' : '') +
       '<div class="sub mut">Cohort: ' + esc(m.coh || 'no named cohort') + '</div>' +
-      '<div style="margin-top:8px"><span class="pill ' + pill + '">' + esc(m.status) + '</span> ' + (m.oneOff ? '<span class="pill grey">held under your one-off in/out link</span>' : '') + '</div>' +
+      '<div style="margin-top:8px"><span class="pill ' + pill + '" title="Type of Investment (Position Entry and Exit Rules, section A2)">' + esc(m.status) + '</span> ' + (m.chartDesc && m.typeKey ? '<span class="pill grey" title="The chart\'s classification: a description only">chart: ' + esc(m.chartDesc) + '</span> ' : '') + (m.typeKey === 'awaiting' && Hd.system.type_suggested ? '<span class="mut" style="font-size:11.5px">Watson suggests ' + esc(Hd.system.type_suggested) + (Hd.system.type_suggested_why ? ': ' + esc(Hd.system.type_suggested_why) : '') + '</span> ' : '') + (m.oneOff ? '<span class="pill grey">held under your one-off in/out link</span>' : '') + '</div>' +
       '<div class="kv" style="margin-top:6px"><span class="k">Order sheet</span><span class="v">' + esc(stateWords(m)) + '</span></div></div>' +
       '<div class="kv"><span class="k">Position</span><span class="v"><span class="big">' + R.size_pct.toFixed(1) + '%</span> of capital now in ' + m.tranches.length + ' tranche' + (m.tranches.length === 1 ? '' : 's') + (R.ubs_weight_pct != null ? ' <span class="mut">(UBS: ' + R.ubs_weight_pct.toFixed(2) + '% on ' + fmtDY(R.ubs_asof) + (R.ubs_diff_pp != null && Math.abs(R.ubs_diff_pp) >= 0.3 ? '; the PMS book differs from UBS by ' + Math.abs(R.ubs_diff_pp).toFixed(2) + ' points on that date' : '') + ')</span>' : '') + '</span>' +
       '<span class="k">Tranches</span><span class="v">' + m.tranches.map(function (tr) { return 'tranche ' + tr.tranche_number + ': ' + tr.size_pct.toFixed(1) + '% now (' + (tr.entry_size_pct != null ? tr.entry_size_pct.toFixed(2) : '?') + '% at entry), bought ' + fmtDY(tr.entry_date) + (tr.entry_date_caution ? ' <span class="mut">(record start, not necessarily the purchase date)</span>' : ''); }).join('<br>') + '</span>' +
