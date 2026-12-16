@@ -901,6 +901,8 @@
     else if (/^(SELL|AWAITING)/.test(o)) { pill = /^AWAITING/.test(o) ? 'AWAITING REPLACEMENT' : 'SELL ON TUESDAY'; words = esc(o); }
     else if (m.ahead && m.ahead.length) { pill = aheadPill(m.ahead); words = '<b>No sell signal yet</b> at ' + SIXN(m) + '\'s last readings. ' + esc(m.earlyText); }
     else words = '<b>No sell signal</b> from any of ' + SIXN(m) + '.';
+    /* FOUR-TYPES-2026-12-16 (rules A2, rule 8): an extra stop-loss is named on the same line; a confirmed exit gets its own red pill */
+    if (m.core && m.betLines && maWords(m)) { var _mx = maTranches(m).filter(function (t) { return t.state === 'exit_confirmed'; }); if (_mx.length && !pill) pill = 'SELL TRANCHE' + (_mx.length > 1 ? 'S' : '') + ' (EXTRA STOP-LOSS)'; words += ' <b>Extra stop-loss:</b> ' + esc(maWords(m)); }
     return '<div class="sub orderline">' + (pill ? '<span class="pill red">' + esc(pill) + '</span> ' : '') + words + '</div>' +
       '<div class="sub">Room to add: ' + roomWords(m, m.R.add_rule || {}) + '</div>';
   }

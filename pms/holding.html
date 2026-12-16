@@ -262,8 +262,10 @@ body.so-open .so-pan{display:block} body.so-open{padding-right:250px;box-sizing:
     var held = !!T && hs.some(function (h) { return h.t === T; });
     var ux = (!held && T && IDX) ? IDX.stocks.filter(function (s) { return s.t === T; })[0] : null;
     /* D-PMS-V4-175: four groups by Richard's class names (11-Nov-2026), from each holding's tranches; a mixed holding under its Core class */
-    var groups = {}; hs.forEach(function (h) { var g = DU.classOf(h.reading, h.probing).group; (groups[g] = groups[g] || []).push(h); });
-    var GORDER = ['Reinforcing / Proven S2 Core Investments', 'Broadening / Early S2 Core Investments', 'Inflecting / S1\u2192S2 Speculative Bets', 'Bottoming / S1 Speculative Bets', 'Restarting Reinforcing / S3 Speculative Bets', 'Collapsing / S4 Speculative Bets', 'Core Middle Innings Investments', 'Early S2 Speculative Bets', 'S1 Speculative Bets', 'S3 Speculative Bets'];   /* SIX-NAMES-2026-11-14: the six names first; the old four as the fallback */
+    /* FOUR-TYPES-2026-12-16 (rules A2): grouped by the Type of Investment Richard named; the old class groups are the fallback */
+    var TG = function (c) { return /awaiting/i.test(c) ? 'Awaiting your Type of Investment' : c + 's'; };
+    var groups = {}; hs.forEach(function (h) { var g = h.category ? TG(h.category) : DU.classOf(h.reading, h.probing).group; (groups[g] = groups[g] || []).push(h); });
+    var GORDER = ['Core Investments', 'Probing Bets', 'Restarting Bets', 'Speculative Bets', 'Awaiting your Type of Investment', 'Reinforcing / Proven S2 Core Investments', 'Broadening / Early S2 Core Investments', 'Inflecting / S1\u2192S2 Speculative Bets', 'Bottoming / S1 Speculative Bets', 'Restarting Reinforcing / S3 Speculative Bets', 'Collapsing / S4 Speculative Bets', 'Core Middle Innings Investments', 'Early S2 Speculative Bets', 'S1 Speculative Bets', 'S3 Speculative Bets'];   /* SIX-NAMES-2026-11-14: the six names first; the old four as the fallback */
     Object.keys(groups).forEach(function (g) { if (GORDER.indexOf(g) < 0) GORDER.push(g); });   /* never drop a holding whose group is not listed */
     /* 19-Nov-2026 (Richard, Message 135): the Capital Deployment Priority lists (Notion's APM priority, High, Medium, Low) under the holdings */
     var PRI = ['High', 'Medium', 'Low'], pri = {}; if (IDX) IDX.stocks.forEach(function (s) { if (s.p && PRI.indexOf(s.p) >= 0) (pri[s.p] = pri[s.p] || []).push(s); });
@@ -435,7 +437,7 @@ body.so-open .so-pan{display:block} body.so-open{padding-right:250px;box-sizing:
       '<div class="sub">' + esc(m.ind) + ' &middot; ' + esc(m.sec) + ' &middot; cohort: ' + esc(m.coh || 'none named') + '</div>' +
       (window.PMS_LIST_WORDS && window.PMS_LIST_WORDS(m.H.system) ? '<div class="sub" style="font-weight:600;color:#1d4f3a">' + window.PMS_LIST_WORDS(m.H.system) + '</div>' : '') +   /* AL-2026-12-07 R5 */
       (m.notHeld ? '<div class="sub"><span class="pill grey">Not held</span> The three Sell Criteria are read as if it were bought today as a Core Investment; no tranches or stop-losses.</div>'
-        : '<div class="sub"><span class="pill ' + (m.probing ? 'blue' : 'grey') + '">' + esc(m.status) + '</span> <b>' + R.size_pct.toFixed(1) + '%</b> of capital now: ' + esc(trs) + '</div>' + DASH.orderLine(m));   /* 31-Oct-2026 (D-PMS-V4-126): what the rules do today, and the room to add, at the top */
+        : '<div class="sub"><span class="pill ' + (m.typeKey ? 't-' + m.typeKey : (m.probing ? 'blue' : 'grey')) + '" title="Type of Investment (Position Entry and Exit Rules, section A2)">' + esc(m.status) + '</span> ' + (m.chartDesc && m.typeKey && m.typeKey !== 'awaiting' ? '<span class="pill grey" title="The chart\'s classification: a description only (Position Entry and Exit Rules, section A2)">chart: ' + esc(m.chartDesc) + '</span> ' : '') + '<b>' + R.size_pct.toFixed(1) + '%</b> of capital now: ' + esc(trs) + '</div>' + DASH.orderLine(m));   /* 31-Oct-2026 (D-PMS-V4-126): what the rules do today, and the room to add, at the top */
   }
   /* items 6 and 7: the Master Dashboard's valuation chart itself, embedded (Richard, 27c: "The valuation charts should be the one from the master dashboard") */
   function valFrames() {

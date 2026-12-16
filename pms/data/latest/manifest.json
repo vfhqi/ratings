@@ -25,7 +25,7 @@
   },
   "FEVR-GB": {
    "file": "FEVR-GB.json",
-   "bytes": 634125,
+   "bytes": 634118,
    "warnings": []
   },
   "HTWS-GB": {
@@ -51,7 +51,7 @@
   },
   "EKTA.B-SE": {
    "file": "EKTA_B-SE.json",
-   "bytes": 675098,
+   "bytes": 675103,
    "warnings": [
     "sell-side eps: not joined: the daily file's value a month earlier (4.3327) differs from the 2026-08-31 month-end (4.4044) by -1.6%, so the two are on different bases",
     "sell-side tp: not joined: the daily file's value a month earlier (57.6063) differs from the 2026-08-31 month-end (58.5133) by -1.6%, so the two are on different bases"
@@ -59,7 +59,7 @@
   },
   "HTRO-SE": {
    "file": "HTRO-SE.json",
-   "bytes": 560228,
+   "bytes": 560234,
    "warnings": []
   },
   "SDIP.B-SE": {
@@ -93,5 +93,5 @@
   "EKTA.B-SE: sell-side eps: not joined: the daily file's value a month earlier (4.3327) differs from the 2026-08-31 month-end (4.4044) by -1.6%, so the two are on different bases",
   "EKTA.B-SE: sell-side tp: not joined: the daily file's value a month earlier (57.6063) differs from the 2026-08-31 month-end (58.5133) by -1.6%, so the two are on different bases"
  ],
- "seconds": 95.3
+ "seconds": 115.6
 }

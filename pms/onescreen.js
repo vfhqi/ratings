@@ -159,14 +159,14 @@
     var R = m.R;
     document.getElementById('os-nm').innerHTML = DU.esc(m.name) + ' <span class="tk">' + DU.esc(m.t) + '</span>';
     document.getElementById('os-hsub').innerHTML = DU.esc(m.ind) + ' &middot; ' + DU.esc(m.sec) + ' &middot; ' + (m.notHeld ? '<span class="pill grey os-pill">Not held</span>'
-      : '<span class="pill ' + (m.probing ? 'blue' : 'grey') + ' os-pill">' + DU.esc(m.status) + '</span> <b>' + R.size_pct.toFixed(2) + '%</b> of capital now, ' + m.tranches.length + ' tranche' + (m.tranches.length === 1 ? '' : 's'));
+      : '<span class="pill ' + (m.typeKey ? 't-' + m.typeKey : (m.probing ? 'blue' : 'grey')) + ' os-pill" title="Type of Investment (Position Entry and Exit Rules, section A2)">' + DU.esc(m.status) + '</span> <b>' + R.size_pct.toFixed(2) + '%</b> of capital now, ' + m.tranches.length + ' tranche' + (m.tranches.length === 1 ? '' : 's'));
     /* 11-Nov-2026 (D-PMS-V4-167): relative price against its 52W high, moved here from panel 2: today's distance and Sell Criterion 5's
        month-end reading (the one the rule acts on); red when today's distance is beyond the (25%) sell line */
     var rdT = null; for (var ri = m.daily.length - 1; ri >= 0; ri--) if (m.daily[ri] && m.daily[ri].rdh != null) { rdT = m.daily[ri].rdh; break; }
     var c5 = ((R && R.criteria) || []).filter(function (c) { return c.id === 'C5'; })[0], par = function (v) { return v >= 0 ? 'at' : '(' + Math.round(-v * 100) + '%) below'; };
     var sysx = (m.H && m.H.system) || m.system, exx = (m.H && m.H.exit_est) || m.exit_est || [];
     var scn = function (n) { return ({ 1: 'Weakening stock, weak sector', 2: 'Weak stock, Sell-side downgrades', 3: '30% from in-peak' })[n] || ('Sell Criterion ' + n); };   /* AP-2026-12-08: Richard's names (request #2) */
-    if (sysx && sysx.category === 'Core Investment') {   /* SC12-EST-2026-12-07: a Core Investment's three Sell Criteria in the header, in place of old Sell Criterion 5 */
+    if (sysx && sysx.category) {   /* FOUR-TYPES-2026-12-16: every type has the three Sell Criteria */   /* SC12-EST-2026-12-07: a Core Investment's three Sell Criteria in the header, in place of old Sell Criterion 5 */
       var pl = sysx.plan || {}, bits = exx.filter(function (e) { return e.level; }).map(function (e) { return '<span title="' + String(e.other_half + '; ' + e.note).replace(/"/g, '&quot;') + '" style="color:' + (e.other_half_met_today ? C.red : 'inherit') + '">' + scn(e.n) + ' at about <b>' + e.level + '</b> (' + e.pct_fall + '% below; ' + (e.other_half_met_today ? 'other half met' : 'other half not met') + ')</span>'; });
       exx.filter(function (e) { return !e.level && e.why_none === 'already below'; }).forEach(function (e) { bits.push('<span style="color:' + C.red + '">' + scn(e.n) + ': Stock RS already below ' + e.stock_rs_below + '</span>'); });
       if (pl.sell_criterion_3_level) bits.push(scn(3) + ' at <b>' + pl.sell_criterion_3_level + '</b> (' + pl.pct_fall_to_sell_criterion_3_level + '% below)');
