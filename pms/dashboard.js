@@ -618,8 +618,9 @@
   function dueWords(xs, asof) {
     var g = {}; xs.forEach(function (x) { (g[x.d] = g[x.d] || []).push(x.n); });
     var ds = Object.keys(g).sort(), past = ds.every(function (d) { return d < asof; });
-    if (past) return 'The rule\'s sale fell due at the Tuesday session of ' + ds.map(function (d) { return fmtD(d) + ' (' + trList(g[d]) + ')'; }).join(' and of ') + ', and has not been made.';
-    return 'The rule sells ' + ds.map(function (d) { return trList(g[d]) + ' at the Tuesday session of ' + fmtD(d); }).join(' and ') + '.';
+    var wd = function (d) { var dd = new Date(d + 'T12:00:00Z'); return ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'][dd.getUTCDay()]; };   /* FOUR-TYPES-2026-12-16: the session's own weekday (an extra stop-loss sells at the next session) */
+    if (past) return 'The rule\'s sale fell due at the session of ' + ds.map(function (d) { return wd(d) + ' ' + fmtD(d) + ' (' + trList(g[d]) + ')'; }).join(' and of ') + ', and has not been made.';
+    return 'The rule sells ' + ds.map(function (d) { return trList(g[d]) + ' at the session of ' + wd(d) + ' ' + fmtD(d); }).join(' and ') + '.';
   }
   function maRowText(t, now) {
     if (t.state === 'exit_confirmed') {
