@@ -520,7 +520,7 @@ select.kind-select.kind-speculative { color: #7e22ce; border-left: 4px solid #7e
   --blue: #2a4f9e; --blue-bg: rgba(42,79,158,0.08);
   --purple: #6f3fae; --purple-bg: rgba(111,63,174,0.08);
   --border: #dde2ea;
-  --k-core: #2a4f9e; --k-probing: #c4581a; --k-spec: #7a3fb0;
+  --k-core: #2a4f9e; --k-probing: #c4581a; --k-spec: #7a3fb0; --k-restart: #1f7a5a; --k-await: #8a8a8a;
   --font: 'Segoe UI Variable Text', 'Segoe UI Variable', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif;
   --font-display: 'Segoe UI Variable Display', 'Segoe UI Variable', 'Segoe UI', 'Inter', system-ui, sans-serif;
   --mono: 'Segoe UI Variable Text', 'Segoe UI Variable', 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif;
@@ -669,10 +669,14 @@ select.kind-select.kind-speculative { color: var(--k-spec); border-left: 4px sol
 .kind-pill.kind-core { background: var(--k-core); }
 .kind-pill.kind-probing { background: var(--k-probing); }
 .kind-pill.kind-speculative { background: var(--k-spec); }
+.kind-pill.kind-restarting { background: var(--k-restart); }
+.kind-pill.kind-awaiting { background: var(--k-await); }
 .kind-text { font-size: 11px; font-weight: 600; }
 .kind-text.kind-core { color: var(--k-core); }
 .kind-text.kind-probing { color: var(--k-probing); }
 .kind-text.kind-speculative { color: var(--k-spec); }
+.kind-text.kind-restarting { color: var(--k-restart); }
+.kind-text.kind-awaiting { color: var(--k-await); }
 
 /* --- Portfolio overview --- */
 .portfolio-section { margin: 12px 0 0; }
@@ -937,7 +941,7 @@ select.kind-select { width: 128px !important; font-size: 10px !important; paddin
     <section class="endnotes" id="notes-overview" style="display:none">
       <h2>Notes on the Portfolio overview</h2>
       <dl>
-        <div class="note"><dt>Type of investment</dt><dd>The bar at the left of each ticker shows the holding's category under the Investment System for Uptrending Markets (signed 4-Dec-2026): <span class="note-swatch" style="background:var(--k-core)"></span>Core Investment (sold only by the three Sell Criteria: Weakening stock, weak sector; Weak stock, Sell-side downgrades; 30% from in-peak; the whole holding, every tranche in it included) or <span class="note-swatch" style="background:var(--k-spec)"></span>Speculative Bet (each tranche keeps its stop-loss line).</dd></div>
+        <div class="note"><dt>Type of investment</dt><dd>The bar at the left of each ticker shows the holding's Type of Investment, as you named it (Position Entry and Exit Rules, section A2, 16-Dec-2026): <span class="note-swatch" style="background:var(--k-core)"></span>Core Investment (Proven Stage 2 / Reinforcing), <span class="note-swatch" style="background:var(--k-probing)"></span>Probing Bet (Stage 1 to Stage 2, possibly Inflecting; up to 25% of AUM), <span class="note-swatch" style="background:var(--k-restart)"></span>Restarting Bet (Stage 3, possibly restarting its Stage 2), <span class="note-swatch" style="background:var(--k-spec)"></span>Speculative Bet (not quite at the criteria for a Core Investment; up to 10% of AUM), or <span class="note-swatch" style="background:var(--k-await)"></span>awaiting your type. Every type is sold only by the three Sell Criteria (Weakening stock, weak sector; Weak stock, Sell-side downgrades; 30% from in-peak), the whole holding at the Tuesday session; a tranche marked "stop" also has an extra stop-loss on its line, which sells that tranche alone at the next session.</dd></div>
         <div class="note"><dt>Last 5 days and Last 20 days vs STOXX 600</dt><dd>The stock's price change over the last 5 (or 20) trading days relative to STOXX Europe 600: (1 + the stock's change) ÷ (1 + the index's change) − 1. <b>Green</b> is ahead of the index, <b>red</b> behind it. The shade deepens as the gap grows: no shade within 1 point over 5 days or 2 points over 20 days, full shade at 6 and 12 points.</dd></div>
         <div class="note"><dt>UBS % of AUM</dt><dd>UBS's own weight for the stock, from the latest UBS valuation (its date is above the table), rolled to the latest close. It shows in amber when it differs from the current % of AUM by 0.3 points or more; the Position manager shows the gap per tranche, with an <b>Align</b> button.</dd></div>
         <div class="note"><dt>Loss risk and weighted stop-loss distance</dt><dd><b>Loss risk</b> is the loss, in basis points of AUM, if every Speculative Bet tranche of the stock reached its stop-loss. Core Investment tranches count nothing here, because under the Investment System for Uptrending Markets a Core Investment has no stop-loss line: it is sold only by the three Sell Criteria (Weakening stock, weak sector; Weak stock, Sell-side downgrades; 30% from in-peak). <b>Weighted stop-loss distance</b> is the distance from the current price to the stop-loss, weighted by each of those tranches' % at entry.</dd></div>
@@ -2105,7 +2109,7 @@ function clearAllEdits() {
 // =====================================================================================================================
 var TRANCHE_KIND_LABEL = { core: 'Core Investment', probing: 'Speculative Bet', speculative: 'Speculative Bet' };
 var TRANCHE_KIND_ORDER = ['core', 'probing', 'speculative'];
-var TRANCHE_KIND_COLOUR = { core: '#2a4f9e', probing: '#c4581a', speculative: '#7a3fb0' };   // D-PMS-V4-154: refined   // blue, orange, purple
+var TRANCHE_KIND_COLOUR = { core: '#2a4f9e', probing: '#c4581a', speculative: '#7a3fb0', restarting: '#1f7a5a', awaiting: '#8a8a8a' };   // FOUR-TYPES-2026-12-16: + Restarting Bet green, awaiting grey   // D-PMS-V4-154: refined   // blue, orange, purple
 var KIND_DEFAULT_STOP = { core: '100D', probing: '50D', speculative: '50D' };
 var KIND_CAP_DECIMAL = { core: 0.06, probing: 0.03, speculative: 0.03 };   // PART-A-NEW-INVESTMENT-2026-12-05 (D-FPA-MW-55): a New Investment is about 5% of AUM (Part A rule 19), so 6% before the warning; was 4%   // a warning on entry only, never a block
 var NEW_ROW_KEY = '__new__';
@@ -2514,17 +2518,28 @@ function sysHolding(ticker) {
   if (S.holdings[ticker]) return S.holdings[ticker];
   var k = holdingKey(ticker); for (var x in S.holdings) { if (holdingKey(x) === k) return S.holdings[x]; } return null;
 }
+// FOUR-TYPES-2026-12-16 (Position Entry and Exit Rules, section A2, rules 5 to 8; Richard, 16-Dec-2026): every Type of Investment (Core Investment,
+// Probing Bet, Restarting Bet, Speculative Bet), and a holding awaiting Richard's type, is sold on the three Sell Criteria, the whole holding at the
+// Tuesday session, so sysIsCore() is now "sold as the System sells" for every held stock in pms-system-plan.js. A tranche keeps a live stop-loss
+// line only as an extra stop-loss (rule 8): a tranche marked extra_stop, or a Bet tranche of a holding whose type is not Core Investment ("Q1 A").
+// The Python twin is framework14_reader.py (extra_stop_live).
+var TYPE_NAMES = { core: 'Core Investment', probing: 'Probing Bet', restarting: 'Restarting Bet', speculative: 'Speculative Bet', awaiting: 'Type: awaiting Richard' };
+function sysTypeKey(ticker) { var h = sysHolding(ticker); return h ? (h.type_key || (h.category ? 'awaiting' : null)) : null; }
+function trancheExtraStop(ticker, t) {
+  var tk = sysTypeKey(ticker); if (!t) return false;
+  return t.extra_stop === true || (!!tk && tk !== 'core' && tk !== 'awaiting' && !trancheIsCore(t, ticker));
+}
 function sysIsCore(ticker) {
   if (!ticker) return false;
-  var h = sysHolding(ticker); if (h) return h.category === 'Core Investment';
+  var h = sysHolding(ticker); if (h) return !!h.category;
   if (sysOffer(ticker)) return true;   // PART-A-NEW-INVESTMENT-2026-12-05: bought today, before the nightly run records it as a Core Investment
   try { return holdingClassIsCore(invIdxOfTicker(ticker), ticker); } catch (e) { return false; }
 }
 function sysCategory(ticker) { var h = sysHolding(ticker); return h ? h.category : (sysIsCore(ticker) ? 'Core Investment' : null); }
-function sysSellDue(ticker) { var h = sysHolding(ticker); return !!(h && h.category === 'Core Investment' && h.plan && h.plan.sell_criteria_named && h.plan.sell_criteria_named.length); }
+function sysSellDue(ticker) { var h = sysHolding(ticker); return !!(h && h.category && h.plan && h.plan.sell_criteria_named && h.plan.sell_criteria_named.length); }
 function runTranche(ticker, key, t) {
   if (!trancheHeld(t)) return null;
-  if (sysIsCore(ticker)) {   // SYSTEM-CORE-2026-12-04: the lines are kept for display as information only (r.info), as for a Core tranche before
+  if (sysIsCore(ticker) && !trancheExtraStop(ticker, t)) {   // SYSTEM-CORE-2026-12-04; FOUR-TYPES-2026-12-16: every type; an extra stop-loss tranche is tested below
     var rs = runTester(ticker, t.target_size_pct, t.entry_date, stopMaFor(key, t, ticker), bufferFor(t), t.stop_history, t.promoted_at, key, true, null);
     if (rs && rs.ok) { rs.breach = null; rs.core200 = null; rs.own_line = false; rs.in_core = false; rs.system_core = true; }
     return rs;
@@ -2537,6 +2552,7 @@ function runTranche(ticker, key, t) {
   // BET-IN-CORE-2026-11-19 (D-PMS-V4-183; Richard, 18-Nov-2026: "If a probing or speculative bet tranche is within a core investment, then the tranche
   // also must adhered to those other exit criteria"): a Bet tranche in a holding classified as a Core Investment keeps its own line's verdict and is also
   // sold by the holding's 200-day line rule and the six Sell Criteria. The Python twin is framework14_reader.py and apm_pms_alignment.py core_200d_block.
+  if (r && r.ok && sysIsCore(ticker)) { r.extra_stop = true; return r; }   // FOUR-TYPES-2026-12-16 (rule 8): its own line sells this tranche alone; no 200-day line rule
   if (!own && !isCore && r && r.ok && holdingClassIsCore(invIdxOfTicker(ticker), ticker)) {
     r.in_core = true; r.core200 = core200Walk(ticker, core200StartFor(t, ticker) || CORE_200D_START);
   }
@@ -5403,7 +5419,7 @@ function renderPortfolioSection() {
         + '</tr>';
       return;
     }
-    var _sk = sysCategory(r.ticker) ? (sysCategory(r.ticker) === 'Core Investment' ? 'core' : 'speculative') : null;   // SYSTEM-CORE-2026-12-04
+    var _sk = sysTypeKey(r.ticker);   // FOUR-TYPES-2026-12-16: the holding's Type of Investment
     var kindBar = _sk ? 'linear-gradient(to bottom,' + TRANCHE_KIND_COLOUR[_sk] + ' 0%,' + TRANCHE_KIND_COLOUR[_sk] + ' 100%)' : r.kinds.length ? 'linear-gradient(to bottom,' + r.kinds.map(function (k, i) {
       var a = (i / r.kinds.length * 100).toFixed(0), b = ((i + 1) / r.kinds.length * 100).toFixed(0);
       return TRANCHE_KIND_COLOUR[k] + ' ' + a + '%,' + TRANCHE_KIND_COLOUR[k] + ' ' + b + '%';
@@ -5414,7 +5430,7 @@ function renderPortfolioSection() {
     html += '<tr>'
       + '<td class="al pf-ticker-cell" style="--kind-bar:' + kindBar + '"><span class="pf-ticker">' + esc(r.ticker) + '</span> <span class="ccy-tag">' + esc(r.currency) + '</span>'
       + '<div class="pf-kinds">' + (sysCategory(r.ticker)   // SYSTEM-CORE-2026-12-04: the holding's category under the System (Core Investment or Speculative Bet), not its tranche types
-          ? '<span class="kind-text kind-' + (sysCategory(r.ticker) === 'Core Investment' ? 'core' : 'speculative') + '" title="Category under the Investment System for Uptrending Markets (signed 4-Dec-2026)">' + esc(sysCategory(r.ticker)) + (sysSellDue(r.ticker) ? ' &middot; <b style="color:#8a1c14">sale due Tuesday</b>' : '') + '</span>'
+          ? '<span class="kind-text kind-' + _sk + '" title="Type of Investment (Position Entry and Exit Rules, section A2)">' + esc(sysCategory(r.ticker)) + (sysSellDue(r.ticker) ? ' &middot; <b style="color:#8a1c14">sale due Tuesday</b>' : '') + '</span>'
           : r.kinds.map(function (k) { return '<span class="kind-text kind-' + k + '">' + esc(TRANCHE_KIND_LABEL[k]) + '</span>'; }).join(' · ')) + '</div></td>'
       + '<td class="al pf-name">' + esc(r.name) + '</td>'
       + (hideAtEntry ? '' : '<td>' + pctNoSign1dp(r.deployed) + '</td>')
@@ -5851,7 +5867,7 @@ function renderTrancheRow(inv, invIdx, slotType, isFirstSlot, isPlaceholder, tot
   var bufferDecimal = bufferFor(edit);
   var r = null;
   if (!isPlaceholder && !isNew && trancheHeld(edit)) r = runTranche(ticker, slotType, edit);
-  var sysCore = !isPlaceholder && sysIsCore(ticker);   // SYSTEM-CORE-2026-12-04
+  var sysCore = !isPlaceholder && sysIsCore(ticker) && !trancheExtraStop(ticker, edit);   // SYSTEM-CORE-2026-12-04; FOUR-TYPES-2026-12-16: an extra stop-loss tranche shows its line
   var ownMarked = !isPlaceholder && !isNew && !sysCore && kind === 'core' && trancheOwnLineMarked(edit, ticker);   // CORE-OWN-LINE-2026-11-15
   var isCore = !isPlaceholder && (sysCore || (kind === 'core' && !(ownMarked && trancheOwnLine(edit, ticker))));   // a full Core Investment tranche: MA stop-losses shown greyed, not used
   var shadeCore = isCore && !ownMarked;   // a 200-day own line is the 200-day line rule: its line is not greyed
@@ -5914,7 +5930,9 @@ function renderTrancheRow(inv, invIdx, slotType, isFirstSlot, isPlaceholder, tot
   var num = (!isNew && !isPlaceholder) ? trancheNumber(invIdx, slotType) : null;
   // D-PMS-V4-159: the tranche's number before the drop-down, on the same line ("+" on the row for a new tranche)
   if (sysCore && !isNew && !isPlaceholder) {   // AJ-2026-12-07: under Part A every tranche of a Core Investment is part of it (rule 8)
-    cells += '<td class="al type-cell"><span class="tranche-no">' + (num || '') + '</span><span class="kind-pill kind-core">Core Investment</span></td>';
+    cells += '<td class="al type-cell"><span class="tranche-no">' + (num || '') + '</span><span class="kind-pill kind-' + (sysTypeKey(ticker) || 'core') + '">' + esc(TYPE_NAMES[sysTypeKey(ticker)] || 'Core Investment') + '</span></td>';
+  } else if (!isNew && !isPlaceholder && sysTypeKey(ticker)) {   // FOUR-TYPES-2026-12-16: a typed holding's tranche takes its type (rule 5); its extra stop-loss is set on Richard's word (rule 8), not here
+    cells += '<td class="al type-cell"><span class="tranche-no">' + (num || '') + '</span><span class="kind-pill kind-' + sysTypeKey(ticker) + '" title="Extra stop-loss on this tranche (Position Entry and Exit Rules, section A2, rule 8)">' + esc(TYPE_NAMES[sysTypeKey(ticker)]) + ' · stop</span></td>';
   } else {
   cells += '<td class="al type-cell"><span class="tranche-no" title="' + (isNew ? (isPlaceholder ? '' : 'New tranche') : (num ? 'Tranche ' + num : '')) + '">' + (isNew ? (isPlaceholder ? '' : '+') : (num || '')) + '</span><select class="edit-input kind-select kind-' + kind + '"' + dis
     + ' title="' + (isNew ? (isPlaceholder ? '' : 'New tranche: its type') : (num ? 'Tranche ' + num : '')) + '"'
@@ -6055,7 +6073,7 @@ function renderInvTotalsRow(inv, invIdx, view) {
     if (!trancheHeld(edit)) return;
     sumDeployed += edit.target_size_pct;   // D-PMS-190: counts regardless of price data
     if (!ticker) return;
-    if (!sysIsCore(ticker) && (!trancheIsCore(edit, ticker) || trancheOwnLine(edit, ticker))) anyStopRule = true;   // CORE-OWN-LINE-2026-11-15; SYSTEM-CORE-2026-12-04
+    if ((!sysIsCore(ticker) && (!trancheIsCore(edit, ticker) || trancheOwnLine(edit, ticker))) || trancheExtraStop(ticker, edit)) anyStopRule = true;   // FOUR-TYPES-2026-12-16   // CORE-OWN-LINE-2026-11-15; SYSTEM-CORE-2026-12-04
     var r = runTranche(ticker, key, edit);
     if (r && r.ok) { sumPnl += r.paper_pnl_aum || 0; sumRisk += r.loss_risk_aum || 0; sumValueAum += r.value_aum_pct || 0; }
   });
