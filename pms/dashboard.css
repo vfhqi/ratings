@@ -26,8 +26,8 @@ a { color:var(--blue); }
 .pill.grey { background:var(--bg3); color:var(--fg2); }
 /* FOUR-TYPES-2026-12-16: one colour per Type of Investment, the same on every PMS page */
 .pill.t-core { background:#d6e6f7; color:#0c447c; border-color:#a9c8ec; }
-.pill.t-probing { background:#d9f0e3; color:#1d6b3e; border-color:#a8d8bc; }
-.pill.t-restarting { background:#fbe9cf; color:#8a5300; border-color:#efcd96; }
+.pill.t-probing { background:#fbe5d6; color:#a8460f; border-color:#efbf9c; }
+.pill.t-restarting { background:#d9f0e3; color:#1f7a5a; border-color:#a8d8bc; }
 .pill.t-speculative { background:#efe2f7; color:#5b2a86; border-color:#d3b8e6; }
 .pill.t-awaiting { background:#eeeeee; color:#555; border:1px dashed #999; }
 .kv { font-size:12.5px; }
