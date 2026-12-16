@@ -6266,7 +6266,7 @@ function renderAlerts() {
     if (!ticker || sysSeen[holdingKey(ticker)] || !sysSellDue(ticker)) return;
     sysSeen[holdingKey(ticker)] = true;
     var p = sysHolding(ticker).plan;
-    alerts.push({ ticker: ticker, label: (sysCategory(ticker) || 'Core Investment') + ': the whole holding, every tranche',   // FOUR-TYPES-2026-12-16 tier: 'confirmed',
+    alerts.push({ ticker: ticker, label: (sysCategory(ticker) || 'Core Investment') + ': the whole holding, every tranche', tier: 'confirmed',   // FOUR-TYPES-2026-12-16: the holding's type
                   breach: { trigger: p.sell_criteria_named.join('; ') + (p.sale_first_due_session && p.sale_first_due_session < p.sale_next_session ? '; due since the Tuesday session of ' + fmtDate(p.sale_first_due_session) : '') + '; sell at the Tuesday session of', breach_date: p.sale_next_session } });
   });
   var el = document.getElementById('alertBanner');
