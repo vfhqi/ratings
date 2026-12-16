@@ -2492,7 +2492,9 @@ function trancheNumber(invIdx, key) {
 function trancheLabel(invIdx, key) {
   var t = getEdit(invIdx, key), ticker = effectiveTicker(CONFIG.investments[invIdx], invIdx);
   var n = trancheNumber(invIdx, key);
-  return (n ? 'Tranche ' + n : (isExited(t) ? 'Removed tranche' : 'Tranche')) + ' (' + TRANCHE_KIND_LABEL[trancheKind(t, ticker)] + ')';
+  var _tk = sysTypeKey(ticker);   // FOUR-TYPES-2026-12-16: the holding's type; "extra stop-loss" where the tranche has one (rule 8)
+  var _lab = (_tk && TYPE_NAMES[_tk]) ? TYPE_NAMES[_tk] + (trancheExtraStop(ticker, t) ? ', extra stop-loss' : '') : TRANCHE_KIND_LABEL[trancheKind(t, ticker)];
+  return (n ? 'Tranche ' + n : (isExited(t) ? 'Removed tranche' : 'Tranche')) + ' (' + _lab + ')';
 }
 // Never reuses a key, even after a tranche is deleted: the slot keeps a high-water mark (_t_seq), so a stale copy of a
 // deleted tranche elsewhere can never meet a different tranche under its old key.
@@ -5356,7 +5358,7 @@ function renderPortfolioSection() {
     + '<span><span class="pf-key-aum">X.X%</span> = % of AUM per tranche</span>'
     + '</span>';
   var legend = '<span class="pf-legend">'
-    + (window.PMS_SYSTEM ? '<span class="kind-pill kind-core">Core Investment</span><span class="kind-pill kind-speculative">Speculative Bet</span>'   // SYSTEM-CORE-2026-12-04: the two categories
+    + (window.PMS_SYSTEM ? ['core', 'probing', 'restarting', 'speculative'].map(function (k) { return '<span class="kind-pill kind-' + k + '" title="Type of Investment (Position Entry and Exit Rules, section A2)">' + TYPE_NAMES[k] + '</span>'; }).join('')   // FOUR-TYPES-2026-12-16: the four Types of Investment
        : TRANCHE_KIND_ORDER.map(function (k) { return '<span class="kind-pill kind-' + k + '">' + esc(TRANCHE_KIND_LABEL[k]) + '</span>'; }).join(''))
     + '<span class="pf-legend-sep"></span>'
     + '<span class="pf-legend-rel"><span class="pf-legend-sw" style="background:rgba(29,135,84,0.42)"></span>ahead of STOXX Europe 600</span>'
@@ -5403,7 +5405,7 @@ function renderPortfolioSection() {
     + '<th class="pf-sortable" data-sort-key="paperPnl">P&L AUM' + pfSortLabel('paperPnl') + '</th>'
     + '<th class="pf-sortable" data-sort-key="avgPriceMove">Average price change' + pfSortLabel('avgPriceMove') + '</th>'
     + '<th class="pf-sortable" data-sort-key="breachCount">Breach alerts' + pfSortLabel('breachCount') + '</th>'
-    + '<th class="pf-spark-header"><div class="pf-spark-header-wrap"><span class="pf-spark-header-title">Stop-loss distance per tranche (Speculative Bets; a Core Investment has no stop-loss line)</span>' + keyStrip + '</div></th>'
+    + '<th class="pf-spark-header"><div class="pf-spark-header-wrap"><span class="pf-spark-header-title">Stop-loss distance per tranche (extra stop-losses only; a tranche without one has no line)</span>' + keyStrip + '</div></th>'
     + '</tr></thead><tbody>';
   rows.forEach(function(r, _pfRowIdx) {
     if (r._is_placeholder) {
@@ -5918,8 +5920,8 @@ function renderTrancheRow(inv, invIdx, slotType, isFirstSlot, isPlaceholder, tot
       tickerCellHtml = '<span class="tk-line1" title="' + esc(displayName) + '">' + esc(displayName) + '</span>'
         + '<span class="tk-line2"><span class="tk-primary">' + esc(ticker) + '</span><span class="ccy-tag">' + esc(displayCurrency) + '</span>'
         + (pxTxt ? '<span class="tk-px" title="' + esc(pxTitle) + '"> · ' + pxTxt + '</span>' : '') + '</span>'
-        + (heldClassName(ticker) && kinds.length ? '' : '<span class="tk-line3">' + (kinds.length ? kindMarksHtml(kinds) : '<span class="val-muted">no tranche held</span>') + '</span>')   // PMS-2026-11-18: the coloured label is shown only where no classification is named
-        + (sysCategory(ticker) ? '<span class="tk-line4" title="' + esc('Category under the Investment System for Uptrending Markets (signed 4-Dec-2026): ' + sysCategory(ticker) + (heldClassName(ticker) ? '. Held classification recorded before the System: ' + heldClassName(ticker) : '')) + '">' + esc(sysCategory(ticker)) + '</span>' : (heldClassName(ticker) ? '<span class="tk-line4" title="Investment Classification (Position Entry and Exit Rules, 13-Nov-2026): ' + esc(heldClassName(ticker)) + '">' + esc(heldClassName(ticker)) + '</span>' : ''));   // SIX-NAMES-2026-11-14; SYSTEM-CORE-2026-12-04
+        + ((heldClassName(ticker) && kinds.length) || sysTypeKey(ticker) ? '' : '<span class="tk-line3">' + (kinds.length ? kindMarksHtml(kinds) : '<span class="val-muted">no tranche held</span>') + '</span>')   // PMS-2026-11-18: the coloured label is shown only where no classification is named
+        + (sysCategory(ticker) ? '<span class="tk-line4 kind-text kind-' + (sysTypeKey(ticker) || 'core') + '" title="' + esc('Type of Investment (Position Entry and Exit Rules, section A2): ' + sysCategory(ticker) + (heldClassName(ticker) ? '. Held classification recorded before the System: ' + heldClassName(ticker) : '')) + '">' + esc(sysCategory(ticker)) + '</span>' : (heldClassName(ticker) ? '<span class="tk-line4" title="Investment Classification (Position Entry and Exit Rules, 13-Nov-2026): ' + esc(heldClassName(ticker)) + '">' + esc(heldClassName(ticker)) + '</span>' : ''));   // SIX-NAMES-2026-11-14; SYSTEM-CORE-2026-12-04
     }
     var sev = isPlaceholder ? '' : stockSeverity(invIdx, ticker);
     cells += '<td class="al ticker-cell' + (sev ? ' tk-sev-' + sev : '') + (isPlaceholder ? '' : classCls(heldClassName(ticker))) + '" rowspan="' + (totalRowspan || 1) + '">' + tickerCellHtml + '</td>';
@@ -6264,7 +6266,7 @@ function renderAlerts() {
     if (!ticker || sysSeen[holdingKey(ticker)] || !sysSellDue(ticker)) return;
     sysSeen[holdingKey(ticker)] = true;
     var p = sysHolding(ticker).plan;
-    alerts.push({ ticker: ticker, label: 'Core Investment: the whole holding, every tranche', tier: 'confirmed',
+    alerts.push({ ticker: ticker, label: (sysCategory(ticker) || 'Core Investment') + ': the whole holding, every tranche',   // FOUR-TYPES-2026-12-16 tier: 'confirmed',
                   breach: { trigger: p.sell_criteria_named.join('; ') + (p.sale_first_due_session && p.sale_first_due_session < p.sale_next_session ? '; due since the Tuesday session of ' + fmtDate(p.sale_first_due_session) : '') + '; sell at the Tuesday session of', breach_date: p.sale_next_session } });
   });
   var el = document.getElementById('alertBanner');
@@ -6288,7 +6290,7 @@ function renderAlerts() {
   }
   if (!alerts.length) { el.className = 'alert-banner'; el.innerHTML = ''; return; }
   var _nConf = alerts.filter(function(a) { return a.tier === 'confirmed'; }).length;
-  var html = '<h2>⚠ SALES DUE (Core Investments: the three Sell Criteria of the Investment System for Uptrending Markets, Weakening stock, weak sector; Weak stock, Sell-side downgrades; 30% from in-peak, the whole holding at the Tuesday session; Speculative Bets: the 10-day stop-loss rule on each tranche\'s line) — ' + _nConf + ' exit' + (_nConf === 1 ? '' : 's') + ' confirmed, not yet sold; ' + (alerts.length - _nConf) + ' testing the MA</h2>';
+  var html = '<h2>⚠ SALES DUE (every Type of Investment: the three Sell Criteria, Weakening stock, weak sector; Weak stock, Sell-side downgrades; 30% from in-peak, the whole holding at the Tuesday session; an extra stop-loss: the 10-day stop-loss rule on that tranche\'s line, that tranche at the next session) — ' + _nConf + ' exit' + (_nConf === 1 ? '' : 's') + ' confirmed, not yet sold; ' + (alerts.length - _nConf) + ' testing the MA</h2>';
   alerts.forEach(function(a) {
     html += '<div class="alert-item">'
       + '<span class="alert-ticker">' + esc(a.ticker) + '</span>'
