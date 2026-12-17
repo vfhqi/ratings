@@ -1,6 +1,6 @@
 {
  "source": "rs-dashboard.html",
- "current_week": "2026-12-16",
+ "current_week": "2026-12-17",
  "prior_week": "2026-10-16",
  "industry": {
   "A. Consumer staples": {
@@ -32,7 +32,7 @@
    "prior": "C"
   },
   "H. Consumer discretionary": {
-   "current": "C",
+   "current": "D",
    "prior": "D"
   },
   "I. Transportation": {
@@ -52,7 +52,7 @@
    "prior": "F"
   },
   "M. Materials": {
-   "current": "D",
+   "current": "F",
    "prior": "C"
   },
   "N. Real assets": {
@@ -60,11 +60,11 @@
    "prior": "F"
   },
   "O. Industrials and capital goods": {
-   "current": "F",
+   "current": "D",
    "prior": "C"
   },
   "P. Energy, commodities and metals mining": {
-   "current": "D",
+   "current": "C",
    "prior": "A"
   }
  },
@@ -82,7 +82,7 @@
    "prior": "C"
   },
   "A.5. Food retail": {
-   "current": "C",
+   "current": "D",
    "prior": "C"
   },
   "A.6. Food production": {
@@ -214,7 +214,7 @@
    "prior": "C"
   },
   "H.3. Retail - general/physical": {
-   "current": "A",
+   "current": "B",
    "prior": "C"
   },
   "H.4. Retail - online and delivery platforms": {
@@ -234,7 +234,7 @@
    "prior": "A"
   },
   "J.1. IT services - consulting": {
-   "current": "B",
+   "current": "A",
    "prior": "B"
   },
   "J.2. IT services - reselling": {
@@ -258,7 +258,7 @@
    "prior": "D"
   },
   "J.8. Hardware": {
-   "current": "F",
+   "current": "D",
    "prior": "D"
   },
   "J.9. Semiconductors": {
@@ -270,7 +270,7 @@
    "prior": "C"
   },
   "K.11. Information services": {
-   "current": "B",
+   "current": "C",
    "prior": "C"
   },
   "K.3. Testing and inspection services": {
@@ -322,7 +322,7 @@
    "prior": "F"
   },
   "N.2. Real estate - commercial landlords (offices and diversified)": {
-   "current": "D",
+   "current": "F",
    "prior": "F"
   },
   "N.3. Real estate - retail property": {
@@ -358,7 +358,7 @@
    "prior": "C"
   },
   "O.17. Engineered components, polymers and electronics manufacturing": {
-   "current": "D",
+   "current": "C",
    "prior": "B"
   },
   "O.18. Test, measurement, sensing and safety technology": {
@@ -394,7 +394,7 @@
    "prior": "A"
   },
   "P.3. Energy - services and engineering contractors": {
-   "current": "C",
+   "current": "B",
    "prior": "B"
   },
   "P.4. Agriculture": {
