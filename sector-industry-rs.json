@@ -1,10 +1,10 @@
 {
  "source": "rs-dashboard.html",
- "current_week": "2026-12-17",
+ "current_week": "2026-12-18",
  "prior_week": "2026-10-16",
  "industry": {
   "A. Consumer staples": {
-   "current": "B",
+   "current": "C",
    "prior": "C"
   },
   "B. Healthcare": {
@@ -24,7 +24,7 @@
    "prior": "D"
   },
   "F. Defence": {
-   "current": "C",
+   "current": "B",
    "prior": "F"
   },
   "G. Financials": {
@@ -74,7 +74,7 @@
    "prior": "B"
   },
   "A.2. Tobacco": {
-   "current": "B",
+   "current": "C",
    "prior": "C"
   },
   "A.4. Household products": {
@@ -82,7 +82,7 @@
    "prior": "C"
   },
   "A.5. Food retail": {
-   "current": "D",
+   "current": "C",
    "prior": "C"
   },
   "A.6. Food production": {
@@ -94,7 +94,7 @@
    "prior": "D"
   },
   "B.11. Biotech - clinical stage": {
-   "current": "C",
+   "current": "F",
    "prior": "F"
   },
   "B.3. Hospitals, clinics and care homes": {
@@ -110,7 +110,7 @@
    "prior": "C"
   },
   "B.6. Medtech - capital goods": {
-   "current": "A",
+   "current": "B",
    "prior": "B"
   },
   "B.7. Pharma/biotech": {
@@ -150,7 +150,7 @@
    "prior": "D"
   },
   "F.2. Defence - Non-primes": {
-   "current": "B",
+   "current": "A",
    "prior": "F"
   },
   "G.1. Insurance": {
@@ -262,7 +262,7 @@
    "prior": "D"
   },
   "J.9. Semiconductors": {
-   "current": "F",
+   "current": "D",
    "prior": "B"
   },
   "K.1. Outsourced business services: facilities, security, catering, waste and support": {
@@ -270,7 +270,7 @@
    "prior": "C"
   },
   "K.11. Information services": {
-   "current": "C",
+   "current": "B",
    "prior": "C"
   },
   "K.3. Testing and inspection services": {
@@ -298,7 +298,7 @@
    "prior": "F"
   },
   "M.3. Chemicals - Specialty and industrial gases": {
-   "current": "B",
+   "current": "C",
    "prior": "A"
   },
   "M.4. Chemicals - Base": {
@@ -390,7 +390,7 @@
    "prior": "A"
   },
   "P.2. Energy - upstream E&P": {
-   "current": "C",
+   "current": "B",
    "prior": "A"
   },
   "P.3. Energy - services and engineering contractors": {
