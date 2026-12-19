@@ -3206,14 +3206,14 @@
       "market_cap_eur_bn": null,
       "stage": "Triaging",
       "status": "Active",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "last_updated_by": "quant_refresh",
       "pillars": {
         "p1_technical_momentum": "A",
         "p2_market_paradigm_fit": "C",
         "p3_fundamental_change": "C",
         "p4_building_blocks": "C",
-        "p5_ss_earnings_momentum": "B",
+        "p5_ss_earnings_momentum": "A",
         "p6_valuation": "D"
       },
       "investment_case": {
@@ -3235,7 +3235,7 @@
       },
       "interest_level": "medium",
       "_pipeline_source": "memo-pipeline/Station-6",
-      "_quant_refresh_at": "2026-12-18"
+      "_quant_refresh_at": "2026-12-19"
     },
     {
       "ticker": "ALIF.B-SE",
@@ -4194,14 +4194,14 @@
       "market_cap_eur_bn": null,
       "stage": "Triaging",
       "status": "Active",
-      "last_updated": "2026-12-15",
+      "last_updated": "2026-12-19",
       "last_updated_by": "quant_refresh",
       "pillars": {
         "p1_technical_momentum": "B",
         "p2_market_paradigm_fit": "C",
         "p3_fundamental_change": "B",
         "p4_building_blocks": "D",
-        "p5_ss_earnings_momentum": "C",
+        "p5_ss_earnings_momentum": "B",
         "p6_valuation": "B"
       },
       "investment_case": {
@@ -4223,7 +4223,7 @@
       },
       "interest_level": "medium",
       "_pipeline_source": "memo-pipeline/Station-6",
-      "_quant_refresh_at": "2026-12-15"
+      "_quant_refresh_at": "2026-12-19"
     },
     {
       "ticker": "HWDN-GB",
@@ -6968,10 +6968,10 @@
       "market_cap_eur_bn": null,
       "stage": "Triaging",
       "status": "Active",
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-19",
       "last_updated_by": "quant_refresh",
       "pillars": {
-        "p1_technical_momentum": "C",
+        "p1_technical_momentum": "A",
         "p2_market_paradigm_fit": "B",
         "p3_fundamental_change": "C",
         "p4_building_blocks": "C",
@@ -6999,7 +6999,7 @@
       "_pipeline_source": "memo-pipeline/Station-6",
       "_p6_refresh_at": "2026-12-12",
       "_p1_refresh_at": "2026-12-12",
-      "_quant_refresh_at": "2026-12-13"
+      "_quant_refresh_at": "2026-12-19"
     },
     {
       "ticker": "MMB-FR",
