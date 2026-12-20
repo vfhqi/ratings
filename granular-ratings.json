@@ -8056,7 +8056,7 @@
     {
      "code": "MR2",
      "label": "Earnings momentum",
-     "grade": "D",
+     "grade": "C",
      "anchor": ""
     },
     {
@@ -282704,7 +282704,7 @@
     {
      "code": "MR2",
      "label": "Sell-side earnings momentum",
-     "grade": "D",
+     "grade": "F",
      "anchor": "mr2-sell-side-earnings-momentum-d"
     },
     {
