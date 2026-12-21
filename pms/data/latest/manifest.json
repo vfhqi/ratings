@@ -13,7 +13,7 @@
   },
   "CVSG-GB": {
    "file": "CVSG-GB.json",
-   "bytes": 634945,
+   "bytes": 634950,
    "warnings": []
   },
   "MILDEF-SE": {
@@ -47,7 +47,7 @@
   },
   "EKTA.B-SE": {
    "file": "EKTA_B-SE.json",
-   "bytes": 675363,
+   "bytes": 675347,
    "warnings": [
     "sell-side eps: not joined: the daily file's value a month earlier (4.3327) differs from the 2026-08-31 month-end (4.4044) by -1.6%, so the two are on different bases",
     "sell-side tp: not joined: the daily file's value a month earlier (57.6063) differs from the 2026-08-31 month-end (58.5133) by -1.6%, so the two are on different bases"
@@ -55,7 +55,7 @@
   },
   "HTRO-SE": {
    "file": "HTRO-SE.json",
-   "bytes": 560720,
+   "bytes": 560727,
    "warnings": []
   },
   "SDIP.B-SE": {
@@ -87,5 +87,5 @@
   "EKTA.B-SE: sell-side eps: not joined: the daily file's value a month earlier (4.3327) differs from the 2026-08-31 month-end (4.4044) by -1.6%, so the two are on different bases",
   "EKTA.B-SE: sell-side tp: not joined: the daily file's value a month earlier (57.6063) differs from the 2026-08-31 month-end (58.5133) by -1.6%, so the two are on different bases"
  ],
- "seconds": 60.3
+ "seconds": 59.5
 }
