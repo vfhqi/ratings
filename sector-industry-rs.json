@@ -1,7 +1,7 @@
 {
  "source": "rs-dashboard.html",
- "current_week": "2026-12-18",
- "prior_week": "2026-10-16",
+ "current_week": "2026-12-21",
+ "prior_week": "2026-10-23",
  "industry": {
   "A. Consumer staples": {
    "current": "C",
@@ -9,7 +9,7 @@
   },
   "B. Healthcare": {
    "current": "A",
-   "prior": "D"
+   "prior": "B"
   },
   "C. Telecoms": {
    "current": "D",
@@ -17,7 +17,7 @@
   },
   "D. Infrastructure": {
    "current": "C",
-   "prior": "D"
+   "prior": "C"
   },
   "E. Utilities": {
    "current": "F",
@@ -45,7 +45,7 @@
   },
   "K. Professional, business and consumer services": {
    "current": "A",
-   "prior": "B"
+   "prior": "C"
   },
   "L. Media": {
    "current": "F",
@@ -53,7 +53,7 @@
   },
   "M. Materials": {
    "current": "F",
-   "prior": "C"
+   "prior": "D"
   },
   "N. Real assets": {
    "current": "F",
@@ -61,7 +61,7 @@
   },
   "O. Industrials and capital goods": {
    "current": "D",
-   "prior": "C"
+   "prior": "D"
   },
   "P. Energy, commodities and metals mining": {
    "current": "C",
@@ -70,7 +70,7 @@
  },
  "sector": {
   "A.1. Beverages": {
-   "current": "B",
+   "current": "C",
    "prior": "B"
   },
   "A.2. Tobacco": {
@@ -82,8 +82,8 @@
    "prior": "C"
   },
   "A.5. Food retail": {
-   "current": "C",
-   "prior": "C"
+   "current": "D",
+   "prior": "B"
   },
   "A.6. Food production": {
    "current": "D",
@@ -99,7 +99,7 @@
   },
   "B.3. Hospitals, clinics and care homes": {
    "current": "D",
-   "prior": "F"
+   "prior": "D"
   },
   "B.4. Pharma manufacturing services and supplies": {
    "current": "C",
@@ -110,24 +110,24 @@
    "prior": "C"
   },
   "B.6. Medtech - capital goods": {
-   "current": "B",
-   "prior": "B"
+   "current": "A",
+   "prior": "A"
   },
   "B.7. Pharma/biotech": {
    "current": "B",
-   "prior": "D"
+   "prior": "B"
   },
   "B.8. Healthcare distribution and retail": {
    "current": "B",
-   "prior": "D"
+   "prior": "C"
   },
   "C.1. Telecoms - MNOs": {
    "current": "D",
    "prior": "D"
   },
   "D.1. Infrastructure - transport and storage concessions": {
-   "current": "D",
-   "prior": "D"
+   "current": "C",
+   "prior": "C"
   },
   "D.3. Infrastructure - telecom towers": {
    "current": "C",
@@ -147,18 +147,18 @@
   },
   "F.1. Defence - Primes": {
    "current": "C",
-   "prior": "D"
+   "prior": "F"
   },
   "F.2. Defence - Non-primes": {
-   "current": "A",
+   "current": "B",
    "prior": "F"
   },
   "G.1. Insurance": {
    "current": "C",
-   "prior": "B"
+   "prior": "C"
   },
   "G.10. Asset and wealth managers": {
-   "current": "F",
+   "current": "D",
    "prior": "C"
   },
   "G.13. Banks": {
@@ -167,7 +167,7 @@
   },
   "G.2. Exchanges and brokers": {
    "current": "B",
-   "prior": "F"
+   "prior": "C"
   },
   "G.3. Specialist/Alternative Finance": {
    "current": "D",
@@ -175,11 +175,11 @@
   },
   "G.4. Holding companies": {
    "current": "C",
-   "prior": "D"
+   "prior": "C"
   },
   "G.5. Digital investment and trading platforms": {
-   "current": "F",
-   "prior": "D"
+   "current": "D",
+   "prior": "F"
   },
   "H.1. Luxury goods": {
    "current": "F",
@@ -190,8 +190,8 @@
    "prior": "F"
   },
   "H.12. Online classifieds/platforms": {
-   "current": "C",
-   "prior": "D"
+   "current": "B",
+   "prior": "C"
   },
   "H.14. Automotive - retail, aftermarket, leasing and rental": {
    "current": "C",
@@ -203,7 +203,7 @@
   },
   "H.16. Homebuilders": {
    "current": "D",
-   "prior": "F"
+   "prior": "D"
   },
   "H.17. Consumer products": {
    "current": "D",
@@ -222,7 +222,7 @@
    "prior": "A"
   },
   "H.6. Gambling - operators and B2B suppliers": {
-   "current": "D",
+   "current": "F",
    "prior": "F"
   },
   "H.9. Hotels, leisure and hospitality": {
@@ -238,7 +238,7 @@
    "prior": "B"
   },
   "J.2. IT services - reselling": {
-   "current": "D",
+   "current": "C",
    "prior": "C"
   },
   "J.3. Fintech/payment processing": {
@@ -246,12 +246,12 @@
    "prior": "F"
   },
   "J.4. Software - B2B Enterprise": {
-   "current": "C",
-   "prior": "A"
+   "current": "B",
+   "prior": "B"
   },
   "J.5. Software - VMS": {
    "current": "B",
-   "prior": "C"
+   "prior": "B"
   },
   "J.7. Software - Computer games": {
    "current": "F",
@@ -262,8 +262,8 @@
    "prior": "D"
   },
   "J.9. Semiconductors": {
-   "current": "D",
-   "prior": "B"
+   "current": "F",
+   "prior": "A"
   },
   "K.1. Outsourced business services: facilities, security, catering, waste and support": {
    "current": "C",
@@ -271,19 +271,19 @@
   },
   "K.11. Information services": {
    "current": "B",
-   "prior": "C"
+   "prior": "B"
   },
   "K.3. Testing and inspection services": {
    "current": "A",
    "prior": "B"
   },
   "K.5. Advertising and consulting services": {
-   "current": "B",
+   "current": "C",
    "prior": "C"
   },
   "K.9. Recruitment services": {
    "current": "A",
-   "prior": "B"
+   "prior": "A"
   },
   "L.1. Content, TV and other media": {
    "current": "F",
@@ -299,7 +299,7 @@
   },
   "M.3. Chemicals - Specialty and industrial gases": {
    "current": "C",
-   "prior": "A"
+   "prior": "B"
   },
   "M.4. Chemicals - Base": {
    "current": "F",
@@ -307,18 +307,18 @@
   },
   "M.6. Construction and infrastructure contractors": {
    "current": "D",
-   "prior": "F"
+   "prior": "D"
   },
   "M.7. Forestry, paper and packaging": {
    "current": "F",
-   "prior": "D"
+   "prior": "F"
   },
   "M.9. Steel and metals": {
-   "current": "F",
-   "prior": "C"
+   "current": "D",
+   "prior": "D"
   },
   "N.1. Real estate - residential landlords": {
-   "current": "D",
+   "current": "F",
    "prior": "F"
   },
   "N.2. Real estate - commercial landlords (offices and diversified)": {
@@ -343,30 +343,30 @@
   },
   "O.1. Industrial services": {
    "current": "C",
-   "prior": "D"
+   "prior": "C"
   },
   "O.13. Renewable energy equipment and installation": {
    "current": "F",
-   "prior": "B"
+   "prior": "C"
   },
   "O.15. Industrial and chemical distributors and technical trading": {
-   "current": "B",
-   "prior": "A"
+   "current": "C",
+   "prior": "B"
   },
   "O.16. Capital goods - trucks, rail and heavy vehicles": {
    "current": "D",
-   "prior": "C"
+   "prior": "D"
   },
   "O.17. Engineered components, polymers and electronics manufacturing": {
    "current": "C",
-   "prior": "B"
+   "prior": "D"
   },
   "O.18. Test, measurement, sensing and safety technology": {
-   "current": "C",
-   "prior": "B"
+   "current": "D",
+   "prior": "D"
   },
   "O.19. Diversified industrial groups": {
-   "current": "C",
+   "current": "B",
    "prior": "B"
   },
   "O.2. Building technology and products": {
@@ -375,15 +375,15 @@
   },
   "O.4. Electrical equipment, grid and automation": {
    "current": "F",
-   "prior": "D"
+   "prior": "F"
   },
   "O.7. Flow control, process and production machinery": {
    "current": "D",
-   "prior": "C"
+   "prior": "D"
   },
   "O.8. Mining, construction and material-handling equipment": {
    "current": "F",
-   "prior": "C"
+   "prior": "F"
   },
   "P.1. Energy - downstream distribution": {
    "current": "A",
@@ -399,11 +399,11 @@
   },
   "P.4. Agriculture": {
    "current": "F",
-   "prior": "F"
+   "prior": "D"
   },
   "P.5. Metals and mining": {
    "current": "F",
-   "prior": "C"
+   "prior": "D"
   }
  }
 }
