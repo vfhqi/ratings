@@ -3,7 +3,7 @@
  "files": {
   "AZA-SE": {
    "file": "AZA-SE.json",
-   "bytes": 553324,
+   "bytes": 553318,
    "warnings": []
   },
   "CARL.B-DK": {
@@ -13,17 +13,17 @@
   },
   "CVSG-GB": {
    "file": "CVSG-GB.json",
-   "bytes": 635818,
+   "bytes": 635822,
    "warnings": []
   },
   "MILDEF-SE": {
    "file": "MILDEF-SE.json",
-   "bytes": 547859,
+   "bytes": 547858,
    "warnings": []
   },
   "FEVR-GB": {
    "file": "FEVR-GB.json",
-   "bytes": 635190,
+   "bytes": 635187,
    "warnings": []
   },
   "HTWS-GB": {
@@ -37,7 +37,7 @@
   },
   "KNOS-GB": {
    "file": "KNOS-GB.json",
-   "bytes": 618420,
+   "bytes": 618419,
    "warnings": []
   },
   "IMCD-NL": {
@@ -47,7 +47,7 @@
   },
   "EKTA.B-SE": {
    "file": "EKTA_B-SE.json",
-   "bytes": 676472,
+   "bytes": 676473,
    "warnings": [
     "sell-side eps: not joined: the daily file's value a month earlier (4.3327) differs from the 2026-08-31 month-end (4.4044) by -1.6%, so the two are on different bases",
     "sell-side tp: not joined: the daily file's value a month earlier (57.6063) differs from the 2026-08-31 month-end (58.5133) by -1.6%, so the two are on different bases"
@@ -55,12 +55,12 @@
   },
   "HTRO-SE": {
    "file": "HTRO-SE.json",
-   "bytes": 561614,
+   "bytes": 561604,
    "warnings": []
   },
   "SDIP.B-SE": {
    "file": "SDIP_B-SE.json",
-   "bytes": 571038,
+   "bytes": 571022,
    "warnings": []
   },
   "HFG-GB": {
@@ -70,12 +70,12 @@
   },
   "IDL-FR": {
    "file": "IDL-FR.json",
-   "bytes": 606480,
+   "bytes": 606481,
    "warnings": []
   },
   "ART-ES": {
    "file": "ART-ES.json",
-   "bytes": 603523,
+   "bytes": 603536,
    "warnings": []
   }
  },
@@ -87,5 +87,5 @@
   "EKTA.B-SE: sell-side eps: not joined: the daily file's value a month earlier (4.3327) differs from the 2026-08-31 month-end (4.4044) by -1.6%, so the two are on different bases",
   "EKTA.B-SE: sell-side tp: not joined: the daily file's value a month earlier (57.6063) differs from the 2026-08-31 month-end (58.5133) by -1.6%, so the two are on different bases"
  ],
- "seconds": 96.7
+ "seconds": 70.2
 }
