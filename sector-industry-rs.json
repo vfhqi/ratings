@@ -1,6 +1,6 @@
 {
  "source": "rs-dashboard.html",
- "current_week": "2026-12-21",
+ "current_week": "2026-12-22",
  "prior_week": "2026-10-23",
  "industry": {
   "A. Consumer staples": {
@@ -12,11 +12,11 @@
    "prior": "B"
   },
   "C. Telecoms": {
-   "current": "D",
+   "current": "C",
    "prior": "F"
   },
   "D. Infrastructure": {
-   "current": "C",
+   "current": "D",
    "prior": "C"
   },
   "E. Utilities": {
@@ -52,7 +52,7 @@
    "prior": "F"
   },
   "M. Materials": {
-   "current": "F",
+   "current": "D",
    "prior": "D"
   },
   "N. Real assets": {
@@ -60,7 +60,7 @@
    "prior": "F"
   },
   "O. Industrials and capital goods": {
-   "current": "D",
+   "current": "F",
    "prior": "D"
   },
   "P. Energy, commodities and metals mining": {
@@ -78,7 +78,7 @@
    "prior": "C"
   },
   "A.4. Household products": {
-   "current": "C",
+   "current": "D",
    "prior": "C"
   },
   "A.5. Food retail": {
@@ -102,7 +102,7 @@
    "prior": "D"
   },
   "B.4. Pharma manufacturing services and supplies": {
-   "current": "C",
+   "current": "B",
    "prior": "C"
   },
   "B.5. Medtech - consumables": {
@@ -122,11 +122,11 @@
    "prior": "C"
   },
   "C.1. Telecoms - MNOs": {
-   "current": "D",
+   "current": "C",
    "prior": "D"
   },
   "D.1. Infrastructure - transport and storage concessions": {
-   "current": "C",
+   "current": "D",
    "prior": "C"
   },
   "D.3. Infrastructure - telecom towers": {
@@ -138,7 +138,7 @@
    "prior": "D"
   },
   "E.2. Utilities - integrated and multi-utilities": {
-   "current": "D",
+   "current": "F",
    "prior": "C"
   },
   "E.3. Utilities - renewable generators and developers": {
@@ -146,7 +146,7 @@
    "prior": "F"
   },
   "F.1. Defence - Primes": {
-   "current": "C",
+   "current": "B",
    "prior": "F"
   },
   "F.2. Defence - Non-primes": {
@@ -214,7 +214,7 @@
    "prior": "C"
   },
   "H.3. Retail - general/physical": {
-   "current": "B",
+   "current": "C",
    "prior": "C"
   },
   "H.4. Retail - online and delivery platforms": {
@@ -226,7 +226,7 @@
    "prior": "F"
   },
   "H.9. Hotels, leisure and hospitality": {
-   "current": "B",
+   "current": "C",
    "prior": "C"
   },
   "I.1. Logistics": {
@@ -242,7 +242,7 @@
    "prior": "C"
   },
   "J.3. Fintech/payment processing": {
-   "current": "F",
+   "current": "D",
    "prior": "F"
   },
   "J.4. Software - B2B Enterprise": {
@@ -278,7 +278,7 @@
    "prior": "B"
   },
   "K.5. Advertising and consulting services": {
-   "current": "C",
+   "current": "B",
    "prior": "C"
   },
   "K.9. Recruitment services": {
@@ -306,7 +306,7 @@
    "prior": "D"
   },
   "M.6. Construction and infrastructure contractors": {
-   "current": "D",
+   "current": "C",
    "prior": "D"
   },
   "M.7. Forestry, paper and packaging": {
@@ -334,7 +334,7 @@
    "prior": "F"
   },
   "N.5. Real estate - healthcare, student, storage, hotels and other specialist": {
-   "current": "F",
+   "current": "D",
    "prior": "F"
   },
   "N.6. Real estate - developers and services": {
@@ -366,11 +366,11 @@
    "prior": "D"
   },
   "O.19. Diversified industrial groups": {
-   "current": "B",
+   "current": "C",
    "prior": "B"
   },
   "O.2. Building technology and products": {
-   "current": "D",
+   "current": "F",
    "prior": "D"
   },
   "O.4. Electrical equipment, grid and automation": {
