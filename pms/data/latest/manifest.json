@@ -1,34 +1,34 @@
 {
- "asof": "2026-12-22",
+ "asof": "2026-12-23",
  "files": {
   "AZA-SE": {
    "file": "AZA-SE.json",
-   "bytes": 553652,
+   "bytes": 553324,
    "warnings": []
   },
   "CARL.B-DK": {
    "file": "CARL_B-DK.json",
-   "bytes": 557164,
+   "bytes": 556614,
    "warnings": []
   },
   "CVSG-GB": {
    "file": "CVSG-GB.json",
-   "bytes": 636226,
+   "bytes": 635818,
    "warnings": []
   },
   "MILDEF-SE": {
    "file": "MILDEF-SE.json",
-   "bytes": 548278,
+   "bytes": 547859,
    "warnings": []
   },
   "FEVR-GB": {
    "file": "FEVR-GB.json",
-   "bytes": 635515,
+   "bytes": 635190,
    "warnings": []
   },
   "HTWS-GB": {
    "file": "HTWS-GB.json",
-   "bytes": 572856,
+   "bytes": 572477,
    "warnings": [
     "sell-side eps: not joined: no monthly value within 40 days before the first daily reading",
     "sell-side ebitda: not joined: no monthly value within 40 days before the first daily reading",
@@ -37,17 +37,17 @@
   },
   "KNOS-GB": {
    "file": "KNOS-GB.json",
-   "bytes": 618744,
+   "bytes": 618420,
    "warnings": []
   },
   "IMCD-NL": {
    "file": "IMCD-NL.json",
-   "bytes": 685953,
+   "bytes": 685713,
    "warnings": []
   },
   "EKTA.B-SE": {
    "file": "EKTA_B-SE.json",
-   "bytes": 676809,
+   "bytes": 676472,
    "warnings": [
     "sell-side eps: not joined: the daily file's value a month earlier (4.3327) differs from the 2026-08-31 month-end (4.4044) by -1.6%, so the two are on different bases",
     "sell-side tp: not joined: the daily file's value a month earlier (57.6063) differs from the 2026-08-31 month-end (58.5133) by -1.6%, so the two are on different bases"
@@ -55,27 +55,27 @@
   },
   "HTRO-SE": {
    "file": "HTRO-SE.json",
-   "bytes": 561983,
+   "bytes": 561614,
    "warnings": []
   },
   "SDIP.B-SE": {
    "file": "SDIP_B-SE.json",
-   "bytes": 571600,
+   "bytes": 571038,
    "warnings": []
   },
   "HFG-GB": {
    "file": "HFG-GB.json",
-   "bytes": 569429,
+   "bytes": 569040,
    "warnings": []
   },
   "IDL-FR": {
    "file": "IDL-FR.json",
-   "bytes": 606923,
+   "bytes": 606480,
    "warnings": []
   },
   "ART-ES": {
    "file": "ART-ES.json",
-   "bytes": 603910,
+   "bytes": 603523,
    "warnings": []
   }
  },
@@ -87,5 +87,5 @@
   "EKTA.B-SE: sell-side eps: not joined: the daily file's value a month earlier (4.3327) differs from the 2026-08-31 month-end (4.4044) by -1.6%, so the two are on different bases",
   "EKTA.B-SE: sell-side tp: not joined: the daily file's value a month earlier (57.6063) differs from the 2026-08-31 month-end (58.5133) by -1.6%, so the two are on different bases"
  ],
- "seconds": 70.5
+ "seconds": 96.7
 }
