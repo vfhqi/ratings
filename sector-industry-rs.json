@@ -1,6 +1,6 @@
 {
  "source": "rs-dashboard.html",
- "current_week": "2026-12-22",
+ "current_week": "2026-12-23",
  "prior_week": "2026-10-23",
  "industry": {
   "A. Consumer staples": {
@@ -98,11 +98,11 @@
    "prior": "F"
   },
   "B.3. Hospitals, clinics and care homes": {
-   "current": "D",
+   "current": "C",
    "prior": "D"
   },
   "B.4. Pharma manufacturing services and supplies": {
-   "current": "B",
+   "current": "C",
    "prior": "C"
   },
   "B.5. Medtech - consumables": {
@@ -122,7 +122,7 @@
    "prior": "C"
   },
   "C.1. Telecoms - MNOs": {
-   "current": "C",
+   "current": "D",
    "prior": "D"
   },
   "D.1. Infrastructure - transport and storage concessions": {
@@ -154,7 +154,7 @@
    "prior": "F"
   },
   "G.1. Insurance": {
-   "current": "C",
+   "current": "B",
    "prior": "C"
   },
   "G.10. Asset and wealth managers": {
@@ -170,7 +170,7 @@
    "prior": "C"
   },
   "G.3. Specialist/Alternative Finance": {
-   "current": "D",
+   "current": "F",
    "prior": "F"
   },
   "G.4. Holding companies": {
@@ -226,7 +226,7 @@
    "prior": "F"
   },
   "H.9. Hotels, leisure and hospitality": {
-   "current": "C",
+   "current": "B",
    "prior": "C"
   },
   "I.1. Logistics": {
@@ -294,7 +294,7 @@
    "prior": "A"
   },
   "M.10. Building materials - cement and aggregates": {
-   "current": "F",
+   "current": "D",
    "prior": "F"
   },
   "M.3. Chemicals - Specialty and industrial gases": {
@@ -390,7 +390,7 @@
    "prior": "A"
   },
   "P.2. Energy - upstream E&P": {
-   "current": "B",
+   "current": "C",
    "prior": "A"
   },
   "P.3. Energy - services and engineering contractors": {
