@@ -1,6 +1,6 @@
 {
  "source": "rs-dashboard.html",
- "current_week": "2026-12-23",
+ "current_week": "2026-12-24",
  "prior_week": "2026-10-23",
  "industry": {
   "A. Consumer staples": {
@@ -118,7 +118,7 @@
    "prior": "B"
   },
   "B.8. Healthcare distribution and retail": {
-   "current": "B",
+   "current": "C",
    "prior": "C"
   },
   "C.1. Telecoms - MNOs": {
@@ -170,7 +170,7 @@
    "prior": "C"
   },
   "G.3. Specialist/Alternative Finance": {
-   "current": "F",
+   "current": "D",
    "prior": "F"
   },
   "G.4. Holding companies": {
@@ -190,7 +190,7 @@
    "prior": "F"
   },
   "H.12. Online classifieds/platforms": {
-   "current": "B",
+   "current": "A",
    "prior": "C"
   },
   "H.14. Automotive - retail, aftermarket, leasing and rental": {
@@ -266,7 +266,7 @@
    "prior": "A"
   },
   "K.1. Outsourced business services: facilities, security, catering, waste and support": {
-   "current": "C",
+   "current": "B",
    "prior": "C"
   },
   "K.11. Information services": {
@@ -294,7 +294,7 @@
    "prior": "A"
   },
   "M.10. Building materials - cement and aggregates": {
-   "current": "D",
+   "current": "F",
    "prior": "F"
   },
   "M.3. Chemicals - Specialty and industrial gases": {
@@ -334,7 +334,7 @@
    "prior": "F"
   },
   "N.5. Real estate - healthcare, student, storage, hotels and other specialist": {
-   "current": "D",
+   "current": "F",
    "prior": "F"
   },
   "N.6. Real estate - developers and services": {
@@ -370,7 +370,7 @@
    "prior": "B"
   },
   "O.2. Building technology and products": {
-   "current": "F",
+   "current": "D",
    "prior": "D"
   },
   "O.4. Electrical equipment, grid and automation": {
@@ -386,7 +386,7 @@
    "prior": "F"
   },
   "P.1. Energy - downstream distribution": {
-   "current": "A",
+   "current": "B",
    "prior": "A"
   },
   "P.2. Energy - upstream E&P": {
