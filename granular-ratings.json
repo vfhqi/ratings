@@ -62613,7 +62613,7 @@
     {
      "code": "MR2",
      "label": "Sell-side earnings momentum",
-     "grade": "B",
+     "grade": "C",
      "anchor": "mr2-sell-side-earnings-momentum-b"
     },
     {
@@ -105900,7 +105900,7 @@
     {
      "code": "MR2",
      "label": "Sell-side earnings momentum",
-     "grade": "B",
+     "grade": "C",
      "anchor": "mr2-sell-side-earnings-momentum-c"
     },
     {
@@ -137785,7 +137785,7 @@
     {
      "code": "MR2",
      "label": "Sell-side earnings momentum",
-     "grade": "C",
+     "grade": "D",
      "anchor": "mr2-sell-side-earnings-momentum-b"
     },
     {
@@ -148977,7 +148977,7 @@
     {
      "code": "MR2",
      "label": "Earnings momentum",
-     "grade": "C",
+     "grade": "D",
      "anchor": ""
     },
     {
