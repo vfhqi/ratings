@@ -3,7 +3,7 @@
  "files": {
   "AZA-SE": {
    "file": "AZA-SE.json",
-   "bytes": 553908,
+   "bytes": 553910,
    "warnings": []
   },
   "CARL.B-DK": {
@@ -23,7 +23,7 @@
   },
   "FEVR-GB": {
    "file": "FEVR-GB.json",
-   "bytes": 636284,
+   "bytes": 636262,
    "warnings": []
   },
   "HTWS-GB": {
@@ -55,12 +55,12 @@
   },
   "HTRO-SE": {
    "file": "HTRO-SE.json",
-   "bytes": 562416,
+   "bytes": 562423,
    "warnings": []
   },
   "SDIP.B-SE": {
    "file": "SDIP_B-SE.json",
-   "bytes": 571842,
+   "bytes": 571856,
    "warnings": []
   },
   "HFG-GB": {
@@ -87,5 +87,5 @@
   "EKTA.B-SE: sell-side eps: not joined: the daily file's value a month earlier (4.3327) differs from the 2026-08-31 month-end (4.4044) by -1.6%, so the two are on different bases",
   "EKTA.B-SE: sell-side tp: not joined: the daily file's value a month earlier (57.6063) differs from the 2026-08-31 month-end (58.5133) by -1.6%, so the two are on different bases"
  ],
- "seconds": 72.1
+ "seconds": 76.7
 }
