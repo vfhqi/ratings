@@ -4801,7 +4801,7 @@
     {
      "code": "MR2",
      "label": "Sell-side earnings momentum",
-     "grade": "B",
+     "grade": "A",
      "anchor": "mr2-sell-side-earnings-momentum-b"
     },
     {
@@ -11716,7 +11716,7 @@
     {
      "code": "MR2",
      "label": "Earnings momentum",
-     "grade": "F",
+     "grade": "D",
      "anchor": ""
     },
     {
@@ -13264,7 +13264,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "F",
+     "grade": "D",
      "anchor": "mr1-technical-momentum-c"
     },
     {
@@ -32490,7 +32490,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "A",
+     "grade": "C",
      "anchor": "mr1-technical-momentum-c"
     },
     {
@@ -32962,7 +32962,7 @@
     {
      "code": "MR2",
      "label": "Sell-side earnings momentum",
-     "grade": "B",
+     "grade": "C",
      "anchor": "mr2-sell-side-earnings-momentum-b"
     },
     {
@@ -53128,7 +53128,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "C",
+     "grade": "D",
      "anchor": "mr1-technical-momentum-a"
     },
     {
@@ -57976,7 +57976,7 @@
     {
      "code": "MR2",
      "label": "Sell-side earnings momentum",
-     "grade": "C",
+     "grade": "B",
      "anchor": "mr2-sell-side-earnings-momentum-d"
     },
     {
@@ -60019,7 +60019,7 @@
     {
      "code": "MR2",
      "label": "Earnings momentum",
-     "grade": "B",
+     "grade": "A",
      "anchor": ""
     },
     {
@@ -62613,7 +62613,7 @@
     {
      "code": "MR2",
      "label": "Sell-side earnings momentum",
-     "grade": "C",
+     "grade": "B",
      "anchor": "mr2-sell-side-earnings-momentum-b"
     },
     {
@@ -76537,7 +76537,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "C",
+     "grade": "D",
      "anchor": "mr1-technical-momentum-b"
     },
     {
@@ -100935,7 +100935,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "F",
+     "grade": "D",
      "anchor": ""
     },
     {
@@ -120032,7 +120032,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "C",
+     "grade": "B",
      "anchor": "mr1-technical-momentum-b"
     },
     {
@@ -125750,7 +125750,7 @@
     {
      "code": "MR2",
      "label": "Sell-side earnings momentum",
-     "grade": "C",
+     "grade": "B",
      "anchor": "mr2-sell-side-earnings-momentum-d"
     },
     {
@@ -168205,7 +168205,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "F",
+     "grade": "D",
      "anchor": "mr1-technical-momentum-b"
     },
     {
@@ -177980,7 +177980,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "C",
+     "grade": "B",
      "anchor": "mr1-technical-momentum-f"
     },
     {
@@ -212930,7 +212930,7 @@
     {
      "code": "MR2",
      "label": "Sell-side earnings momentum",
-     "grade": "F",
+     "grade": "D",
      "anchor": "mr2-sell-side-earnings-momentum-b"
     },
     {
@@ -229850,7 +229850,7 @@
     {
      "code": "MR2",
      "label": "Sell-side earnings momentum",
-     "grade": "D",
+     "grade": "C",
      "anchor": "mr2-sell-side-earnings-momentum-d"
     },
     {
@@ -239971,7 +239971,7 @@
     {
      "code": "MR2",
      "label": "Sell-side earnings momentum",
-     "grade": "C",
+     "grade": "D",
      "anchor": "mr2-sell-side-earnings-momentum-f"
     },
     {
@@ -263862,7 +263862,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "C",
+     "grade": "D",
      "anchor": "mr1-technical-momentum-d"
     },
     {
@@ -270622,7 +270622,7 @@
     {
      "code": "MR1",
      "label": "Technical momentum",
-     "grade": "A",
+     "grade": "B",
      "anchor": "mr1-technical-momentum-b"
     },
     {
