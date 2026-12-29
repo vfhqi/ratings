@@ -1,7 +1,7 @@
 {
  "source": "rs-dashboard.html",
- "current_week": "2026-12-24",
- "prior_week": "2026-10-23",
+ "current_week": "2026-12-28",
+ "prior_week": "2026-10-30",
  "industry": {
   "A. Consumer staples": {
    "current": "C",
@@ -36,7 +36,7 @@
    "prior": "D"
   },
   "I. Transportation": {
-   "current": "B",
+   "current": "A",
    "prior": "A"
   },
   "J. Technology": {
@@ -44,7 +44,7 @@
    "prior": "B"
   },
   "K. Professional, business and consumer services": {
-   "current": "A",
+   "current": "B",
    "prior": "C"
   },
   "L. Media": {
@@ -52,7 +52,7 @@
    "prior": "F"
   },
   "M. Materials": {
-   "current": "D",
+   "current": "F",
    "prior": "D"
   },
   "N. Real assets": {
@@ -60,7 +60,7 @@
    "prior": "F"
   },
   "O. Industrials and capital goods": {
-   "current": "F",
+   "current": "D",
    "prior": "D"
   },
   "P. Energy, commodities and metals mining": {
@@ -79,11 +79,11 @@
   },
   "A.4. Household products": {
    "current": "D",
-   "prior": "C"
+   "prior": "D"
   },
   "A.5. Food retail": {
-   "current": "D",
-   "prior": "B"
+   "current": "C",
+   "prior": "C"
   },
   "A.6. Food production": {
    "current": "D",
@@ -95,7 +95,7 @@
   },
   "B.11. Biotech - clinical stage": {
    "current": "F",
-   "prior": "F"
+   "prior": "D"
   },
   "B.3. Hospitals, clinics and care homes": {
    "current": "C",
@@ -103,7 +103,7 @@
   },
   "B.4. Pharma manufacturing services and supplies": {
    "current": "C",
-   "prior": "C"
+   "prior": "D"
   },
   "B.5. Medtech - consumables": {
    "current": "A",
@@ -118,8 +118,8 @@
    "prior": "B"
   },
   "B.8. Healthcare distribution and retail": {
-   "current": "C",
-   "prior": "C"
+   "current": "D",
+   "prior": "D"
   },
   "C.1. Telecoms - MNOs": {
    "current": "D",
@@ -134,12 +134,12 @@
    "prior": "D"
   },
   "E.1. Utilities - regulated networks": {
-   "current": "D",
-   "prior": "D"
+   "current": "C",
+   "prior": "C"
   },
   "E.2. Utilities - integrated and multi-utilities": {
    "current": "F",
-   "prior": "C"
+   "prior": "D"
   },
   "E.3. Utilities - renewable generators and developers": {
    "current": "F",
@@ -147,7 +147,7 @@
   },
   "F.1. Defence - Primes": {
    "current": "B",
-   "prior": "F"
+   "prior": "D"
   },
   "F.2. Defence - Non-primes": {
    "current": "B",
@@ -155,7 +155,7 @@
   },
   "G.1. Insurance": {
    "current": "B",
-   "prior": "C"
+   "prior": "B"
   },
   "G.10. Asset and wealth managers": {
    "current": "D",
@@ -163,14 +163,14 @@
   },
   "G.13. Banks": {
    "current": "D",
-   "prior": "B"
+   "prior": "C"
   },
   "G.2. Exchanges and brokers": {
    "current": "B",
    "prior": "C"
   },
   "G.3. Specialist/Alternative Finance": {
-   "current": "D",
+   "current": "F",
    "prior": "F"
   },
   "G.4. Holding companies": {
@@ -190,8 +190,8 @@
    "prior": "F"
   },
   "H.12. Online classifieds/platforms": {
-   "current": "A",
-   "prior": "C"
+   "current": "B",
+   "prior": "D"
   },
   "H.14. Automotive - retail, aftermarket, leasing and rental": {
    "current": "C",
@@ -210,24 +210,24 @@
    "prior": "D"
   },
   "H.2. Retail - apparel": {
-   "current": "C",
-   "prior": "C"
+   "current": "D",
+   "prior": "B"
   },
   "H.3. Retail - general/physical": {
    "current": "C",
-   "prior": "C"
+   "prior": "B"
   },
   "H.4. Retail - online and delivery platforms": {
    "current": "A",
    "prior": "A"
   },
   "H.6. Gambling - operators and B2B suppliers": {
-   "current": "F",
+   "current": "D",
    "prior": "F"
   },
   "H.9. Hotels, leisure and hospitality": {
    "current": "B",
-   "prior": "C"
+   "prior": "B"
   },
   "I.1. Logistics": {
    "current": "C",
@@ -247,7 +247,7 @@
   },
   "J.4. Software - B2B Enterprise": {
    "current": "B",
-   "prior": "B"
+   "prior": "A"
   },
   "J.5. Software - VMS": {
    "current": "B",
@@ -259,14 +259,14 @@
   },
   "J.8. Hardware": {
    "current": "D",
-   "prior": "D"
+   "prior": "F"
   },
   "J.9. Semiconductors": {
    "current": "F",
-   "prior": "A"
+   "prior": "B"
   },
   "K.1. Outsourced business services: facilities, security, catering, waste and support": {
-   "current": "B",
+   "current": "C",
    "prior": "C"
   },
   "K.11. Information services": {
@@ -315,10 +315,10 @@
   },
   "M.9. Steel and metals": {
    "current": "D",
-   "prior": "D"
+   "prior": "C"
   },
   "N.1. Real estate - residential landlords": {
-   "current": "F",
+   "current": "D",
    "prior": "F"
   },
   "N.2. Real estate - commercial landlords (offices and diversified)": {
@@ -355,27 +355,27 @@
   },
   "O.16. Capital goods - trucks, rail and heavy vehicles": {
    "current": "D",
-   "prior": "D"
+   "prior": "F"
   },
   "O.17. Engineered components, polymers and electronics manufacturing": {
    "current": "C",
-   "prior": "D"
+   "prior": "C"
   },
   "O.18. Test, measurement, sensing and safety technology": {
    "current": "D",
-   "prior": "D"
+   "prior": "C"
   },
   "O.19. Diversified industrial groups": {
    "current": "C",
-   "prior": "B"
+   "prior": "C"
   },
   "O.2. Building technology and products": {
-   "current": "D",
-   "prior": "D"
+   "current": "F",
+   "prior": "C"
   },
   "O.4. Electrical equipment, grid and automation": {
    "current": "F",
-   "prior": "F"
+   "prior": "D"
   },
   "O.7. Flow control, process and production machinery": {
    "current": "D",
@@ -386,16 +386,16 @@
    "prior": "F"
   },
   "P.1. Energy - downstream distribution": {
-   "current": "B",
+   "current": "A",
    "prior": "A"
   },
   "P.2. Energy - upstream E&P": {
-   "current": "C",
+   "current": "B",
    "prior": "A"
   },
   "P.3. Energy - services and engineering contractors": {
    "current": "B",
-   "prior": "B"
+   "prior": "C"
   },
   "P.4. Agriculture": {
    "current": "F",
@@ -403,7 +403,7 @@
   },
   "P.5. Metals and mining": {
    "current": "F",
-   "prior": "D"
+   "prior": "F"
   }
  }
 }
