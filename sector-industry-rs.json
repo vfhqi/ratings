@@ -1,6 +1,6 @@
 {
  "source": "rs-dashboard.html",
- "current_week": "2026-12-29",
+ "current_week": "2026-12-30",
  "prior_week": "2026-10-30",
  "industry": {
   "A. Consumer staples": {
@@ -118,11 +118,11 @@
    "prior": "B"
   },
   "B.8. Healthcare distribution and retail": {
-   "current": "C",
+   "current": "D",
    "prior": "D"
   },
   "C.1. Telecoms - MNOs": {
-   "current": "D",
+   "current": "C",
    "prior": "D"
   },
   "D.1. Infrastructure - transport and storage concessions": {
@@ -130,7 +130,7 @@
    "prior": "C"
   },
   "D.3. Infrastructure - telecom towers": {
-   "current": "C",
+   "current": "B",
    "prior": "D"
   },
   "E.1. Utilities - regulated networks": {
@@ -138,7 +138,7 @@
    "prior": "C"
   },
   "E.2. Utilities - integrated and multi-utilities": {
-   "current": "D",
+   "current": "F",
    "prior": "D"
   },
   "E.3. Utilities - renewable generators and developers": {
@@ -146,7 +146,7 @@
    "prior": "F"
   },
   "F.1. Defence - Primes": {
-   "current": "B",
+   "current": "C",
    "prior": "D"
   },
   "F.2. Defence - Non-primes": {
@@ -230,7 +230,7 @@
    "prior": "B"
   },
   "I.1. Logistics": {
-   "current": "C",
+   "current": "B",
    "prior": "A"
   },
   "J.1. IT services - consulting": {
@@ -242,7 +242,7 @@
    "prior": "C"
   },
   "J.3. Fintech/payment processing": {
-   "current": "F",
+   "current": "D",
    "prior": "F"
   },
   "J.4. Software - B2B Enterprise": {
@@ -250,7 +250,7 @@
    "prior": "A"
   },
   "J.5. Software - VMS": {
-   "current": "B",
+   "current": "C",
    "prior": "B"
   },
   "J.7. Software - Computer games": {
@@ -266,7 +266,7 @@
    "prior": "B"
   },
   "K.1. Outsourced business services: facilities, security, catering, waste and support": {
-   "current": "C",
+   "current": "B",
    "prior": "C"
   },
   "K.11. Information services": {
@@ -278,7 +278,7 @@
    "prior": "B"
   },
   "K.5. Advertising and consulting services": {
-   "current": "B",
+   "current": "C",
    "prior": "C"
   },
   "K.9. Recruitment services": {
@@ -294,7 +294,7 @@
    "prior": "A"
   },
   "M.10. Building materials - cement and aggregates": {
-   "current": "F",
+   "current": "D",
    "prior": "F"
   },
   "M.3. Chemicals - Specialty and industrial gases": {
@@ -314,11 +314,11 @@
    "prior": "F"
   },
   "M.9. Steel and metals": {
-   "current": "D",
+   "current": "F",
    "prior": "C"
   },
   "N.1. Real estate - residential landlords": {
-   "current": "D",
+   "current": "F",
    "prior": "F"
   },
   "N.2. Real estate - commercial landlords (offices and diversified)": {
@@ -334,7 +334,7 @@
    "prior": "F"
   },
   "N.5. Real estate - healthcare, student, storage, hotels and other specialist": {
-   "current": "F",
+   "current": "D",
    "prior": "F"
   },
   "N.6. Real estate - developers and services": {
