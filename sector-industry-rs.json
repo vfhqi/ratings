@@ -1,6 +1,6 @@
 {
  "source": "rs-dashboard.html",
- "current_week": "2026-12-28",
+ "current_week": "2026-12-29",
  "prior_week": "2026-10-30",
  "industry": {
   "A. Consumer staples": {
@@ -8,7 +8,7 @@
    "prior": "C"
   },
   "B. Healthcare": {
-   "current": "A",
+   "current": "B",
    "prior": "B"
   },
   "C. Telecoms": {
@@ -44,7 +44,7 @@
    "prior": "B"
   },
   "K. Professional, business and consumer services": {
-   "current": "B",
+   "current": "A",
    "prior": "C"
   },
   "L. Media": {
@@ -52,7 +52,7 @@
    "prior": "F"
   },
   "M. Materials": {
-   "current": "F",
+   "current": "D",
    "prior": "D"
   },
   "N. Real assets": {
@@ -60,7 +60,7 @@
    "prior": "F"
   },
   "O. Industrials and capital goods": {
-   "current": "D",
+   "current": "F",
    "prior": "D"
   },
   "P. Energy, commodities and metals mining": {
@@ -118,7 +118,7 @@
    "prior": "B"
   },
   "B.8. Healthcare distribution and retail": {
-   "current": "D",
+   "current": "C",
    "prior": "D"
   },
   "C.1. Telecoms - MNOs": {
@@ -134,11 +134,11 @@
    "prior": "D"
   },
   "E.1. Utilities - regulated networks": {
-   "current": "C",
+   "current": "D",
    "prior": "C"
   },
   "E.2. Utilities - integrated and multi-utilities": {
-   "current": "F",
+   "current": "D",
    "prior": "D"
   },
   "E.3. Utilities - renewable generators and developers": {
@@ -178,7 +178,7 @@
    "prior": "C"
   },
   "G.5. Digital investment and trading platforms": {
-   "current": "D",
+   "current": "F",
    "prior": "F"
   },
   "H.1. Luxury goods": {
@@ -214,7 +214,7 @@
    "prior": "B"
   },
   "H.3. Retail - general/physical": {
-   "current": "C",
+   "current": "B",
    "prior": "B"
   },
   "H.4. Retail - online and delivery platforms": {
@@ -226,7 +226,7 @@
    "prior": "F"
   },
   "H.9. Hotels, leisure and hospitality": {
-   "current": "B",
+   "current": "C",
    "prior": "B"
   },
   "I.1. Logistics": {
@@ -242,7 +242,7 @@
    "prior": "C"
   },
   "J.3. Fintech/payment processing": {
-   "current": "D",
+   "current": "F",
    "prior": "F"
   },
   "J.4. Software - B2B Enterprise": {
@@ -370,7 +370,7 @@
    "prior": "C"
   },
   "O.2. Building technology and products": {
-   "current": "F",
+   "current": "D",
    "prior": "C"
   },
   "O.4. Electrical equipment, grid and automation": {
