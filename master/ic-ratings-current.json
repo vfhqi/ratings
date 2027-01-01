@@ -856,14 +856,14 @@
       "market_cap_eur_bn": 4.5,
       "stage": "IG",
       "status": "Active",
-      "last_updated": "2026-12-18",
+      "last_updated": "2027-01-01",
       "last_updated_by": "quant_refresh",
       "pillars": {
         "p1_technical_momentum": "D",
         "p2_market_paradigm_fit": "B",
         "p3_fundamental_change": "B",
         "p4_building_blocks": "C",
-        "p5_ss_earnings_momentum": "A",
+        "p5_ss_earnings_momentum": "B",
         "p6_valuation": "A"
       },
       "investment_case": {
@@ -886,7 +886,7 @@
         "reassessment_trigger": "2 consecutive quarters of clean results under Brulard; LEAP AI adoption >10% of customer base; M&A approach"
       },
       "interest_level": "medium",
-      "_quant_refresh_at": "2026-12-18",
+      "_quant_refresh_at": "2027-01-01",
       "_quant_source_ticker": "TEMN-CH"
     },
     {
@@ -1051,14 +1051,14 @@
       "market_cap_eur_bn": 0.3,
       "stage": "IG",
       "status": "Parked",
-      "last_updated": "2026-12-18",
+      "last_updated": "2027-01-01",
       "last_updated_by": "quant_refresh",
       "pillars": {
         "p1_technical_momentum": "F",
         "p2_market_paradigm_fit": "F",
         "p3_fundamental_change": "F",
         "p4_building_blocks": "F",
-        "p5_ss_earnings_momentum": "C",
+        "p5_ss_earnings_momentum": "D",
         "p6_valuation": "A"
       },
       "investment_case": {
@@ -1080,7 +1080,7 @@
         "reassessment_trigger": "Successful restructuring completion + AI-exposed segments divested; new management with non-commoditised focus"
       },
       "interest_level": "medium",
-      "_quant_refresh_at": "2026-12-18",
+      "_quant_refresh_at": "2027-01-01",
       "_quant_source_ticker": "ATO-FR"
     },
     {
@@ -3700,14 +3700,14 @@
       "market_cap_eur_bn": null,
       "stage": "Triaging",
       "status": "Active",
-      "last_updated": "2026-12-30",
+      "last_updated": "2027-01-01",
       "last_updated_by": "quant_refresh",
       "pillars": {
         "p1_technical_momentum": "C",
         "p2_market_paradigm_fit": "C",
         "p3_fundamental_change": "C",
         "p4_building_blocks": "D",
-        "p5_ss_earnings_momentum": "C",
+        "p5_ss_earnings_momentum": "D",
         "p6_valuation": "A"
       },
       "investment_case": {
@@ -3729,7 +3729,7 @@
       },
       "interest_level": "medium",
       "_pipeline_source": "memo-pipeline/Station-6",
-      "_quant_refresh_at": "2026-12-30"
+      "_quant_refresh_at": "2027-01-01"
     },
     {
       "ticker": "BOY-GB",
@@ -4954,14 +4954,14 @@
       "market_cap_eur_bn": null,
       "stage": "Triaging",
       "status": "Active",
-      "last_updated": "2026-12-29",
+      "last_updated": "2027-01-01",
       "last_updated_by": "quant_refresh",
       "pillars": {
         "p1_technical_momentum": "B",
         "p2_market_paradigm_fit": "C",
         "p3_fundamental_change": "B",
         "p4_building_blocks": "C",
-        "p5_ss_earnings_momentum": "C",
+        "p5_ss_earnings_momentum": "D",
         "p6_valuation": "B"
       },
       "investment_case": {
@@ -4983,7 +4983,7 @@
       },
       "interest_level": "medium",
       "_pipeline_source": "memo-pipeline/Station-6",
-      "_quant_refresh_at": "2026-12-29"
+      "_quant_refresh_at": "2027-01-01"
     },
     {
       "ticker": "UMG-NL",
@@ -5448,14 +5448,14 @@
       "market_cap_eur_bn": null,
       "stage": "Triaging",
       "status": "Active",
-      "last_updated": "2026-12-29",
+      "last_updated": "2027-01-01",
       "last_updated_by": "quant_refresh",
       "pillars": {
         "p1_technical_momentum": "A",
         "p2_market_paradigm_fit": "C",
         "p3_fundamental_change": "B",
         "p4_building_blocks": "D",
-        "p5_ss_earnings_momentum": "C",
+        "p5_ss_earnings_momentum": "B",
         "p6_valuation": "A"
       },
       "investment_case": {
@@ -5477,7 +5477,7 @@
       },
       "interest_level": "medium",
       "_pipeline_source": "memo-pipeline/Station-6",
-      "_quant_refresh_at": "2026-12-29"
+      "_quant_refresh_at": "2027-01-01"
     },
     {
       "ticker": "CLN-CH",
